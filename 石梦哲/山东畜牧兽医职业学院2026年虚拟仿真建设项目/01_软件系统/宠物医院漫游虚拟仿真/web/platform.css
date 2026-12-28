@@ -1,0 +1,161 @@
+
+:root {
+  --platform-gap: clamp(14px, 2.2vw, 32px);
+  --platform-line: #d8e3e0;
+  --platform-paper: #fcfdfb;
+  --platform-green: #12625c;
+  --platform-dark: #17323b;
+}
+body[data-page=home], body[data-page=login] { background: #f3f6f4; color-scheme: light; }
+body[data-page=home] {
+  --ink: var(--platform-dark);
+  --muted: #496269;
+  --surface: var(--platform-paper);
+  --border: var(--platform-line);
+  --accent: var(--platform-green);
+}
+.platform-nav a:focus-visible, .link-button:focus-visible, #login-form input:focus-visible {
+  outline: 3px solid #4b998e;
+  outline-offset: 2px;
+}
+body[data-page=home] #hospital-stage {
+  gap: 0;
+  grid-template-columns: minmax(280px, .95fr) minmax(0, 1.45fr);
+  border-radius: 12px;
+  overflow: hidden;
+  background: #113d41;
+}
+body[data-page=home] #home-intro {
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: #f7fbf9;
+  padding: clamp(26px, 4.3vw, 68px);
+}
+body[data-page=home] #home-intro h1 {
+  font-size: clamp(2rem, 4vw, 4.15rem);
+  margin: 0 0 18px;
+  max-width: none;
+}
+body[data-page=home] #home-intro > p { color: #d0e5e2; line-height: 1.65; }
+#home-intro .accent-button { background: #b8e8d9; border-color: #b8e8d9; color: #173d40; }
+#home-map { color: #f0faf7; background: transparent; border-color: #719e9b; }
+body[data-page=home] #hospital-panel .viewport { border: 0; border-radius: 0; }
+body[data-page=home] #home-content { gap: var(--platform-gap); }
+#home-content > .card-grid > .platform-card, #home-content > .platform-card {
+  border: 0;
+  border-top: 1px solid var(--platform-line);
+  border-radius: 0;
+  background: transparent;
+  padding-inline: 4px;
+  margin-bottom: 0;
+}
+body[data-page=login] .login-layout {
+  border-radius: 12px;
+  box-shadow: 0 10px 36px #17332a18;
+}
+.login-layout .login-brand {
+  position: relative;
+  isolation: isolate;
+  min-height: 540px;
+  justify-content: space-between;
+  background: #143e41;
+}
+.login-layout .login-showcase {
+  position: absolute;
+  inset: 0;
+  aspect-ratio: auto;
+  border-radius: 0;
+  z-index: -1;
+}
+.login-showcase::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, #112e34e8, transparent 44%, transparent 74%, #112e3485);
+  pointer-events: none;
+}
+.login-showcase figcaption { z-index: 1; left: clamp(14px, 3vw, 44px); bottom: 18px; }
+.login-brand .login-identity { text-shadow: 0 2px 16px #142c29; }
+.login-panel .login-subtitle { margin-bottom: 20px; }
+body[data-page=hospital] #hospital-panel { width: calc(100% - 2 * var(--platform-gap)); }
+body[data-page=hospital] .viewport {
+  height: max(520px, calc(100dvh - 112px));
+  border-radius: 10px;
+}
+body[data-page=hospital] .viewport:fullscreen { height: 100%; border-radius: 0; }
+.view-tools {
+  position: absolute;
+  bottom: 62px;
+  right: 14px;
+  display: flex;
+  gap: 6px;
+}
+body:not([data-page=hospital]) :is(.view-tools,#minimap) { display: none; }
+#minimap {
+  position: absolute;
+  bottom: 62px;
+  left: 14px;
+  width: 148px;
+  display: grid;
+  gap: 5px;
+  padding: 7px;
+  border-radius: 6px;
+  text-align: left;
+  font-size: .75rem;
+  box-shadow: 0 2px 12px #122d2c28;
+}
+.minimap-plan { position: relative; display: block; height: 65px; width: 100%; background: #d0e3dc; }
+.minimap-hall { position: absolute; inset: 30% 0 35%; background: #edf6ef; }
+.minimap-room { position: absolute; outline: 1px solid #f3f8f5; background: #96b8ad; }
+#minimap-marker {
+  position: absolute;
+  z-index: 1;
+  width: 9px;
+  height: 9px;
+  transform: translate(-50%, -50%);
+  background: #105c54;
+  border: 1px solid white;
+  border-radius: 50%;
+}
+.viewport:fullscreen :is(#toggle-departments,#toggle-inspector) { display: none; }
+#lesson.training-workspace { width: min(1760px, 97vw); }
+#lesson .training-stage { min-width: 0; }
+@media (min-width: 1100px) {
+  #lesson .training-grid { grid-template-columns: minmax(220px, .8fr) minmax(0, 3.1fr) minmax(280px, 1fr); }
+}
+@media (max-width: 760px) {
+  body[data-page=home] #hospital-stage { grid-template-columns: minmax(0, 1fr); }
+  body[data-page=hospital] .viewport { height: max(490px, 69dvh); }
+  .login-layout .login-brand { min-height: 210px; }
+  #minimap { top: auto; bottom: 92px; width: 110px; }
+  .minimap-plan { height: 47px; }
+  .view-tools { bottom: 92px; }
+}
+@media (pointer: coarse) {
+  #minimap { bottom: 139px; }
+  .view-tools { bottom: 139px; }
+}
+
+
+#anatomy-video { display: block; width: 100%; margin-top: 8px; }
+
+/* Shared control sizing for the hospital workspaces and dialogs. */
+.platform-header>* , .platform-nav , .header-actions , .brand span{min-width:0}
+.platform-header .brand strong,.platform-nav a,.header-actions a{overflow-wrap:anywhere}
+.platform-header .brand strong{white-space:normal}
+body :is(dialog,#room-devices,.training-workspace,.anatomy-layout,.platform-width) :is(button,select,input,textarea){
+ min-width:0;max-width:100%
+}
+body :is(dialog,#room-devices,.training-workspace,.anatomy-layout,.platform-width) button{
+ white-space:normal;overflow-wrap:anywhere;line-height:1.3
+}
+body dialog{box-sizing:border-box;max-width:calc(100% - 24px);max-height:calc(100dvh - 24px);overflow:auto;overflow-wrap:anywhere}
+.dialog-head{flex-wrap:wrap}.dialog-head>*{min-width:0;max-width:100%}
+.training-footer>div:last-child{flex-wrap:wrap}.training-footer>*{min-width:0}
+#lesson .training-grid>*{min-width:0}.training-workspace,.anatomy-layout{overflow-wrap:anywhere}
+
+.platform-header .platform-nav{flex-wrap:wrap;min-width:0}
+.platform-header .platform-nav a{white-space:nowrap}
+.platform-card :is(p,li,summary){overflow-wrap:anywhere}
+.platform-card :is(input,select,textarea){max-width:100%;min-width:0}

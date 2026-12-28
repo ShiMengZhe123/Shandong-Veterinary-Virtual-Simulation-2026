@@ -1,0 +1,13 @@
+{
+  "provider": "ollama",
+  "base_url": "http://127.0.0.1:11434",
+  "default_model": null,
+  "auto_detect_models": true,
+  "local_only": true,
+  "stream": true,
+  "temperature": 0.15,
+  "request_timeout_seconds": 120,
+  "knowledge_base_enabled": true,
+  "conversation_history_enabled": true,
+  "cloud_fallback": false
+}

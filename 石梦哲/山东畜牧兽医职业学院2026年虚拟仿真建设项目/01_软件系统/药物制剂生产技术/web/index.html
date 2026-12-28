@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>药物制剂生产技术 · 山东畜牧兽医职业学院</title>
+<link rel="icon" href="data:,"><link rel="stylesheet" href="/pharma/style.css">
+<script type="importmap">{"imports":{"three":"/vendor/three.module.js","three/addons/":"/vendor/addons/"}}</script>
+<script type="module" src="/pharma/factory.js"></script>
+</head>
+<body>
+<header class="topbar">
+ <a class="brand" href="/pharma/"><span class="brand-icon" aria-hidden="true">药</span><span><strong>药物制剂生产技术</strong><small>山东畜牧兽医职业学院</small></span></a>
+ <nav aria-label="药学导航"><button id="home">工厂总览</button><button id="reports" disabled>学习报告</button><a id="career-analysis" href="/portal/careers?subject=pharma" target="_blank" rel="noopener">岗位分析</a><a id="class-demonstration" href="/portal/teach-media" target="_blank" rel="noopener">移动示教</a><a href="/portal/#home">返回统一门户 ↗</a></nav>
+</header>
+<main>
+ <section id="intro" class="intro">
+  <div><p class="overline">虚拟制药实训中心</p><h1>沿生产线学习药物制剂</h1><p>从生产准备到工艺操作与质量检查，在三维工厂内完成练习和独立考核。</p></div>
+  <dl class="metrics"><div><dt>工艺模块</dt><dd id="count">—</dd></div><div><dt>练习与考核</dt><dd id="completed">—</dd></div><div><dt>教学模式</dt><dd>认知 · 练习 · 考核</dd></div></dl>
+ </section>
+ <section id="heading" class="heading" hidden><div><p class="overline" id="process-source"></p><h1 id="title">工艺实训</h1></div>
+ <div class="modes" aria-label="实训模式"><button data-mode="study" aria-pressed="true">认知</button><button data-mode="practice" disabled>练习</button><button data-mode="assessment" disabled>考核</button></div></section>
+ <div class="layout" id="workspace">
+ <section class="viewport" aria-label="虚拟制药工厂">
+  <div id="scene"></div>
+  <div class="scene-tools"><span id="scene-state" role="status">正在加载三维工厂</span><button id="reset">复位</button><button id="roaming-view" type="button" aria-pressed="false" disabled>切换第三人称</button><button id="view-outside">建筑外观</button></div>
+  <p class="scene-help">WASD / 方向键移动 · 拖动转向</p>
+  <div class="controls" aria-label="移动控制"><button data-key="KeyA" aria-label="左移">←</button><button data-key="KeyW" aria-label="前进">↑</button><button data-key="KeyS" aria-label="后退">↓</button><button data-key="KeyD" aria-label="右移">→</button></div>
+ </section>
+ <aside id="directory" aria-label="工艺导航">
+  <div class="row"><h2>工艺导航</h2><span class="pill">教学方案</span></div>
+  <details id="factory-guide">
+   <summary>工厂接待与步行导航</summary>
+   <form id="factory-walk"><label>查找工艺区或设备 <input id="factory-query" maxlength="80" required></label><button>规划路线</button></form>
+   <label>工艺区 <select id="factory-destination"></select></label>
+   <canvas id="factory-map" width="300" height="190" aria-label="工厂步行路线图"></canvas>
+   <p id="factory-guide-status" role="status"></p>
+   <button id="factory-cancel" disabled>取消导航</button>
+   <button id="factory-open-station" type="button" hidden>进入设备工位</button>
+      <button id="factory-welcome-audio" type="button">播放普通话欢迎词</button>
+      <button id="factory-speak" type="button">播报导览</button><button id="factory-voice" type="button" hidden>语音输入</button>
+  </details>
+  <div id="modules"></div>
+ </aside>
+ <aside id="panel" aria-label="设备操作面板" hidden>
+  <div class="row"><h2 id="equipment">选择操作台</h2><button id="narrate">朗读</button></div>
+  <div class="console"><span>设备状态</span><strong id="machine-state">待选择</strong><span id="sensor">教学模拟数值</span><progress id="progress" value="0" max="1"></progress></div>
+  <output id="station-state"></output>
+  <details id="readback" hidden><summary>仪表读数与偏差记录</summary>
+    <canvas id="reading-history" width="270" height="82" aria-label="历次设定相对工单目标的偏差，以允许偏差为单位"></canvas>
+    <ol id="reading-list"></ol>
+  </details>
+  <p id="hint"></p><div id="stations" class="station-select"></div>
+  <p class="notice">教学模型与模拟工单 · 工艺及评分待审校</p>
+  <section id="equipment-control" class="equipment-control" aria-label="设备控制" hidden>
+    <header><strong id="control-name">设备控制</strong><span id="control-phase"></span></header>
+    <dl>
+      <div><dt>门位</dt><dd id="control-door"></dd></div>
+      <div><dt>联锁</dt><dd id="control-lock"></dd></div>
+      <div><dt>最近设定</dt><dd id="control-profile"></dd></div>
+      <div><dt>阶段计时</dt><dd id="control-clock"></dd></div>
+    </dl>
+    <canvas id="control-trend" width="288" height="70" aria-label="教学模拟过程趋势"></canvas>
+    <p id="control-signal"></p>
+    <p id="control-alarm" role="status"></p>
+    <div class="control-actions">
+      <button id="control-start">启动</button><button data-control="pause">停止</button>
+      <button data-control="resume">继续</button><button data-control="reset_cycle">复位计时</button>
+      <button data-control="ack">确认报警</button>
+    </div>
+    <details><summary>最近操作</summary><ol id="control-log"></ol></details>
+  </section>
+  <div class="inspection"><button id="inspect" disabled aria-pressed="false">查看内部</button></div>
+  <section id="production-panel" class="production-panel" aria-label="动态生产" hidden>
+    <header><strong>动态生产</strong><span id="production-status"></span></header>
+    <p id="production-task"></p>
+    <dl>
+      <div><dt>工作人员</dt><dd id="production-actor"></dd></div>
+      <div><dt>设备</dt><dd id="production-machine"></dd></div>
+      <div><dt>流转中物料</dt><dd id="production-materials">0</dd></div>
+      <div><dt>演示进度</dt><dd id="production-cycle"></dd></div>
+    </dl>
+    <progress id="production-progress" max="1" value="0"></progress>
+    <div class="control-actions">
+      <button id="demo" aria-pressed="false">暂停演示</button><button id="demo-restart">重新演示</button><button id="demo-speak">朗读当前工艺</button>
+      <label>速度 <select id="demo-speed"><option value=".65">0.65×</option><option value="1" selected>1×</option><option value="1.5">1.5×</option><option value="2">2×</option></select></label>
+      <label>观察阶段 <select id="demo-stage"></select></label>
+    </div>
+  </section>
+  <p id="part" hidden></p>
+  <section id="part-operation" class="part-operation" hidden aria-label="所选设备操作">
+    <label>操作 <select id="part-command"></select></label>
+    <button id="part-execute">执行</button>
+  </section>
+  <label id="profile-label" hidden><span id="profile-title">模拟档位</span><select id="profile"></select></label>
+  <section id="station-parameters" class="part-operation" hidden>
+    <label>工位参数<select id="station-reading"></select></label>
+    <button id="adjust-reading" type="button">调节</button>
+  </section>
+  <label id="check-part-label" hidden>设备部件 <select id="check-part" aria-describedby="check-part-hint"><option value="">请选择检查对象</option></select></label>
+  <div id="check-part-guide" class="inspection" hidden>
+    <p id="check-part-hint"></p>
+    <button id="locate-check-part" type="button">选中本步部件</button>
+  </div>
+  <div id="gesture-bar" hidden>
+    <button type="button" id="drag-operation" aria-pressed="false">拖动操作</button>
+    <small>选中部件和操作后，按住高亮部件拖动确认。</small>
+  </div>
+  <output id="contact-progress"></output>
+  <section id="correction" hidden aria-live="polite">
+    <strong>操作复核</strong><p id="correction-detail"></p>
+    <button id="correct-step">查看正确步骤</button>
+    <button id="correct-focus">定位并放大</button>
+    <button id="correct-demo">动作演示</button>
+    <button id="correct-ai">询问原理</button>
+    <button id="correct-retry">重新操作</button>
+  </section>
+  <output id="time-left"></output><button id="early-submit" hidden>提前交卷</button>
+  <div id="steps"></div>
+  <dialog id="operation-question"><form method="dialog"><button value="close">返回</button></form><h2 id="operation-prompt"></h2><div id="operation-options"></div></dialog>
+  <dialog id="operation-instrument"><form id="instrument-form"><h2 id="instrument-title"></h2><p id="instrument-order"></p><label id="preset-label" hidden>工单参考值<select id="instrument-preset"></select></label><label>设定读数 <input id="instrument-reading" type="number" step="1" required></label><output id="instrument-dial"></output><p><button type="submit">应用设定</button> <button type="button" id="instrument-cancel">返回</button></p></form></dialog>
+  <button id="save" hidden>提交并保存报告</button><p id="feedback" role="status"></p>
+ </aside></div>
+ <div class="resources" id="resources" role="group" aria-label="实训辅助工具">
+  <details id="reference" name="training-tools"><summary>课前预习、知识点与巩固拓展</summary><dl id="knowledge"></dl>
+  <div id="course-links"></div>
+  <div class="course-media">
+    <div><h3>工艺认知短片</h3><video id="course-video" aria-label="工艺认知短片" controls preload="none" hidden></video></div>
+    <div><h3>完整教学视频</h3><video id="lesson-video" aria-label="完整教学视频" controls preload="none" hidden></video></div>
+    <div id="practice-media" hidden>
+      <h3>连续实操回顾</h3>
+      <video id="practice-video" aria-label="连续实操录像" controls preload="none"></video>
+      <p>画面按默认练习顺序呈现。复习仪表读数或设备反馈时，可在播放器暂停或降低速度。</p>
+    </div>
+  </div>
+  <form id="lookup"><label>检索安瓿实训工程说明 <input id="query" maxlength="120" required></label><button>检索</button></form><div id="matches" aria-live="polite"></div></details>
+  <details id="training-help" name="training-tools"><summary>使用帮助</summary>
+    <dl class="help-list">
+      <dt>查看设备</dt><dd>进入工位后选择设备定位。拖动场景改变视角，滚动鼠标滚轮调整距离，点击模型检查部件。</dd>
+      <dt>练习与考核</dt><dd>练习时按提示完成下一步。考核时独立操作，完成后提交。</dd>
+    </dl>
+  </details>
+  <details id="exam-policy" name="training-tools" hidden><summary>教师考核配置</summary>
+    <form id="exam-policy-form">
+      <label>学生 <select id="policy-learner" required></select></label>
+      <label>GMP 权重 <input id="policy-gmp" type="number" min="20" max="50" step="1" value="25" required> 分</label>
+      <label><input id="policy-adsorption" type="checkbox" checked> 启用吸附分支</label>
+      <label><input id="policy-ph" type="checkbox" checked> 启用 pH 调节分支</label>
+      <label><input id="policy-fault" type="checkbox"> 加入本模块模拟异常</label>
+      <label><input id="policy-hints" type="checkbox"> 授权启发式提问</label>
+      <label>限时（分钟）<input id="policy-minutes" type="number" min="1" max="240" value="45" required></label>
+      <label>最多提示次数<input id="policy-limit" type="number" min="0" max="10" value="3" required></label>
+      <label>每次扣分<input id="policy-cost" type="number" min="0" max="10" value="1" required></label>
+      <details><summary>本模块模拟工单 · 仪表目标</summary><div id="policy-targets"></div></details>
+      <button>发布并保存下次考核配置</button><p id="policy-status" role="status"></p>
+    </form>
+    <button id="check-integrity" hidden>核查七车间资源</button>
+    <p id="integrity-result" role="status"></p>
+    <button id="student-reports">查看所选学生的本模块报告</button>
+  </details>
+  <details id="diagnosis-panel" name="training-tools" hidden><summary>设备故障诊断智能体</summary>
+    <p id="diagnosis-symptom"></p>
+    <label>观察记录 <textarea id="diagnosis-observation" minlength="4" maxlength="150"></textarea></label>
+    <button id="diagnosis-observe" type="button">保存观察</button>
+    <label>排查路径 <select id="diagnosis-choice"></select></label>
+    <button id="diagnosis-judge" type="button">提交判断</button>
+    <button id="diagnosis-hint" type="button">请求启发式提问</button>
+    <p id="diagnosis-result" role="status"></p>
+  </details>
+  <details id="agent-panel" name="training-tools" hidden><summary>药学智能体</summary>
+    <div class="agent-workspace">
+      <div class="agent-profile">
+        <label for="agent-role">智能体</label>
+        <select id="agent-role"></select>
+        <p id="agent-duty"></p>
+        <small>AI 生成内容供仿真实训练习参考，专业结论待教师审校。</small>
+      </div>
+      <form id="agent-form">
+        <label for="agent-question">实训问题</label>
+        <textarea id="agent-question" rows="3" maxlength="400" required placeholder="输入当前工位的操作或设备问题"></textarea>
+        <div class="agent-actions">
+          <span id="agent-status" role="status"></span>
+          <button type="button" id="agent-new">新对话</button>
+          <button type="submit">发送</button>
+        </div>
+      </form>
+    </div>
+    <div id="agent-answer"></div>
+    <button type="button" id="agent-speak" hidden>播报回答</button>
+    <ol id="agent-sources" aria-label="回答依据"></ol>
+    <div id="agent-resources"></div>
+  </details>
+ </div>
+</main>
+<dialog id="report-dialog"><form method="dialog"><button>关闭</button></form><h2>我的学习报告</h2><div id="report-rows"></div></dialog>
+</body></html>

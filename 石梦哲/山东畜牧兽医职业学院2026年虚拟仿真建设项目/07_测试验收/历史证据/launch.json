@@ -1,0 +1,10 @@
+{
+  "command": ".\\工程\\Start.cmd --port 8775",
+  "HTTP": {
+    "/": 200,
+    "/asset_manifest.json": 200,
+    "/api/records": 200,
+    "/vendor/addons/loaders/GLTFLoader.js": 200
+  },
+  "working_directory": "E:\\秉奇数字公司项目\\山东畜牧兽医职业学院2026年虚拟仿真建设项目（1224）(二次)"
+}

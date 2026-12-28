@@ -1,0 +1,54 @@
+[
+  [
+    "clinic-scale-v1.glb",
+    "https://cdn.3dassets.dev/assets/16794/v1/model.glb",
+    83232,
+    "8b6472bb141a3adc9764a756f0c674eef7fae3d1b28d85b54c35f4a418b98b3b"
+  ],
+  [
+    "clinic-pack.glb",
+    "https://3dassets.dev/download/clinic-and-veterinary-practice-consultin-4b5ee682-starter-scene",
+    1370632,
+    "c44f3cabd7cf919b7dde22b3a607c5888c81d0a96dd8813a18f744da58ae0db1"
+  ],
+  [
+    "kernel-scale.glb",
+    "https://kernelcad.com/catalog/vet-clinic/pet-floor-scale/pet-floor-scale.glb",
+    "HTTP Error 404: Not Found"
+  ],
+  [
+    "kernel-scale.step",
+    "https://kernelcad.com/catalog/vet-clinic/pet-floor-scale/pet-floor-scale.step",
+    "HTTP Error 404: Not Found"
+  ],
+  [
+    "kenney-license-page.html",
+    "https://opengameart.org/content/furniture-kit",
+    51327,
+    "e03a8ae4ff5430d1c83bcdbdc5288071c6cbd9295d3a90b5c84da6b8cb30f5b3"
+  ],
+  [
+    "clinic-license-page.html",
+    "https://3dassets.dev/assets/clinic-and-veterinary-practice-vet-scale-platform-11c75d76",
+    293295,
+    "79abef6df0a86310c627ca713cbe02a7a75eb06a38b507df2e5a31952772d605"
+  ],
+  [
+    "kernel-license-page.html",
+    "https://kernelcad.com/catalog/vet-clinic/pet-floor-scale/",
+    24522,
+    "36d443d2991408fab71e378240ce2eaaf6da8f1938cf53cee701abcd7b9e4d54"
+  ],
+  [
+    "vet-atlas-latest.json",
+    "https://api.github.com/repos/Ketbome/vet-atlas/commits/main",
+    14293,
+    "db7ee287730911f0d8c0b64c7ed57b052d5d11136be154701caabd36694986e8"
+  ],
+  [
+    "cc0-license.txt",
+    "https://creativecommons.org/publicdomain/zero/1.0/legalcode.txt",
+    7048,
+    "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+  ]
+]

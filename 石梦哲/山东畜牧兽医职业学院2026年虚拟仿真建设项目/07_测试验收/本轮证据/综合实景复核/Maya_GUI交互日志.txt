@@ -1,0 +1,107 @@
+// 警告: file: E:/Maya2025/scripts/startup/initialStartup.mel line 184: Y 轴已经是上方向轴 // 
+updateRendererUI;
+updateRendererUI;
+loadPlugin renderSetup;
+// 结果: renderSetup // 
+modelingToolkit
+rotateHelper
+ik2Bsolver
+fbxmaya
+ikSpringSolver
+MayaMuscle
+mayaHIK
+mayaHIK
+mayaCharacterization
+OpenEXRLoader
+tiffFloatReader
+OneClick
+AbcExport
+AbcImport
+gpuCache
+quatNodes
+matrixNodes
+sceneAssembly
+ArubaTessellator
+autoLoader
+xgenToolkit
+xgenMR
+Unfold3D
+GamePipeline
+gameFbxExporter
+lookdevKit
+Type
+objExport
+invertShape
+poseInterpolator
+curveWarp
+MASH
+mtoa
+hairPhysicalShader
+meshReorder
+ATFPlugin
+ufeSupport
+sweep
+mayaUsdPlugin
+polyBoolean
+drawUfe
+LookdevXMaya
+// 警告: file: E:/Maya2025/scripts/startup/initialGUI.mel line 402: displayPref: 切换到自定义 fontSettingMode (2)以显示指定的字体大小。 // 
+file -f -new;
+// 结果: 无标题 // 
+doOpenFile ("E:/秉奇数字公司项目/山东畜牧兽医职业学院2026年虚拟仿真建设项目（1224）(二次)/02_三维模型/01_医院建筑与公共空间/Maya整改/Hospital-Assembled.ma");
+file -f  -ignoreVersion  -typ "mayaAscii" -o "E:/秉奇数字公司项目/山东畜牧兽医职业学院2026年虚拟仿真建设项目（1224）(二次)/02_三维模型/01_医院建筑与公共空间/Maya整改/Hospital-Assembled.ma";addRecentFile("E:/秉奇数字公司项目/山东畜牧兽医职业学院2026年虚拟仿真建设项目（1224）(二次)/02_三维模型/01_医院建筑与公共空间/Maya整改/Hospital-Assembled.ma", "mayaAscii");
+// 警告: file: E:/秉奇数字公司项目/山东畜牧兽医职业学院2026年虚拟仿真建设项目（1224）(二次)/02_三维模型/01_医院建筑与公共空间/Maya整改/Hospital-Assembled.ma line 1608663: 由于使用了“scene”标志，因此忽略了选定节点。 // 
+commandPort -securityWarning -name commandportDefault;
+onSetCurrentLayout "General";
+// Bifrost: Pre-loaded mayaUsdPlugin to access proper Maya USD libraries.
+// 警告: Loading Bifrost version 2.9.0.0-202401311748-78ae3f4 // 
+// 错误: Bifrost: The user's default publishing location does not exist: E:/秉奇数字公司项目/山东畜牧兽医职业学院2026年虚拟仿真建设项目（1224）(二次)/07_测试验收/.work/phase8/maya/home/Autodesk/Bifrost/Compounds // 
+// 警告: Bifrost: Loading library: Amino, from: Autodesk. // 
+// 警告: Bifrost: Loading library: bif, from: Autodesk. // 
+// 警告: Bifrost: Loading library: geometries, from: Autodesk. // 
+// 警告: Bifrost: Loading library: fluids, from: Autodesk. // 
+// 警告: Bifrost: Loading library: particles, from: Autodesk. // 
+// 警告: Bifrost: Loading library: file, from: Autodesk. // 
+// 警告: Bifrost: Loading library: mpm, from: Autodesk. // 
+// 警告: Bifrost: Loading library: boss, from: Autodesk. // 
+// 警告: Bifrost: Loading library: nucleus, from: Autodesk. // 
+// 警告: Bifrost: Loading library: simulation, from: Autodesk. // 
+// 警告: Bifrost: Loading library: riv_types, from: Autodesk. // 
+// 警告: Bifrost: Loading library: riv, from: Autodesk. // 
+// 警告: Bifrost: Loading library: scatter_pack, from: Autodesk. // 
+// 警告: Bifrost: Loading library: graphs, from: Autodesk. // 
+// 警告: Bifrost: Loading library: AminoMayaTranslation, from: Autodesk. // 
+// 警告: Bifrost: Loading library: bifrostObjectMayaTranslations, from: Autodesk. // 
+// 警告: Bifrost: Loading library: usd_pack, from: Autodesk. // 
+// 警告: Bifrost: Loading library: usdMayaTranslations, from: Autodesk. // 
+evalDeferred "shaderBallRendererMenuUpdate";
+import arnold
+import mtoa
+import mtoa.cmds.registerArnoldRenderer;mtoa.cmds.registerArnoldRenderer.registerArnoldRenderer()
+updateRenderOverride;
+import mtoa.viewport;mtoa.viewport.add_controls()
+select -r public_public_floor ;
+updateRendererUI;
+select -r public_slab public_public_floor public_entrance_plaza ;
+select -r public_public_floor ;
+select -r reception_carrier_top public_corridor_wall reception_carrier_frame1 canine_rebated_jambL1 reception_A11_10:hinge reception_A11_10:body public_slab reception_A11_10:rim reception_carrier_door_bar2 reception_carrier_door_bar3 public_public_floor reception_A11_10:lid reception_carrier_door_bar1 reception_carrier_door_bar6 canine_threshold public_protection_rail canine_jamb_stop public_outer_entry_wall2 canine_door_leaf reception_carrier_door_bar5 reception_reception_wallwork public_entrance_plaza canine_suite_floor reception_carrier_door_bar4 ;
+select -r public_slab public_public_floor public_entrance_plaza ;
+select -r reception_A12_11:body ;
+select -r reception_A12_11:body ;
+select -r reception_A12_11:body ;
+select -r reception_A12_11:lid ;
+select -r reception_A12_11:hinge public_slab lab_rebated_jambL1 public_public_floor reception_A12_11:body public_corridor_wall7 lab_suite_floor reception_A12_11:lid lab_door_leaf reception_front_care_station_drawer reception_front_care_station_carcass public_sanitary_skirt7 public_entrance_plaza reception_A12_11:rim lab_threshold reception_front_care_station_drawer1 lab_jamb_stop ;
+select -r reception_A12_11:body ;
+move -r 12.097052 -8.635203 -9.371442 ;
+select -r public_slab reception_A12_11:base_gasket public_public_floor reception_A12_11:body public_entrance_plaza reception_front_care_station_recessed_plinth ;
+select -r reception_A12_11:base_gasket ;
+select -r public_slab reception_A12_11:base_gasket public_public_floor reception_A12_11:body public_entrance_plaza ;
+select -r reception_A12_11:base_gasket ;
+select -r public_slab reception_A12_11:base_gasket public_public_floor reception_A12_11:body public_entrance_plaza ;
+select -r reception_A12_11:base_gasket ;
+select -r public_slab reception_A12_11:base_gasket public_public_floor reception_A12_11:body public_entrance_plaza ;
+select -r reception_front_care_station_drawer1 ;
+select -r reception_A12_11:lid ;
+select -r public_slab exotic_door_leaf exotic_A06_3:scale_platform exotic_suite_floor public_entrance_plaza ;
+move -r 6.965561 -3.152296 -4.697762 ;
+select -r reception_A06_5:scale_platform public_slab reception_fixture21 public_public_floor reception_fixture20 reception_front_care_station_drawer reception_fixture22 reception_front_care_station_carcass reception_A06_5:scale_body public_entrance_plaza ;

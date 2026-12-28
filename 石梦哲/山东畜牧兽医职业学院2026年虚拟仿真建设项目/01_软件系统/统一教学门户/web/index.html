@@ -1,0 +1,238 @@
+
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>虚拟仿真实训平台 · 山东畜牧兽医职业学院</title>
+<link rel="icon" href="data:,"><link rel="stylesheet" href="/portal/theme.css">
+<script type="importmap">{"imports":{"three":"/vendor/three.module.js"}}</script>
+<link rel="stylesheet" href="/portal/rfid-lab.css">
+
+<script defer src="/portal/basic-video.js"></script>
+
+<script type="module" src="/portal/app.js"></script>
+</head>
+<body>
+<header class="top">
+  <strong class="school-name">山东畜牧兽医职业学院</strong>
+  <nav id="nav" aria-label="平台导航" hidden>
+    <a href="#home">返回统一门户</a><a href="#overview">项目成果总览</a><a href="#topology">拓扑仿真</a><a href="#lab">基础实验</a><a href="#code">应用开发</a><a href="#rfid">RFID实验系统</a><a href="#learning">我的课程与成绩</a><a href="#tasks">教学任务</a><a id="nav-manage" href="#classroom" hidden>账号与班级管理</a><a id="nav-admin" href="#admin" hidden>管理工作台</a><a href="#courses">课程图谱</a><a href="/portal/careers">岗位图谱</a><a href="/portal/studio?subject=iot">智能体工作室</a>
+  </nav>
+  <div class="top-actions"><button id="theme" type="button" aria-pressed="false">深色</button><button id="account" type="button" hidden>退出</button></div>
+</header>
+<p id="alert" role="status" hidden></p>
+<main>
+<section id="login-panel" class="login-panel" hidden>
+  <div class="login-visual">
+    <figure class="login-hospital"><img src="/assets/reception-login.jpg" alt="宠物医院候诊大厅三维场景"><figcaption>宠物医院虚拟仿真</figcaption></figure>
+    <p class="login-systems"><span>物联网虚拟仿真实验</span><span>药物制剂生产技术</span><span>宠物医院虚拟仿真</span></p>
+  </div>
+  <div class="login-content">
+    <h1>登录虚拟仿真实训平台</h1>
+    <form id="login-form">
+      <label>账号<input name="username" required autocomplete="username" maxlength="40"></label>
+      <label>密码<span class="password-row"><input name="password" id="password" type="password" required autocomplete="current-password" maxlength="120"><button id="reveal" type="button" aria-controls="password" aria-pressed="false">显示</button></span></label>
+      <button class="primary" type="submit">登录</button>
+    </form>
+    <p id="login-error" role="status"></p>
+    <section id="demos" aria-labelledby="demo-heading" hidden><h2 id="demo-heading">演示账号 · 快速体验</h2><div id="demo-list"></div></section>
+  </div>
+</section>
+<div id="workspace" hidden>
+<section id="home-panel" class="page" hidden>
+  <section class="hero"><div><p>山东畜牧兽医职业学院</p><h1>虚拟仿真实训教学平台</h1><a class="overview-entry" href="#overview">项目成果总览 →</a></div><img src="/assets/reception-login.jpg" alt="项目候诊大厅实景"></section>
+  <section class="systems" aria-label="专业系统">
+    <a href="#topology"><small>拓扑编辑 · 设备认知</small><strong>物联网虚拟仿真实验平台</strong><span>进入工作台 <b>→</b></span></a>
+    <a href="/pharma/"><small>生产车间 · 安瓿处理</small><strong>药物制剂生产技术</strong><span>进入制药实训 <b>→</b></span></a>
+    <a href="/portal/enter-hospital"><small>三维场景 · 设备实训</small><strong>宠物医院虚拟仿真系统</strong><span>进入虚拟医院 <b>→</b></span></a>
+  </section>
+  <section class="systems" aria-label="物联网教学工作台">
+
+    <a href="#lab"><strong>物联网基础实验系统</strong><span>89 项教学模拟实验与操作记录</span></a>
+    <a href="#code"><strong>物联网应用开发教学实验系统</strong><span>四语言课程、开发接口与设备联调</span></a>
+    <a href="#rfid"><strong>RFID物联网实验教学系统</strong><span>设备认知、协议指令、硬件实验与开发案例</span></a>
+  </section>
+  <section class="home-bottom"><div><h2>最近保存的工程</h2><div id="recent"></div></div><div><h2>公共教学资源</h2><details id="published-materials" hidden></details><details id="iot-help"><summary>使用帮助</summary>
+<p>教师在“账号与班级管理”选择物联网体验班，在“教学任务”选择系统、实验、班级和分配对象。学生打开任务后按步骤执行，填写报告并提交。在“我的课程与成绩”查看反馈。</p>
+<p>手工连线时，点击电源输出端再点读写器电源端，连接 PC 串口与主机端、读写器射频端与标签端。点击“运行当前桌面”查看实际回读。可先使用读卡器模板观察端口。</p></details><div id="home-tasks"></div><a href="/portal/teach-media">移动示教</a><a id="remote-render-link" href="/portal/remote-render" hidden>WebRTC 远程实训</a><a href="/index.html?tool=assistant#assistant">本地 AI 助手</a><a id="manage" href="#classroom" hidden>统一账号与物联网班级管理</a></div></section>
+</section>
+<section id="overview-panel" class="page" hidden>
+  <header class="page-head desk-bar">
+    <div><h1>项目成果总览</h1><p id="outcome-identity"></p></div>
+    <div class="desk-bar">
+      <input type="search" id="outcome-keyword" placeholder="搜索系统、实验或教学资源" aria-label="搜索项目成果">
+      <select id="outcome-scope" aria-label="成果分类"></select>
+    </div>
+  </header>
+  <div id="outcome-list"></div>
+</section>
+<section id="courses-panel" class="page" hidden aria-labelledby="courses-heading">
+  <h1 id="courses-heading">课程图谱</h1>
+  <div class="actions">
+    <label>专业 <select id="course-subject"><option value="iot">物联网</option><option value="pharma">药物制剂</option><option value="hospital">宠物医院</option></select></label>
+    <label>搜索课程资源 <input id="course-search" type="search"></label>
+  </div>
+  <div class="course-graph">
+    <div id="course-nodes" aria-label="课程节点"></div>
+    <section id="course-detail" aria-live="polite"></section>
+  </div>
+</section>
+<section id="topology-panel" class="workbench" hidden>
+  <div class="work-title"><div><h1>拓扑工作台</h1><p>工程仿真 · 教学端口</p></div><div class="actions">
+    <button id="new-project">新建</button><button id="template">读卡器模板</button><select id="other-template" aria-label="更多工程模板"><option value="">更多模板</option><option value="15693">ISO 15693 读卡教学</option><option value="18000-6C">18000-6C 模拟识别</option><option value="125K">125K 模拟识别</option><option value="2.4G">2.4G 模拟识别</option><option value="wsn">WSN 采集和联动</option><option value="zigbee">Zigbee 颗粒物采集</option></select><button id="save-project" class="primary">保存</button>
+    <select id="projects" aria-label="打开工程"></select><button id="fullscreen">全屏</button>
+  </div></div>
+  <div class="toolbar actions">
+    <label>工程名 <input id="project-name" maxlength="80"></label><button id="new-board">添加桌面</button><button id="remove-board">删除桌面</button>
+    <button id="undo">撤销</button><button id="redo">重做</button><button id="copy">复制</button><button id="paste">粘贴</button><button id="delete">删除</button>
+    <select id="arrange" aria-label="排列方式"><option value="">排列选中节点</option><option value="left">左对齐</option><option value="right">右对齐</option><option value="top">上对齐</option><option value="bottom">下对齐</option><option value="horizontal">横向均布</option><option value="vertical">纵向均布</option><option value="front">置顶</option><option value="back">置底</option><option value="group">组合</option><option value="ungroup">取消组合</option></select>
+    <label>缩放 <input id="zoom" type="range" min="25" max="150" value="100" step="5"></label><button id="fit-canvas">适应画布</button>
+    <button id="export-project">导出 JSON</button><button id="import-project">导入 JSON</button><input id="graph-file" type="file" accept=".json" hidden>
+  </div>
+  <div class="editor">
+    <aside class="library" aria-labelledby="library-heading">
+      <div class="actions spread"><h2 id="library-heading">设备资源库</h2><button id="toggle-library" aria-expanded="true" aria-controls="library-body">收起</button></div>
+      <div id="library-body">
+        <label class="device-category">设备分类<select id="device-category"></select></label>
+        <input id="device-search" type="search" placeholder="名称、类别或接口" aria-label="搜索设备">
+        <label class="inline"><input id="all-devices" type="checkbox">显示未接入条目</label>
+        <p id="device-count" role="status"></p>
+        <div id="devices" tabindex="0" aria-label="设备列表"></div>
+        <button id="open-designer" class="primary">自定义设备设计器</button>
+      </div>
+    </aside>
+    <div class="panel-divider" id="library-divider" role="separator" aria-label="调整资源库宽度" aria-orientation="vertical" aria-valuemin="240" aria-valuemax="380" aria-valuenow="280" tabindex="0"></div>
+    <section class="center"><div id="boards" class="tabs"></div><div id="canvas-scroll" tabindex="0" aria-label="拓扑画布">
+      <div id="canvas"><svg id="wires" aria-hidden="true"></svg><div id="nodes"></div><div id="selection" hidden></div></div>
+    </div><p id="canvas-status" role="status">拖拽设备到画布，依次选择两个同类型端口连线。</p></section>
+    <div class="panel-divider" id="inspector-divider" role="separator" aria-label="调整属性面板宽度" aria-orientation="vertical" aria-valuemin="280" aria-valuemax="380" aria-valuenow="290" tabindex="0"></div>
+    <aside class="inspector" aria-labelledby="inspector-heading">
+      <div class="actions spread"><h2 id="inspector-heading">属性检查器</h2><button id="toggle-inspector" aria-expanded="true" aria-controls="inspector-body">收起</button></div>
+      <div id="inspector-body"><div id="properties"></div><div class="actions"><button id="clear-wires">断开选中节点连线</button><button id="view-device-model" type="button" hidden>观察三维样件</button></div></div>
+    </aside>
+  </div>
+  <section id="topology-assignment" hidden><h2 id="topology-task-title"></h2><p id="topology-task-guide"></p>
+    <label>实验报告<textarea id="topology-report" maxlength="4000" placeholder="说明接线、输入、实际读回结果与错误分析"></textarea></label>
+    <button id="submit-topology">提交拓扑实验报告</button><p id="topology-submit-status" role="status"></p></section>
+  <section class="console"><div class="actions"><strong>仿真控制台</strong><button id="toggle-console" aria-expanded="true" aria-controls="graph-output">收起输出</button><label>输入值 <input id="event-value" type="number" value="1" min="0" max="100"></label><button id="run-topology" class="primary">运行当前桌面</button></div><pre id="graph-output" aria-live="polite"></pre></section>
+</section>
+<section id="rfid-panel" class="page" hidden>
+  <header class="page-head"><h1>RFID物联网实验教学系统</h1>
+    <p>按主题选择课程。硬件实验可先做仿真练习，现场测量需连接配套器材。</p></header>
+  <section id="rfid-cases" hidden></section>
+  <div class="lesson-search"><label>协议<select id="rfid-protocol"></select></label><label>搜索实验<input id="rfid-search" type="search" placeholder="按实验名称筛选"></label></div>
+  <p id="rfid-scope"></p><div id="rfid-lessons" class="lesson-cards"></div>
+</section>
+<section id="learning-panel" class="page" hidden>
+  <header class="page-head"><h1>我的课程与成绩</h1><p>显示已加入的班级、教师任务、实际实验提交及教师评价。</p></header>
+  <div id="my-courses"></div><div id="my-results"></div>
+</section>
+<section id="lab-panel" class="page learning" hidden>
+  <header class="page-head"><h1 id="active-system-title">物联网基础实验系统</h1><a id="lab-return" href="#lab">返回实验目录</a></header>
+  <header class="page-head"><p>使用项目内置测试标签、模拟积分和进程内通信。</p>
+    <details><summary>RFID 物联网实验教学系统</summary>
+      <p>选择 RFID 协议进入对应实验。设备与串口为教学模拟，20 套实体设备及硬件实验须现场验证。</p>
+      <div id="rfid-experiment-links" class="actions"></div>
+    </details>
+  </header>
+  <div class="lesson-layout">
+    <aside><h2>实验目录</h2><select id="lab-group" aria-label="实验类别"></select><div id="lab-list"></div></aside>
+    <article><h2 id="lab-title"></h2><p id="lab-scope"></p><details id="lesson-guide" open>
+    <summary>实验目标、原理、设备和开发指导</summary><div id="lesson-metadata"></div>
+    <a href="#topology" id="lesson-topology">打开对应拓扑</a> <a href="#code">查看配套教学资源</a></details><details id="lab-resource" hidden>
+      <summary>实验参考与指导</summary><h3>实验参考</h3><p id="lab-resource-reference"></p>
+      <h3>实验指导</h3><p id="lab-resource-guide"></p></details><p id="active-instructions"></p><progress id="lab-progress" max="1" value="0"></progress><p id="lab-status" role="status"></p>
+      <ol id="step-list"></ol><form id="lab-command" hidden>
+        <div class="actions"><label>操作 <select name="op"></select></label><label>输入 <input name="value" maxlength="80"></label><label>数据块 <input name="block" type="number"></label></div>
+        <details><summary>进程内串口配置</summary><div class="actions"><label>波特率 <input name="baud" type="number" value="9600"></label><label>数据位 <select name="bits"><option>8</option><option>7</option></select></label><label>校验 <select name="parity"><option value="N">无校验（N）</option><option value="E">偶校验（E）</option><option value="O">奇校验（O）</option></select></label><label>停止位 <select name="stop"><option>1</option><option>2</option></select></label><label>超时配置（毫秒） <input name="timeout" type="number" value="1000" min="1" max="5000"></label></div></details>
+        <div class="actions"><button type="submit" class="primary">执行操作</button><button type="button" id="restart-lab">重新实验</button><button type="button" id="save-practice" disabled>保存练习报告</button><button type="button" id="submit-lab" hidden>提交给教师</button></div>
+      </form>
+      <section id="development-actions" hidden>
+        <h3>接口联调</h3><p>修改 JSON 中的 value 设置输入，运行整组请求。每次从初始状态执行。操作名对应下方接口请求。</p>
+        <label>操作序列<textarea id="action-input" rows="8" maxlength="30000"></textarea></label>
+        <button type="button" id="run-actions">执行操作序列</button><p id="development-status" role="status"></p>
+      </section>
+      <label>实验报告<textarea id="lab-report" maxlength="4000" placeholder="填写实验输入、实际输出、遇到的错误和结论"></textarea></label>
+      <details><summary>本次实际接口请求与响应</summary><pre id="lab-http"></pre></details>
+      <section class="console"><div class="actions"><h3>实验日志</h3><select id="display-mode" aria-label="报文显示"><option value="text">文本</option><option value="hex">十六进制</option></select></div><pre id="packets" aria-live="polite"></pre></section>
+      <details id="practice-history"><summary>我的练习报告</summary><div id="practice-reports"></div><pre id="practice-result"></pre></details>
+    </article>
+  </div>
+</section>
+<section id="tasks-panel" class="page" hidden>
+  <header class="page-head"><h1>教学任务及学习记录</h1><p>实验提交由服务端重算并保存，可在此查看教师反馈。</p><p id="observer-tasks" hidden>当前是验收观察账号。体验发布和管理，请退出后选择教师体验账号。</p></header>
+  <details id="publish-drawer" hidden><summary>发布实验任务</summary><form id="publish" hidden><h2>发布实验</h2><div class="actions">
+    <label>教学系统<select name="system" required></select></label>
+    <label id="publish-language-label" hidden>开发语言<select name="language"></select></label>
+    <label>班级 <select name="class_id" required></select></label><label>分配对象 <select name="student_id"></select></label><label>实验 <select name="lab" required></select></label>
+    <label>实验资源 <select name="resource_id"></select></label>
+    <label>任务名称 <input name="title" maxlength="80" required></label></div>
+    <label>实验要求 <textarea name="instructions" maxlength="600" required></textarea></label><button class="primary" type="submit">保存任务</button><button id="cancel-edit" type="button" hidden>取消编辑</button>
+  </form></details>
+  <div class="desk-bar"><label>按教学系统查看<select id="task-system-filter"></select></label><input id="task-search" type="search" aria-label="搜索教学任务" placeholder="搜索班级、实验或任务"></div><p id="task-statistics"></p><div id="tasks"></div>
+  <section id="iot-teacher-tools" hidden>
+    <h2>实验资源与终端</h2>
+    <p id="iot-teacher-status" role="status"></p>
+    <div class="lesson-layout">
+      <section>
+        <h3>我的实验资源</h3>
+        <details id="iot-resource-form-drawer"><summary>添加实验资源</summary><form id="iot-resource-form">
+          <label>标题 <input name="title" required maxlength="80"></label>
+          <label>关联实验 <select name="lab" required></select></label>
+          <label>实验参考 <textarea name="reference" required maxlength="2000"></textarea></label>
+          <label>实验指导 <textarea name="guide" required maxlength="4000"></textarea></label>
+          <div class="actions"><button class="primary" type="submit">保存实验资源</button><button type="reset">新建资源</button></div>
+        </form></details>
+        <div id="iot-resources"></div>
+      </section>
+      <section>
+        <h3>班级学生终端</h3>
+        <details id="iot-client-form-drawer"><summary>添加学生终端</summary><form id="iot-client-form">
+          <label>班级 <select name="class_id" required></select></label>
+          <label>终端名称 <input name="label" required maxlength="80"></label>
+          <label>电脑 IP 地址 <input name="address" required maxlength="48" placeholder="例如 192.0.2.10"></label>
+          <div class="actions"><button class="primary" type="submit">保存终端</button><button type="reset">新建终端</button></div>
+        </form></details>
+        <div id="iot-clients"></div>
+      </section>
+    </div>
+  </section>
+</section>
+<section id="classroom-panel" class="page" hidden>
+  <header class="page-head desk-bar"><div><h1>物联网账号与班级管理</h1><p id="classroom-role"></p></div><div id="desk-stats"></div></header>
+  <p id="classroom-status" role="status"></p>
+  <div id="classroom-tools"></div>
+</section>
+<section id="admin-panel" class="admin-shell" hidden aria-label="管理员工作台">
+  <aside class="admin-sidebar"><div class="admin-brand">系统管理</div><nav id="admin-menu" aria-label="管理模块"></nav><a href="#home" class="admin-return">返回统一门户</a></aside>
+  <div class="admin-main"><header class="admin-top"><div><h1 id="admin-title">管理工作台</h1><p id="admin-subtitle"></p></div><div id="admin-identity"></div></header><div id="admin-content" aria-live="polite"></div></div>
+</section>
+<section id="code-panel" class="page" hidden>
+  <header class="page-head"><h1>物联网应用开发教学实验系统</h1><p>按语言查看教学资源，并进入实验工作台操作模拟设备。</p></header>
+  <div class="tabs" id="languages" aria-label="开发语言"></div>
+  <section id="code-cases" hidden></section>
+  <div class="lesson-search"><label>实验类别<select id="development-protocol"></select></label><label>搜索开发实验<input id="development-search" type="search" placeholder="按实验名称筛选"></label></div>
+   <div class="lesson-layout"><aside><h2>开发实验</h2><div id="code-labs"></div><h2>配套教学资源</h2><div id="code-files"></div><section id="client-lessons" hidden><h2>配套客户端案例</h2><p id="case-description"></p><div id="client-cases"></div></section></aside>
+  <article><h2 id="code-title"></h2><p id="code-status"></p><div class="actions"><a id="code-download" class="button" download hidden>下载资源</a><a href="/portal/studio?subject=iot">物联网 AI 教学辅助</a><a href="/index.html?tool=assistant#assistant">打开本地 AI 助手</a></div><div id="source"></div></article></div>
+</section>
+</div>
+</main>
+<dialog id="designer"><form id="design-form"><div class="actions spread"><h2>自定义设备设计器</h2><button id="close-designer" type="button">关闭</button></div>
+  <div class="design-layout"><div><label>设备名称<input name="name" maxlength="80" required></label><div class="design-fields">
+      <label>轮廓颜色<input name="color" type="color" value="#438ec2"></label>
+      <label>设备字色<input name="text_color" type="color" value="#243746"></label>
+      <label>字号<input name="font" type="number" min="10" max="20" value="13" required></label>
+      <label>宽度<input name="width" type="number" min="80" max="240" value="134" required></label>
+      <label>端口位置<select name="port_layout"><option value="bottom">名称下方</option><option value="top">名称上方</option><option value="right">名称右侧</option></select></label>
+  </div>
+  <label>接收事件后的行为<select name="action"><option value="echo">回显输入</option><option value="invert">布尔取反</option><option value="count">统计连接数</option></select></label>
+  <div id="design-ports"></div><button id="add-port" type="button">添加端口</button>
+  <div class="actions"><button class="primary" type="submit">保存到设备库</button><button id="export-device" type="button">导出设备</button><button id="import-device" type="button">导入设备</button><input id="device-file" type="file" accept=".json" hidden></div></div>
+  <div><h3>外观预览</h3><div id="design-preview"></div><h3>事件接口</h3><p>连接相同类型的端口后，在拓扑控制台提交测试输入。</p><p id="design-status" role="status"></p></div></div>
+</form></dialog>
+<dialog id="device-model"><div class="actions spread"><h2 id="model-title"></h2><form method="dialog"><button>关闭三维观察</button></form></div>
+  <p>方案样件 · 外形和尺寸待实物核定</p>
+  <p id="model-status" role="status"></p><div id="model-stage"></div>
+</dialog>
+</body></html>
+

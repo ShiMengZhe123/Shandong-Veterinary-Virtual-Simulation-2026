@@ -1,0 +1,194 @@
+{
+  "references": {
+    "A25": {
+      "model": "Thermo Scientific mySPIN 6（75004061）",
+      "manufacturer": "Thermo Fisher Scientific",
+      "dimensions_mm": {
+        "width": 128,
+        "depth": 153,
+        "height": 104
+      },
+      "structure": "上盖、可更换转子、型号自带上盖联锁。",
+      "source": "https://www.thermofisher.com/order/catalog/product/75004061",
+      "checked": "2026-12-07",
+      "rights": "厂商公开规格事实，自行转述，未打包手册或图片"
+    },
+    "A28": {
+      "model": "Evident CX23 双目版",
+      "manufacturer": "Evident",
+      "dimensions_mm": {
+        "width": 198,
+        "depth": 398,
+        "height": 386
+      },
+      "structure": "双目观察头、四位物镜转盘、载物台、同轴粗细调焦和透射 LED。",
+      "source": "https://evidentscientific.com/en/products/upright/cx23",
+      "checked": "2026-12-07",
+      "rights": "厂商公开规格事实，自行转述，未打包手册或图片"
+    },
+    "A06": {
+      "model": "Marsden V-100",
+      "manufacturer": "Marsden Weighing",
+      "dimensions_note": "715 × 410 × 40 mm（平台）",
+      "structure": "低台面、外接读数装置。",
+      "source": "https://www.marsden-weighing.co.uk/products/marsden-v-100-veterinary-scale",
+      "checked": "2026-12-07",
+      "rights": "公开厂商事实与自主转述"
+    },
+    "A15": {
+      "model": "Littmann Classic III 5620",
+      "manufacturer": "3M",
+      "dimensions_note": "总长约 690 mm",
+      "structure": "耳件、耳管、柔性导音管和双面胸件。",
+      "source": "https://multimedia.3m.com/mws/media/2153946O/my-3m-littmann-classic-iii-stethoscope.pdf",
+      "checked": "2026-12-07",
+      "rights": "公开厂商事实与自主转述"
+    },
+    "A16": {
+      "model": "Eco Temp Basic MC-246-E4",
+      "manufacturer": "OMRON",
+      "dimensions_note": "该公开产品页未列本轮可核的完整尺寸",
+      "structure": "圆头探头、机身、温度读数与可换电池。此处仅参照人用产品外形，兽用型号待校方确认。",
+      "source": "https://www.omron-healthcare.com/products/eco-temp-basic",
+      "checked": "2026-12-07",
+      "rights": "公开厂商事实与自主转述"
+    },
+    "A19": {
+      "model": "Midmark 电动 V-Top 50 英寸型号 100-3041-01",
+      "manufacturer": "Midmark",
+      "dimensions_note": "台面 1,270 × 508 mm，高度 749.3～1,054.1 mm",
+      "structure": "V 形分面、中央排液槽及电动支柱。与本项目通用平面结构不同，只用于比较。",
+      "source": "https://www.midmark.com/animal-health/products/tables/detail/v-top-surgery-table-with-adjustable-electric-column",
+      "checked": "2026-12-07",
+      "rights": "公开厂商事实与自主转述"
+    },
+    "A21": {
+      "model": "Matrx VMS 小动物麻醉机",
+      "manufacturer": "Midmark",
+      "dimensions_note": "本轮只引产品结构，未确认整机规格",
+      "structure": "支架、流量计、压力表与吸收罐可作为部件标注参考。",
+      "source": "https://www.midmark.com/docs/default-source/documents/10578100.pdf",
+      "checked": "2026-12-07",
+      "rights": "公开厂商事实与自主转述"
+    },
+    "A26": {
+      "model": "BC-30 Vet",
+      "manufacturer": "Mindray Animal Medical",
+      "dimensions_note": "该兽用产品页未列完整外形尺寸",
+      "structure": "触摸显示面板以及开放式样本入口。",
+      "source": "https://backstage.mindray.com/en/product/BC-30_Vet",
+      "checked": "2026-12-07",
+      "rights": "公开厂商事实与自主转述"
+    }
+  },
+  "knowledge": [
+    {
+      "id": "ops:ct",
+      "title": "CT 仿真实训 · 检查床操作",
+      "source": "本工程 CT 工作台操作说明，采购包 3 阶段四",
+      "body": "CT 检查床在仿真视图中沿滑轨移动。按前进后确认实际位移，中途停止可保留当前行程。规定达到前限位的步骤必须等自动停止，提前停止可继续向前，当前步骤不通过。选择后退直至原位。复位会让床板回原位，未完成的操作段需要重做。仅适用于本系统仿真界面。"
+    },
+    {
+      "id": "ops:records",
+      "title": "设备实训 · 步骤、行程和记录",
+      "source": "本工程实训状态与记录说明，采购包 3 阶段四",
+      "body": "左栏显示已通过步骤数量与比例，右栏显示设备行程或运行状态，底部显示学习记录状态。通过后登录用户可保存，提交失败可重试，未登录只保留本次会话。手术台可升高、下降、停止和复位。倾角未开放。住院监测波形为教学模拟。"
+    },
+    {
+      "id": "ref:A25",
+      "title": "离心机结构 · mySPIN 6 厂商公开参考",
+      "source": "Thermo Fisher Scientific · https://www.thermofisher.com/order/catalog/product/75004061 · 2026-12-07",
+      "body": "在化验室认识离心机的上盖、机身、转子和样本位置。mySPIN 6 是公开的台式小型参考型号。厂家公布的尺寸为宽 128、深 153、高 104 mm，公开资料说明转子可更换，设备具有上盖联锁。平台离心机用于结构认知，尺寸不代表校方实物。请勿将程序演示当作实验操作规程。"
+    },
+    {
+      "id": "ref:A28",
+      "title": "显微镜结构 · CX23 厂商公开参考",
+      "source": "Evident · https://evidentscientific.com/en/products/upright/cx23 · 2026-12-07",
+      "body": "在化验室认识显微镜目镜、物镜转盘、载物台和调焦旋钮。CX23 双目版作为公开的教学显微镜参考型号，公开尺寸为宽 198、深 398、高 386 mm。公开资料说明它采用透射 LED、四位物镜转盘及同轴粗细调焦结构。此资料用于结构认知，不是实验操作规程。"
+    },
+    {
+      "id": "ref:A06",
+      "title": "Marsden V-100 · 厂商结构参考",
+      "source": "Marsden Weighing · https://www.marsden-weighing.co.uk/products/marsden-v-100-veterinary-scale · 2026-12-07",
+      "body": "Marsden V-100 的公开参考规格：715 × 410 × 40 mm（平台）。低台面、外接读数装置。 本资料用于认识部件；采购型号及专业操作待校方确认。"
+    },
+    {
+      "id": "ref:A15",
+      "title": "Littmann Classic III 5620 · 厂商结构参考",
+      "source": "3M · https://multimedia.3m.com/mws/media/2153946O/my-3m-littmann-classic-iii-stethoscope.pdf · 2026-12-07",
+      "body": "Littmann Classic III 5620 的公开参考规格：总长约 690 mm。耳件、耳管、柔性导音管和双面胸件。 本资料用于认识部件；采购型号及专业操作待校方确认。"
+    },
+    {
+      "id": "ref:A16",
+      "title": "Eco Temp Basic MC-246-E4 · 厂商结构参考",
+      "source": "OMRON · https://www.omron-healthcare.com/products/eco-temp-basic · 2026-12-07",
+      "body": "Eco Temp Basic MC-246-E4 的公开参考规格：该公开产品页未列本轮可核的完整尺寸。圆头探头、机身、温度读数与可换电池。此处仅参照人用产品外形，兽用型号待校方确认。 本资料用于认识部件；采购型号及专业操作待校方确认。"
+    },
+    {
+      "id": "ref:A19",
+      "title": "Midmark 电动 V-Top 50 英寸型号 100-3041-01 · 厂商结构参考",
+      "source": "Midmark · https://www.midmark.com/animal-health/products/tables/detail/v-top-surgery-table-with-adjustable-electric-column · 2026-12-07",
+      "body": "Midmark 电动 V-Top 50 英寸型号 100-3041-01 的公开参考规格：台面 1,270 × 508 mm，高度 749.3～1,054.1 mm。V 形分面、中央排液槽及电动支柱。与本项目通用平面结构不同，只用于比较。 本资料用于认识部件；采购型号及专业操作待校方确认。"
+    },
+    {
+      "id": "ref:A21",
+      "title": "Matrx VMS 小动物麻醉机 · 厂商结构参考",
+      "source": "Midmark · https://www.midmark.com/docs/default-source/documents/10578100.pdf · 2026-12-07",
+      "body": "Matrx VMS 小动物麻醉机 的公开参考规格：本轮只引产品结构，未确认整机规格。支架、流量计、压力表与吸收罐可作为部件标注参考。 本资料用于认识部件；采购型号及专业操作待校方确认。"
+    },
+    {
+      "id": "ref:A26",
+      "title": "BC-30 Vet · 厂商结构参考",
+      "source": "Mindray Animal Medical · https://backstage.mindray.com/en/product/BC-30_Vet · 2026-12-07",
+      "body": "BC-30 Vet 的公开参考规格：该兽用产品页未列完整外形尺寸。触摸显示面板以及开放式样本入口。 本资料用于认识部件；采购型号及专业操作待校方确认。"
+    }
+  ],
+  "jobs": [
+    {
+      "id": "ref:bls-technician",
+      "public": true,
+      "title": "兽医技术人员（美国职业资料）",
+      "category": "国外职业参考·兽医技术",
+      "source": "美国劳工统计局 Occupational Outlook Handbook · https://www.bls.gov/ooh/healthcare/veterinary-technologists-and-technicians.htm · 2026-12-07 · 联邦公开职业描述，自行转述",
+      "module": "imaging",
+      "summary": "公开职业描述涵盖由执业兽医监督的影像和实验室辅助工作，如协助 X 射线检查和样本检验。以下为平台内部课程映射，待学校确认。未使用招聘、薪酬或市场数量。",
+      "skills": [
+        {
+          "skill": "影像设备识别",
+          "knowledge": "认识 X 射线影像设备与影像科工作区。",
+          "level": "基础",
+          "category": "影像辅助"
+        },
+        {
+          "skill": "记录检查结果",
+          "knowledge": "按机构要求处理设备检查记录。",
+          "level": "进阶",
+          "category": "记录"
+        }
+      ]
+    },
+    {
+      "id": "ref:bls-assistant",
+      "public": true,
+      "title": "兽医助理与实验动物护理人员（美国职业资料）",
+      "category": "国外职业参考·动物照护",
+      "source": "美国劳工统计局 Occupational Outlook Handbook · https://www.bls.gov/ooh/healthcare/veterinary-assistants-and-laboratory-animal-caretakers.htm · 2026-12-07 · 联邦公开职业描述，自行转述",
+      "module": "ward",
+      "summary": "公开职业描述涵盖日常动物照护、工作区清洁、设备准备及恢复过程观察。平台只关联设备认知和记录能力，具体职责由学校和实训场所认定。",
+      "skills": [
+        {
+          "skill": "护理区设备认知",
+          "knowledge": "辨认护理站及监测设备。",
+          "level": "基础",
+          "category": "临床后勤"
+        },
+        {
+          "skill": "观察和记录",
+          "knowledge": "了解恢复观察与记录责任的区别。",
+          "level": "进阶",
+          "category": "记录"
+        }
+      ]
+    }
+  ]
+}

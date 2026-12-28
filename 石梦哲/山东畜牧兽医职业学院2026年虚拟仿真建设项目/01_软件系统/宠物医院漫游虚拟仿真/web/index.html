@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,"><title>山东畜牧兽医职业学院宠物医院虚拟仿真实训教学平台</title>
+<link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/phase-six.css"><link rel="stylesheet" href="/platform.css">
+<script type="importmap">{"imports":{"three":"/vendor/three.module.js","three/addons/":"/vendor/addons/"}}</script>
+</head>
+<body>
+
+<section id="login-page" class="login-layout" aria-labelledby="login-title" hidden>
+  <div class="login-brand">
+    <header class="login-identity"><span class="mark" aria-hidden="true">✚</span>
+    <div><strong>山东畜牧兽医职业学院</strong><span>宠物医院虚拟仿真实训教学平台</span></div></header>
+    <figure class="login-showcase">
+      <img id="login-scene-render" src="/assets/reception-login.jpg" alt="本项目候诊大厅三维实景渲染" width="1280" height="800">
+      <figcaption>候诊大厅 · 本项目三维场景</figcaption>
+    </figure>
+  </div>
+  <div class="login-panel">
+    <div class="login-panel-inner">
+      <h1 id="login-title">登录实训平台</h1>
+      <p class="login-subtitle">使用学校分配的账号登录。</p>
+      <form id="login-form">
+        <label>用户账号<input name="username" autocomplete="username" required maxlength="40" placeholder="输入账号"></label>
+        <label for="login-password">登录密码</label>
+        <div class="login-password-field"><input id="login-password" name="password" type="password" autocomplete="current-password" required maxlength="120" placeholder="输入密码">
+          <button id="login-reveal" type="button" aria-controls="login-password" aria-pressed="false">显示</button></div>
+        <label class="login-remember"><input name="remember" type="checkbox">记住账号</label>
+        <button id="login-submit" type="submit">登录系统</button>
+        <p id="login-status" aria-live="polite"></p>
+      </form>
+      <section id="login-demos" hidden>
+        <h2>本地演示账号</h2><p>公用密码 <code id="login-demo-password"></code>。本次演示记录随服务退出清空。</p>
+        <div id="login-demo-accounts"></div>
+      </section>
+      <button id="login-browse" type="button">返回首页</button>
+    </div>
+  </div>
+</section>
+<header class="platform-header">
+<a class="brand" href="#home"><span class="mark" aria-hidden="true">✚</span><span><small>山东畜牧兽医职业学院</small><strong>宠物医院虚拟仿真实训教学平台</strong></span></a>
+<nav class="platform-nav" aria-label="平台导航"><a href="#home">首页</a><a href="#hospital">虚拟医院</a><a href="#training">实训中心</a><a href="#anatomy-hub">犬猫解剖</a><a href="#assistant">AI智能助手</a><a href="#study">学习中心</a><a href="#teaching" id="teacher-link" hidden>教学管理</a><a href="#help">使用帮助</a></nav>
+<div class="header-actions"><a id="return-unified" class="link-button" hidden>返回统一门户</a><a id="hospital-teach-media" class="link-button" hidden>移动示教</a><button type="button" id="account-button">登录</button></div>
+</header>
+<div id="platform-alert" role="status" hidden></div>
+<div id="hospital-stage">
+<section id="home-intro" class="platform-width">
+<h1>宠物医院<br>虚拟仿真实训</h1>
+<p>漫游医院科室、观察医疗设备，完成教师发布的操作练习与考核。</p>
+<div class="action-row"><a class="link-button accent-button" href="#hospital">进入虚拟医院</a><button id="home-map" type="button">查看医院地图</button></div>
+</section>
+<div id="task-banner" role="status" hidden></div>
+<main id="hospital-panel" aria-label="虚拟医院">
+<aside class="department-rail" aria-label="十一科室导航"><h2>科室导航</h2><nav id="department-links"></nav></aside>
+<section class="viewport" aria-label="宠物医院三维场景">
+<div id="scene"></div><span class="live-preview-label">候诊大厅实景</span>
+<div class="view-top"><span id="room">候诊前台</span><div class="navigation"><select id="navigation" aria-label="科室导航"><option value="" disabled>选择目的地</option></select><button id="open-map">医院地图</button><button id="toggle-departments" type="button" aria-expanded="true">科室</button><button id="toggle-inspector" type="button" aria-expanded="true">设备</button><label class="sr-only" for="view-quality">画质</label><select id="view-quality"><option value="low">流畅</option><option value="standard">均衡</option><option value="high" selected>高清</option></select><button id="view-fullscreen" type="button">全屏</button><button id="door-control" type="button" aria-keyshortcuts="E" hidden>门扇</button><button id="open-modules" disabled>实训任务</button><button id="reset">返回前台</button></div></div>
+<div class="view-tools"><button id="view-reset" type="button">复位视角</button><button id="roaming-view" type="button" aria-pressed="false" disabled>切换第三人称</button><button id="environment-motion" type="button" aria-pressed="false">暂停环境动效</button><button id="view-assistant" type="button">问 AI</button></div>
+<button id="minimap" type="button" aria-label="查看医院地图"><span class="minimap-plan" aria-hidden="true"><span class="minimap-hall"></span><span id="minimap-marker"></span></span><span>医院平面图</span></button>
+<div class="view-bottom"><span id="view-help">WASD 或方向键行走 · 拖动转向 · 靠近门扇自动开启</span>
+<div id="move-stick" aria-label="触屏行走摇杆"><span></span></div><div class="controls" aria-label="行走控制"><button data-key="KeyA" aria-label="向左">←</button><button data-key="KeyW" aria-label="向前">↑</button><button data-key="KeyS" aria-label="向后">↓</button><button data-key="KeyD" aria-label="向右">→</button></div></div>
+</section>
+<aside class="room-inspector">
+<div class="action-row"><p class="eyebrow" id="training-room">候诊前台</p><button id="records">学习记录</button></div><section id="scale-panel" hidden><h2>电子秤模拟称重</h2>
+<ol id="steps"><li>进入诊室，点选电子秤</li><li>点选归零键</li><li>点选秤台，模拟称重</li><li>保存学习记录</li></ol>
+<div class="reading"><span>模拟重量</span><output id="weight">—</output><span>kg</span></div>
+<button class="primary" id="save" disabled>保存学习记录</button><button id="again" hidden>开始新一轮</button>
+</section>
+<p id="status" role="status">正在加载场景</p>
+<div id="room-learning" hidden>
+<h2>本科室设备</h2><div id="room-devices"></div><button id="room-extensions" type="button" hidden>科室软件</button><div class="action-row"><button id="room-jobs" hidden>岗位能力</button><a id="room-jobs-window" class="link-button" href="#jobs" target="_blank" rel="noopener" hidden>新窗口查看岗位</a><button id="room-knowledge" hidden>资料检索</button><button id="room-assistant" type="button">问 AI</button></div>
+<button id="anatomy-entry" hidden>犬科解剖</button><button id="reception-guide" hidden>接待导览</button><button id="room-guide" hidden>科室导览</button>
+<button id="ambient-audio-toggle" type="button" aria-pressed="false">模拟环境音</button>
+<audio id="ambient-audio" loop preload="none" src="/assets/teaching/hospital-ambience-simulated.wav"></audio>
+</div>
+</aside>
+</main>
+<section id="lesson" class="training-workspace platform-width" aria-labelledby="lesson-title" hidden>
+<header class="training-header">
+<div><p id="lesson-room" class="workspace-caption"></p><h1 id="lesson-title" tabindex="-1"></h1></div>
+<div class="action-row"><button id="lesson-modules" type="button">实训任务</button><button id="lesson-assistant" type="button">问 AI</button><button id="lesson-close" type="button">返回科室</button></div>
+</header>
+<div class="training-grid">
+<section class="training-steps" aria-label="任务与操作步骤">
+<h2 id="lesson-task-title">学习步骤</h2><p id="lesson-progress" role="status"></p>
+<progress id="lesson-progress-bar" value="0" max="1" aria-label="已通过步骤"></progress>
+<p id="lesson-completion" class="training-progress-caption"></p>
+<ol id="lesson-steps"></ol>
+<div class="lesson-buttons"><button id="lesson-complete" class="accent-button">确认本步</button><button id="lesson-restart">重新学习</button></div>
+</section>
+<section class="training-stage" aria-label="三维设备视图">
+<div class="training-stage-header"><span>三维设备</span><div class="action-row"><button id="lesson-grid" type="button" aria-pressed="false">观察网格</button><button id="lesson-fullscreen" type="button">全屏观察</button><button id="lesson-reset-view" type="button">复位视角</button></div></div>
+<div id="lesson-view"></div>
+<p id="lesson-view-help">拖动旋转 · 滚轮或双指缩放 · 点选部件</p>
+<p id="lesson-mobile-step"></p>
+</section>
+<section class="training-inspector" aria-label="部件、操作与教学资源">
+<section id="lesson-operation" hidden><h2 id="lesson-operation-title">设备操作</h2>
+<p id="lesson-operation-note" class="field-note"></p>
+<output id="lesson-position" aria-live="off"></output><progress id="lesson-position-bar" max="100" value="0" aria-label="仿真行程"></progress>
+<div id="lesson-operation-buttons" class="lesson-buttons"></div></section>
+<details id="lesson-components"><summary>模型部件</summary><div id="lesson-parts" class="part-list"></div>
+<div class="lesson-buttons"><button id="lesson-focus">聚焦</button><button id="lesson-isolate" aria-pressed="false">单独显示</button><button id="lesson-restore">恢复部件</button></div>
+<p id="lesson-part-status" class="field-note" role="status"></p></details>
+<details id="lesson-materials" open><summary>学习资源</summary>
+<p id="lesson-content"></p><p id="lesson-notice" class="field-note"></p>
+<dl class="lesson-media-status">
+<div><dt>文字</dt><dd id="lesson-text-status"></dd></div>
+<div><dt>动画</dt><dd id="lesson-animation-status"></dd></div>
+<div><dt>视频</dt><dd id="lesson-video-status"></dd></div>
+</dl>
+<div class="lesson-buttons"><select id="lesson-animations" aria-label="设备动画" hidden></select><button id="lesson-preview" hidden>播放部件动画</button></div>
+<video id="lesson-video" controls preload="none" hidden></video>
+<details id="lesson-authored-steps" hidden><summary>教师编写的学习说明</summary><ol></ol></details>
+<section id="lesson-reference" hidden><p id="lesson-reference-text" class="field-note"></p><a id="lesson-reference-link" target="_blank" rel="noreferrer">生产商公开资料</a></section>
+</details>
+</section>
+</div>
+<footer class="training-footer"><div><p id="lesson-feedback" role="status"></p><p class="training-progress-caption">记录状态 <span id="lesson-save-state" role="status">尚未提交</span></p></div><div class="action-row"><button id="lesson-retry-save" type="button" hidden>重新保存</button><button id="lesson-records" type="button">学习记录</button></div></footer>
+</section>
+</div>
+<section id="home-content" class="platform-width panel-stack">
+<div><div class="section-heading"><h2>实训模块</h2><a href="#study">查看我的任务</a></div><div id="home-modules" class="card-grid"></div></div>
+<div class="home-departments"><h2>医院科室</h2><div id="home-rooms" class="room-links"></div></div>
+<div class="card-grid"><div class="platform-card"><h2>医疗设备学习</h2><p id="device-count"></p><button id="equipment-entry">按科室浏览设备</button></div>
+<div class="platform-card"><h2>犬猫解剖</h2><div id="home-anatomy-links" class="action-row"></div></div>
+<div class="platform-card"><h2>AI 智能助手</h2><p id="home-ai-status">本机 Ollama 教学问答</p><a class="link-button" href="#assistant">打开教学助手</a><button id="knowledge-button" hidden>进入知识检索</button><button id="workflow-entry" hidden>教学 AI 工作流</button></div>
+<div class="platform-card"><h2>岗位能力分析</h2><p id="jobs-status">正在读取配置</p><button id="jobs-button" hidden>查看岗位能力</button></div></div>
+<div class="platform-card"><h2>我的学习概况</h2><div id="home-recent"></div><a href="#study">查看任务与记录</a></div>
+</section>
+<section id="study-panel" class="platform-width panel-stack" hidden><h1>学生学习中心</h1><div id="study-content"></div></section>
+<section id="teaching-panel" class="platform-width panel-stack" hidden><h1 id="teaching-title">教师工作台</h1><div id="teaching-content"></div></section>
+<section id="help-panel" class="platform-width panel-stack" hidden><h1>使用帮助</h1><div class="platform-card">
+<h2>漫游操作</h2><p>使用 WASD 或方向键移动，拖动调整视角，滚轮或双指缩放。手机端支持虚拟摇杆。可从地图快速前往科室。</p>
+<h2>学习与考核</h2><p>登录后打开学习中心，选择班级任务并进入目标设备。练习显示当前操作提示。考核由教师审校后发布，完成时自动保存成绩和错误步骤。</p>
+<h2>首次使用</h2><p>从项目根目录双击统一入口。空白系统使用启动窗口显示的初始化码创建首位管理员，由管理员建立教师和学生账号。</p>
+</div></section>
+<dialog id="account-dialog"><div class="dialog-head"><h2 id="account-title">账号</h2><form method="dialog"><button>关闭</button></form></div><div id="account-body"></div></dialog>
+<dialog id="resource-dialog"><div class="dialog-head"><h2 id="resource-title"></h2><form method="dialog"><button>关闭</button></form></div><div id="resource-body"></div></dialog>
+
+<dialog id="history"><div class="dialog-head"><h2>学习记录</h2><form method="dialog"><button>关闭</button></form></div><div id="entries"></div></dialog>
+<dialog id="reception-dialog">
+  <div class="dialog-head"><h2>院内导览</h2><form method="dialog"><button>关闭</button></form></div>
+  <p class="map-caption">本地导航 · 使用医院地图和设备清单，离线可用</p>
+  <form id="walk-query" class="action-row">
+    <label for="walk-search">科室或设备</label>
+    <input id="walk-search" type="search" required maxlength="80" placeholder="例如：药房在哪里？">
+    <button>查询</button>
+  </form>
+  <p id="walk-answer" role="status"></p>
+   <div class="action-row"><button type="button" id="walk-welcome-audio">播放普通话欢迎词</button><button type="button" id="walk-speak">播报导览</button><button type="button" id="walk-voice" hidden>语音输入</button></div>
+  <div class="action-row">
+    <button id="walk-start" type="button" disabled>开始步行导航</button>
+    <button id="guide-map" type="button">查看医院地图</button>
+    <a href="#assistant" id="walk-ai">打开 AI 助手</a>
+  </div>
+  <details id="reception-assistant">
+    <summary>向接待员提问</summary>
+    <form id="reception-question" class="action-row">
+      <label>医院实训问题 <input name="query" maxlength="400" required></label>
+      <button type="submit">询问接待员</button>
+    </form>
+    <p id="reception-ai-status" role="status"></p>
+    <p id="reception-ai-answer"></p>
+    <ol id="reception-ai-sources"></ol>
+    <button type="button" id="reception-ai-speak" hidden>播报回答</button>
+  </details>
+</dialog>
+<dialog id="room-guide-dialog"><div class="dialog-head"><h2 id="room-guide-title">科室导览</h2><form method="dialog"><button>关闭</button></form></div><p id="room-guide-content" class="map-caption"></p><button id="room-guide-module">查看相关实训</button></dialog>
+<dialog id="hospital-map"><div class="dialog-head"><h2>医院地图</h2><form method="dialog"><button>关闭</button></form></div>
+<p class="map-caption">选择科室或入口前往。当前所在位置已标记。</p>
+<div class="action-row"><button id="hospital-overview" type="button" disabled>建筑总览</button><button id="hospital-cutaway" type="button" disabled>屋顶剖视</button></div>
+<div id="map-rooms"></div></dialog>
+<dialog id="modules"><div class="dialog-head"><h2>实训任务</h2><form method="dialog"><button>关闭</button></form></div><div id="module-list"></div></dialog>
+<dialog id="anatomy">
+<div class="dialog-head"><h2 id="anatomy-title">解剖学习</h2><form method="dialog"><button>关闭</button></form></div>
+<div class="anatomy-layout">
+<section class="anatomy-index" aria-label="解剖结构">
+<h3>解剖结构</h3>
+<label>层级 <select id="anatomy-layers"></select></label>
+<label>部位搜索 <input id="anatomy-search" type="search" disabled></label>
+<div id="anatomy-parts"></div>
+</section>
+<section class="anatomy-center" aria-label="三维解剖观察">
+<div id="anatomy-viewport" hidden></div>
+<p id="anatomy-empty" hidden>当前层没有可观察的模型。</p>
+<div class="anatomy-controls">
+<button id="anatomy-zoom-in" disabled>放大</button><button id="anatomy-zoom-out" disabled>缩小</button><button id="anatomy-reset" disabled>复位视角</button>
+<label>透明度 <input id="anatomy-opacity" type="range" min="15" max="100" value="100" disabled></label>
+<label>拆分程度 <input id="anatomy-explode" type="range" min="0" max="100" value="0" disabled></label>
+</div>
+</section>
+<section class="anatomy-inspector" aria-label="结构说明">
+<h3>结构说明</h3><p id="anatomy-status" role="status"></p>
+<p id="anatomy-part-description" class="field-note"></p>
+<div class="anatomy-controls">
+<label><input id="anatomy-isolate" type="checkbox" disabled>单独显示</label><button id="anatomy-toggle" disabled>隐藏所选</button>
+<button id="anatomy-restore" disabled>恢复全部</button>
+</div>
+<div id="anatomy-task" class="action-row" hidden><span id="anatomy-task-target"></span><button id="anatomy-confirm" disabled>确认所选结构</button></div>
+<p id="anatomy-layer-scope" class="field-note"></p><p id="anatomy-provenance" class="field-note"></p>
+<details id="anatomy-media" hidden><summary>观察演示</summary><p class="field-note">工程仿真实录 · 待兽医专业审校</p>
+<video id="anatomy-video" controls preload="none" aria-label="局部脑图谱观察演示"></video></details>
+</section>
+</div>
+</dialog>
+<script type="module" src="/main.js"></script>
+
+<section id="training-panel" class="platform-width" hidden><h1>实训中心</h1><div id="training-modules" class="phase6-links"></div></section>
+<section id="anatomy-hub-panel" class="platform-width" hidden><h1>犬猫解剖图谱</h1><div id="anatomy-links" class="phase6-links"></div></section>
+<section id="assistant-panel" class="platform-width" hidden>
+  <div id="ai-access" class="platform-card"><h1>AI 智能教学助手</h1><p id="ai-access-message"></p><button id="ai-login" type="button">登录</button></div>
+  <div id="ai-workspace" class="ai-workspace" hidden>
+    <section class="ai-sidebar" aria-label="对话历史"><div class="ai-sidebar-header"><h2>对话</h2><button id="ai-new" type="button" data-ai-lock>新建</button></div>
+      <div id="ai-history"></div><p id="ai-service" class="ai-service" role="status"></p><button id="ai-configure" type="button" hidden>模型设置</button></section>
+    <section class="ai-chat" aria-label="教学问答">
+      <div class="ai-heading"><div><p class="eyebrow">AI 智能教学助手</p><h1 id="ai-title">新对话</h1></div>
+        <div class="action-row"><button id="ai-rename" type="button" data-ai-lock hidden>重命名</button><button id="ai-delete" type="button" data-ai-lock hidden>删除</button></div></div>
+      <div id="ai-empty"><h2>今天想练习什么？</h2><p>可从科室或设备进入，带上当前学习上下文。</p>
+        <div class="action-row"><button type="button" data-ai-example>CT 床板如何停在当前位置？</button><button type="button" data-ai-example>如何进入手术室？</button><button type="button" data-ai-example>有哪些犬猫解剖图谱？</button></div></div>
+      <div id="ai-transcript" aria-label="当前对话"></div>
+      <form id="ai-form"><label for="ai-query">教学问题</label><textarea id="ai-query" name="query" maxlength="400" rows="3" required placeholder="输入关于虚拟医院、设备或实训操作的问题"></textarea>
+        <div class="ai-actions"><p id="ai-status" role="status"></p><button id="ai-regenerate" type="button" data-ai-lock hidden>重新生成</button><button id="ai-stop" type="button" hidden>停止生成</button><button class="accent-button" type="submit" data-ai-lock>发送</button></div></form>
+    </section>
+    <section class="ai-context" aria-label="实训上下文"><h2>教学上下文</h2><p id="ai-context-empty">从科室或设备打开助手时显示当前对象。</p><dl id="ai-context"></dl>
+      <button id="ai-clear-context" data-ai-lock type="button">清除上下文</button>
+      <label for="ai-scope">知识库</label><select id="ai-scope" data-ai-lock><option value="engineering">工程操作知识</option><option value="veterinary">兽医专业教学</option></select>
+      <label for="ai-workflow">教学工作流</label><select id="ai-workflow" data-ai-lock><option value="answer">操作问答</option><option value="study">学习导览</option><option value="review">实训复盘</option></select>
+      <h2>关联资源</h2><div id="ai-resources"></div></section>
+  </div>
+</section>
+<dialog id="ai-settings"><div class="ai-settings"><h2>本机模型设置</h2><p id="ai-version"></p><pre id="ai-running"></pre>
+  <form id="ai-settings-form"><label>Ollama 地址<input name="base_url" required></label><label>已安装 Qwen 模型<select name="default_model"></select></label>
+    <label>温度<input name="temperature" type="number" min="0" max="1" step=".05" required></label><label>请求超时（秒）<input name="request_timeout_seconds" type="number" min="1" max="300" required></label>
+    <div class="action-row"><button id="ai-scan" type="button">检测已保存连接</button><button id="ai-test" type="button">真实推理测试</button><button type="submit">保存配置</button></div></form>
+  <form method="dialog"><button>关闭</button></form></div></dialog>
+<dialog id="ai-rename-dialog"><form id="ai-rename-form" class="ai-settings"><h2>重命名对话</h2><label>名称<input id="ai-thread-title" maxlength="80" required></label>
+ <div class="action-row"><button value="cancel" formnovalidate>取消</button><button value="save">保存</button></div></form></dialog>
+<dialog id="ai-delete-dialog"><div class="ai-settings"><h2>删除此对话？</h2><p>此对话的全部消息和引用将被删除。</p>
+ <div class="action-row"><form method="dialog"><button>取消</button></form><button type="button" id="ai-delete-confirm">删除对话</button></div></div></dialog>
+<script type="module" src="/portal.js"></script>
+</body></html>

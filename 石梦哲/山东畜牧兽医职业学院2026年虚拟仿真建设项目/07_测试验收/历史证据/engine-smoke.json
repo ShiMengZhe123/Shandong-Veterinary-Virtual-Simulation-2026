@@ -1,0 +1,26 @@
+[
+  {
+    "which": "babylon",
+    "result": {
+      "engine": "8.55.0",
+      "meshes": [
+        "__root__",
+        "vet-scale-platform_0",
+        "vet-scale-platform_1",
+        "vet-scale-platform_2"
+      ],
+      "rendered": true,
+      "draws": null
+    },
+    "errors": []
+  },
+  {
+    "which": "playcanvas",
+    "result": {
+      "engine": "2.16.1",
+      "rendered": true,
+      "meshes": 3
+    },
+    "errors": []
+  }
+]

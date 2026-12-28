@@ -1,0 +1,21 @@
+{
+  "matrix": {
+    "1": 214,
+    "2": 167,
+    "3": 268
+  },
+  "backlog": {
+    "1": 194,
+    "2": 144,
+    "3": 232
+  },
+  "electronical_scale_checks": 21,
+  "evidence_records": 4,
+  "score": {
+    "A": 7.5,
+    "B": 18.0,
+    "C": 0,
+    "whole": 12.15,
+    "C_max": 15
+  }
+}

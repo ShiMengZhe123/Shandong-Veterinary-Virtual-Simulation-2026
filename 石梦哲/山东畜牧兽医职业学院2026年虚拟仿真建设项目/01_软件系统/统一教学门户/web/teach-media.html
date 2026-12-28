@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>移动示教 · 虚拟仿真实训平台</title><link rel="icon" href="data:,">
+<link rel="stylesheet" href="/portal/teach-media.css"><script type="module" src="/portal/teach-media.js"></script></head>
+<body>
+<header><h1>移动示教</h1><a href="/portal/#home">返回统一门户</a></header>
+<main inert aria-busy="true">
+<section class="toolbar" aria-label="录制及显示">
+ <button id="layout">双路对比</button>
+ <label>联动画面 <select id="mosaic"><option value="0">单路或双路</option><option value="3">三路</option><option value="4">四路</option><option value="5">五路</option><option value="6">六路</option><option value="7">七路</option><option value="8">八路</option></select></label>
+ <button id="focus-source">单独查看当前画面</button><button id="fullscreen">全屏</button>
+ <label>双路布局 <select id="view-layout"><option value="equal">等宽</option><option value="left">主画面靠左</option><option value="center">主画面居中</option><option value="right">主画面靠右</option></select></label>
+ <button id="swap-views" disabled>互换主次画面</button>
+ <label><input id="hide-secondary" type="checkbox">隐藏次画面</label>
+ <button id="snapshot">保存 JPG</button><button id="region">区域截图</button>
+ <label>录制画面 <select id="tracks"><option value="all">当前分屏</option><option value="one">仅选中画面</option></select></label>
+ <label>时长（秒） <input id="duration" type="number" min="1" max="180" value="20"></label>
+ <button id="record" class="primary">开始录像</button><output id="clock"></output>
+ <button id="retry-recording" hidden>重试归档</button><button id="download-recording" hidden>下载本次录像</button>
+</section>
+<section class="toolbar" id="class-live" aria-label="班级同步示教" hidden>
+ <label>班级同步示教 <select id="live-class"></select></label>
+ <button id="live-toggle" type="button"></button>
+ <output id="live-status" aria-live="polite"></output>
+</section>
+<dialog id="live-view" aria-label="观看班级示教">
+ <div class="toolbar"><strong id="live-title"></strong><button id="live-close">退出观看</button></div>
+ <canvas id="live-picture" width="1120" height="630"></canvas>
+</dialog>
+<details id="collect-panel" class="runtime-monitor" hidden>
+ <summary>一键收作业</summary>
+ <fieldset id="collect-fields">
+  <legend>每路画面单独编号，按上方班级归档（仅收画面）</legend>
+  <div class="toolbar" id="collect-sources"></div>
+  <div class="toolbar">
+   <button id="collect-update">刷新画面列表</button>
+   <label>时长（秒） <input id="collect-duration" type="number" min="1" max="180" value="20"></label>
+   <button class="primary" id="collect-start">一键收作业</button>
+  </div>
+ </fieldset>
+ <button id="collect-stop" hidden>提前结束并归档</button>
+ <button id="collect-retry" hidden>重试未归档作品</button>
+ <output id="collect-status" aria-live="polite"></output>
+ <ul id="collect-results"></ul>
+</details>
+<div class="desk">
+ <section class="sources"><h2>视频源</h2>
+  <label>当前画面 <select id="active"><option value="0">主画面</option><option value="1">次画面</option></select></label>
+  <form id="rename-source"><label>画面名称 <input id="source-name" maxlength="60" required disabled></label><button disabled>保存名称</button></form>
+  <div id="pharma-source" hidden>
+   <strong id="pharma-course"></strong>
+   <button id="pharma-lesson" disabled>打开本课讲解</button>
+   <button id="pharma-practice" disabled>打开操作回顾</button>
+  </div>
+  <button id="sample">打开本地 CT 示教视频</button><button id="camera">使用摄像头与麦克风</button>
+  <button id="desktop-share" type="button">切换到电脑桌面</button>
+  <button id="mri-sample">打开本地 MRI 示教视频</button>
+  <label>采集设备 <select id="capture-device" aria-label="采集设备"><option value="">系统默认摄像头</option></select></label>
+  <button id="play-source" disabled>暂停当前视频</button>
+  <label>回放进度 <input id="seek-source" type="range" min="0" max="0" step=".01" value="0" disabled></label>
+  <button id="disconnect">断开选中视频源</button>
+  <label class="file-label">打开图片或录像 <input id="local" type="file" accept="image/*,video/*"></label>
+  <label>预览亮度 <input id="preview-light" type="range" min="40" max="150" value="100"></label>
+  <label>视频音量（录制时收录已开启的原声） <input id="playback-volume" type="range" min="0" max="100" value="0" disabled></label>
+  <details><summary>示教起始画面</summary>
+    <label>本机课堂标题 <input id="welcome-text" maxlength="36"></label>
+    <button id="save-welcome">保存起始画面</button>
+  </details>
+  <ul id="sources"></ul>
+ </section>
+ <section class="preview" id="preview" aria-label="示教画面"><canvas id="display" width="1120" height="630"></canvas><button type="button" class="preview-exit" id="preview-exit" hidden>退出全屏</button></section>
+ <section class="annotations" id="annotations">
+  <div class="annotation-heading"><h2>画面与批注</h2><button id="float-annotations" aria-pressed="false">悬浮</button></div>
+  <button id="move-annotations" hidden type="button" aria-label="拖动批注面板，或用方向键移动">移动面板</button>
+  <label>工具 <select id="tool"><option value="pen">画笔</option><option value="highlight">荧光笔</option><option value="rectangle">矩形</option><option value="ellipse">椭圆</option><option value="arrow">箭头</option><option value="text">文字</option><option value="blur">局部虚化</option><option value="erase">橡皮擦</option><option value="move">拖动画面</option></select></label>
+  <label id="caption-field" hidden>批注文字 <input id="caption" maxlength="100" placeholder="输入后在画面上点选"></label>
+  <label>颜色 <input id="ink" type="color" value="#ffce51"></label>
+  <label>粗细 <input id="line-width" type="range" min="1" max="16" value="3"></label>
+  <button id="undo">撤销</button><button id="clear">清空批注</button><button id="freeze">定格批注</button>
+  <label><input id="through" type="checkbox" checked>批注跟随画面变换</label>
+  <button id="rotate" aria-pressed="false">旋转 180°</button><button id="mirror" aria-pressed="false">水平镜像</button>
+  <button id="flip" aria-pressed="false">垂直镜像</button>
+  <label>首选摄像分辨率 <select id="resolution" disabled><option value="">设备默认</option><option value="360">360p</option><option value="480">480p</option><option value="720">720p</option><option value="1080">1080p</option></select></label>
+  <output id="resolution-status" aria-live="polite"></output>
+  <label>局部放大 <input id="zoom" type="range" min="1" max="3" step=".1" value="1"></label>
+ </section>
+</div>
+<p id="status" role="status">正在加载示教工具，请稍候…</p>
+<details id="runtime-monitor" class="runtime-monitor" hidden>
+ <summary>示教运行状态</summary>
+ <label>剩余空间告警 <select id="disk-limit"><option value="2">低于 2 GiB</option><option value="5" selected>低于 5 GiB</option><option value="10">低于 10 GiB</option></select></label>
+ <output id="runtime-values" aria-live="polite"></output>
+</details>
+<section class="archive"><h2>资源归档与作业</h2>
+ <div class="archive-bar"><label>标题 <input id="title" maxlength="100" placeholder="留空时使用录制时间"></label>
+ <label>保存至 <select id="category"><option value="lecture">课堂资源</option><option value="practice">实训资料</option><option value="assignment">作业提交</option></select></label>
+ <label class="file-label">上传手机录像或图片 <input id="upload" type="file" accept="image/jpeg,video/mp4,video/webm"></label>
+ <label>搜索归档 <input type="search" id="search"></label>
+ <label>文件类型 <select id="archive-kind"><option value="">全部</option><option value="image">图片</option><option value="video">视频</option></select></label>
+ <label><input id="archive-trash" type="checkbox">回收站</label>
+ <label id="submitter-filter" hidden>提交学生 <select id="submitter"><option value="">全部学生</option></select></label></div>
+ <ul id="archive-list"></ul>
+ <dialog id="archive-edit">
+  <form id="archive-form">
+   <h2 id="archive-edit-title">编辑归档</h2>
+   <label>标题 <input id="archive-title" required maxlength="100"></label>
+   <label>分类 <select id="archive-category"><option value="lecture">课堂资源</option><option value="practice">实训资料</option><option value="assignment">作业提交</option></select></label>
+   <p id="archive-error" role="status"></p>
+   <div><button id="archive-cancel" type="button">取消</button><button id="archive-save">保存</button></div>
+  </form>
+ </dialog>
+</section>
+</main>
+</body></html>

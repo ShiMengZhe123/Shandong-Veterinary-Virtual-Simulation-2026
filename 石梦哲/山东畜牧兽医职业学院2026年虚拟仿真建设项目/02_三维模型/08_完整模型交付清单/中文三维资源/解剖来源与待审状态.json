@@ -1,0 +1,39 @@
+{
+  "reference": "University of Minnesota College of Veterinary Medicine, Carnivore Dissection Labs",
+  "url": "https://vanat.ahc.umn.edu/carnLabs/",
+  "scapulaReferences": [
+    {
+      "title": "Geometric Morphometric Analysis of Scapula at Cats and Dogs",
+      "url": "https://doi.org/10.9775/kvfd.2024.31683"
+    }
+  ],
+  "formReferences": [
+    {
+      "title": "University of Minnesota: Carnivore Anatomy Lab 4, Antebrachium and Manus",
+      "url": "https://vanat.ahc.umn.edu/carnLabs/Lab04/Lab04.html"
+    },
+    {
+      "title": "University of Minnesota: Carnivore Anatomy Lab 24, Orbit and Eyeball",
+      "url": "https://vanat.ahc.umn.edu/carnLabs/Lab24/Lab24.html"
+    },
+    {
+      "title": "World Small Animal Veterinary Association: Global Dental Guidelines",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/jsap.13132"
+    },
+    {
+      "title": "American Veterinary Dental College: Modified Triadan Tooth Numbering",
+      "url": "https://avdc.org/PDF/Triadan_Tooth_Numbering_System.pdf"
+    },
+    {
+      "title": "Comparative Anatomy of the Quadruped Skeleton: pelvis",
+      "url": "https://carta.anthropogeny.org/sites/default/files/file_fields/pubexchange/pubexchange/Quadruped_Skeleton_Manual.pdf"
+    },
+    {
+      "title": "British Small Animal Veterinary Association: Distal limbs – carpus/tarsus and distally",
+      "url": "https://www.bsavalibrary.com/content/chapter/10.22233/9781910443293.chap16"
+    }
+  ],
+  "use": "参考体区、结构名称与比较形态，自主绘制网格。",
+  "scale": "同物种各层共用厘米坐标。犬为教学体型，猫采用单独耳鼻轮廓、小锁骨及比例调整。",
+  "review": "待兽医教师审校。精修头颈共边外皮、眼耳、各趾轮廓、颅与上下颌、裂齿根、椎管、闭孔和四肢骨。保留原肌群及器官连接。建模比例、真实关节面和完整血管神经网络仍待复核。"
+}

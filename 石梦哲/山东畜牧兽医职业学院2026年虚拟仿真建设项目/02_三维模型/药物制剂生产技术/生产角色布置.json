@@ -1,0 +1,312 @@
+{
+  "m01": [
+    {
+      "instanceId": "pharma-operator-m01",
+      "role": "设备操作员",
+      "actorAsset": "药物制剂生产技术/制药洁净服工作人员.ma",
+      "position": [
+        -3.5,
+        0.0,
+        -0.05
+      ]
+    },
+    {
+      "instanceId": "pharma-operator-m01-qc",
+      "role": "物料与质量检查员",
+      "actorAsset": "药物制剂生产技术/制药洁净服工作人员.ma",
+      "position": [
+        3.5,
+        0.0,
+        -0.65
+      ]
+    }
+  ],
+  "m02": [
+    {
+      "instanceId": "pharma-operator-m02",
+      "role": "设备操作员",
+      "actorAsset": "药物制剂生产技术/制药洁净服工作人员.ma",
+      "position": [
+        -3.5,
+        0.0,
+        -0.05
+      ]
+    },
+    {
+      "instanceId": "pharma-operator-m02-qc",
+      "role": "物料与质量检查员",
+      "actorAsset": "药物制剂生产技术/制药洁净服工作人员.ma",
+      "position": [
+        3.5,
+        0.0,
+        -0.65
+      ]
+    }
+  ],
+  "m03": [
+    {
+      "instanceId": "pharma-operator-m03",
+      "role": "设备操作员",
+      "actorAsset": "药物制剂生产技术/制药洁净服工作人员.ma",
+      "position": [
+        -3.5,
+        0.0,
+        -0.05
+      ]
+    },
+    {
+      "instanceId": "pharma-operator-m03-qc",
+      "role": "物料与质量检查员",
+      "actorAsset": "药物制剂生产技术/制药洁净服工作人员.ma",
+      "position": [
+        3.5,
+        0.0,
+        -0.65
+      ]
+    }
+  ],
+  "m04": [
+    {
+      "instanceId": "pharma-operator-m04",
+      "role": "设备操作员",
+      "actorAsset": "药物制剂生产技术/制药洁净服工作人员.ma",
+      "position": [
+        -3.5,
+        0.0,
+        -0.05
+      ]
+    },
+    {
+      "instanceId": "pharma-operator-m04-qc",
+      "role": "物料与质量检查员",
+      "actorAsset": "药物制剂生产技术/制药洁净服工作人员.ma",
+      "position": [
+        3.5,
+        0.0,
+        -0.65
+      ]
+    }
+  ],
+  "m05": [
+    {
+      "instanceId": "pharma-operator-m05",
+      "role": "设备操作员",
+      "actorAsset": "药物制剂生产技术/制药洁净服工作人员.ma",
+      "position": [
+        -3.5,
+        0.0,
+        -0.05
+      ]
+    },
+    {
+      "instanceId": "pharma-operator-m05-qc",
+      "role": "物料与质量检查员",
+      "actorAsset": "药物制剂生产技术/制药洁净服工作人员.ma",
+      "position": [
+        3.5,
+        0.0,
+        -0.65
+      ]
+    }
+  ],
+  "m06": [
+    {
+      "instanceId": "pharma-operator-m06",
+      "role": "设备操作员",
+      "actorAsset": "药物制剂生产技术/制药洁净服工作人员.ma",
+      "position": [
+        -3.5,
+        0.0,
+        -0.05
+      ]
+    },
+    {
+      "instanceId": "pharma-operator-m06-qc",
+      "role": "物料与质量检查员",
+      "actorAsset": "药物制剂生产技术/制药洁净服工作人员.ma",
+      "position": [
+        3.5,
+        0.0,
+        -0.65
+      ]
+    }
+  ],
+  "m07": [
+    {
+      "instanceId": "pharma-operator-m07",
+      "role": "设备操作员",
+      "actorAsset": "药物制剂生产技术/制药洁净服工作人员.ma",
+      "position": [
+        -3.5,
+        0.0,
+        -0.05
+      ]
+    },
+    {
+      "instanceId": "pharma-operator-m07-qc",
+      "role": "物料与质量检查员",
+      "actorAsset": "药物制剂生产技术/制药洁净服工作人员.ma",
+      "position": [
+        3.5,
+        0.0,
+        -0.65
+      ]
+    }
+  ],
+  "factory": {
+    "m01": [
+      {
+        "instanceId": "pharma-operator-m01",
+        "role": "设备操作员",
+        "actorAsset": "药物制剂生产技术/制药洁净服工作人员.ma",
+        "position": [
+          -3.5,
+          0.0,
+          -4.25
+        ]
+      },
+      {
+        "instanceId": "pharma-operator-m01-qc",
+        "role": "物料与质量检查员",
+        "actorAsset": "药物制剂生产技术/制药洁净服工作人员.ma",
+        "position": [
+          3.5,
+          0.0,
+          -4.85
+        ]
+      }
+    ],
+    "m02": [
+      {
+        "instanceId": "pharma-operator-m02",
+        "role": "设备操作员",
+        "actorAsset": "药物制剂生产技术/制药洁净服工作人员.ma",
+        "position": [
+          -16.0,
+          0.0,
+          -4.25
+        ]
+      },
+      {
+        "instanceId": "pharma-operator-m02-qc",
+        "role": "物料与质量检查员",
+        "actorAsset": "药物制剂生产技术/制药洁净服工作人员.ma",
+        "position": [
+          -9.0,
+          0.0,
+          -4.85
+        ]
+      }
+    ],
+    "m03": [
+      {
+        "instanceId": "pharma-operator-m03",
+        "role": "设备操作员",
+        "actorAsset": "药物制剂生产技术/制药洁净服工作人员.ma",
+        "position": [
+          9.0,
+          0.0,
+          -4.25
+        ]
+      },
+      {
+        "instanceId": "pharma-operator-m03-qc",
+        "role": "物料与质量检查员",
+        "actorAsset": "药物制剂生产技术/制药洁净服工作人员.ma",
+        "position": [
+          16.0,
+          0.0,
+          -4.85
+        ]
+      }
+    ],
+    "m04": [
+      {
+        "instanceId": "pharma-operator-m04",
+        "role": "设备操作员",
+        "actorAsset": "药物制剂生产技术/制药洁净服工作人员.ma",
+        "position": [
+          -16.0,
+          0.0,
+          3.35
+        ]
+      },
+      {
+        "instanceId": "pharma-operator-m04-qc",
+        "role": "物料与质量检查员",
+        "actorAsset": "药物制剂生产技术/制药洁净服工作人员.ma",
+        "position": [
+          -9.0,
+          0.0,
+          2.75
+        ]
+      }
+    ],
+    "m05": [
+      {
+        "instanceId": "pharma-operator-m05",
+        "role": "设备操作员",
+        "actorAsset": "药物制剂生产技术/制药洁净服工作人员.ma",
+        "position": [
+          9.0,
+          0.0,
+          3.35
+        ]
+      },
+      {
+        "instanceId": "pharma-operator-m05-qc",
+        "role": "物料与质量检查员",
+        "actorAsset": "药物制剂生产技术/制药洁净服工作人员.ma",
+        "position": [
+          16.0,
+          0.0,
+          2.75
+        ]
+      }
+    ],
+    "m06": [
+      {
+        "instanceId": "pharma-operator-m06",
+        "role": "设备操作员",
+        "actorAsset": "药物制剂生产技术/制药洁净服工作人员.ma",
+        "position": [
+          -16.0,
+          0.0,
+          10.95
+        ]
+      },
+      {
+        "instanceId": "pharma-operator-m06-qc",
+        "role": "物料与质量检查员",
+        "actorAsset": "药物制剂生产技术/制药洁净服工作人员.ma",
+        "position": [
+          -9.0,
+          0.0,
+          10.35
+        ]
+      }
+    ],
+    "m07": [
+      {
+        "instanceId": "pharma-operator-m07",
+        "role": "设备操作员",
+        "actorAsset": "药物制剂生产技术/制药洁净服工作人员.ma",
+        "position": [
+          9.0,
+          0.0,
+          10.95
+        ]
+      },
+      {
+        "instanceId": "pharma-operator-m07-qc",
+        "role": "物料与质量检查员",
+        "actorAsset": "药物制剂生产技术/制药洁净服工作人员.ma",
+        "position": [
+          16.0,
+          0.0,
+          10.35
+        ]
+      }
+    ]
+  }
+}

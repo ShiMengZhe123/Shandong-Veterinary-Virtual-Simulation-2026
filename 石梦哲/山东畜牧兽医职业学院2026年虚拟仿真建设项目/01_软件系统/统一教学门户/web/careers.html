@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>岗位能力图谱</title><link rel="icon" href="data:,"><link rel="stylesheet" href="/portal/teach-media.css">
+<script type="module" src="/portal/careers.js"></script></head>
+<body><header><h1>岗位能力图谱</h1><a href="/portal/#home">返回统一门户</a></header>
+<main>
+ <section class="toolbar"><label>专业 <select id="subjects"><option value="iot">物联网</option><option value="pharma">药物制剂</option><option value="hospital">宠物医疗</option></select></label>
+ <label>搜索岗位或技能 <input type="search" id="query"></label>
+ <label>缩放 <input id="scale" type="range" min="65" max="150" value="100"></label></section>
+ <p id="status" role="status"></p>
+ <div class="career-grid">
+  <section class="archive"><h2>岗位、技能与实训</h2><div id="career-graph"></div></section>
+  <section class="annotations"><h2 id="selected">节点说明</h2><p id="detail"></p><p><a id="career-source" hidden target="_blank" rel="noopener">打开参考标准</a></p>
+   <ol id="relations"></ol><a id="course" hidden>进入课程</a></section>
+ </div>
+ <section class="archive result"><h2>技能自评与课程建议</h2><label>岗位 <select id="job"></select></label>
+ <div id="ratings"></div><button id="analyze" class="primary">生成差距分析</button>
+ <p id="summary" role="status"></p><ol id="report"></ol></section>
+ <section id="market" class="archive" hidden>
+ <h2>药物制剂岗位调研</h2>
+ <p>可导入 BOSS直聘、智联招聘、拉勾、猎聘或行业报告的获授权样本。每行一条岗位月度记录。相同来源、编号、月份会更新，跨月保留历史。</p>
+ <p>数据仅在本窗口分析。薪资按人民币月薪录入，多项技能用顿号分隔。统计代表导入样本，相关系数不代表因果。</p>
+ <a id="market-template" download="岗位调研导入模板.csv">下载 CSV 模板</a>
+ <label>导入 UTF-8 CSV <input type="file" id="market-input" accept=".csv"></label>
+ <label>岗位筛选 <input id="market-filter" type="search"></label>
+ <button id="market-export" disabled>下载调研报告</button>
+ <button id="market-clear">清空本窗口样本</button>
+ <p id="market-state" role="status"></p><div id="market-report">尚未导入授权样本</div>
+ </section>
+</main></body></html>

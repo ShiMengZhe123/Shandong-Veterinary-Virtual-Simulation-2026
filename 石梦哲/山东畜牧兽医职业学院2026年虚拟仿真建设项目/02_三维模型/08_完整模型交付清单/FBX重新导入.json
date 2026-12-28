@@ -1,0 +1,3180 @@
+{
+  "checks": [
+    {
+      "file": "HOSPITAL.fbx",
+      "folder": "01_医院建筑与公共空间",
+      "source": {
+        "triangles": 313306,
+        "meshes": 1574,
+        "withNormals": 1574,
+        "withUV": 1470,
+        "materialMaps": 57,
+        "nodes": 1700,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -8,
+            -0.22999999940395355,
+            -12.649983057286933
+          ],
+          [
+            32,
+            3.510000000298023,
+            15.5
+          ]
+        ]
+      },
+      "target": {
+        "triangles": 313306,
+        "meshes": 1574,
+        "withNormals": 1574,
+        "withUV": 1470,
+        "materialMaps": 57,
+        "nodes": 3275,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -8,
+            -0.22999999940395355,
+            -12.64998304445335
+          ],
+          [
+            32,
+            3.510000000298023,
+            15.5
+          ]
+        ]
+      },
+      "unit": 100,
+      "deltaBounds": 1.283358308512561e-8,
+      "keyParts": [],
+      "preserved": true,
+      "passed": true
+    },
+    {
+      "file": "PUBLIC.fbx",
+      "folder": "01_医院建筑与公共空间",
+      "source": {
+        "triangles": 52592,
+        "meshes": 398,
+        "withNormals": 398,
+        "withUV": 379,
+        "materialMaps": 30,
+        "nodes": 427,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -6,
+            -0.22999999940395355,
+            -2.119999997317791
+          ],
+          [
+            30,
+            3.510000000298023,
+            6.209983057286934
+          ]
+        ]
+      },
+      "target": {
+        "triangles": 52592,
+        "meshes": 398,
+        "withNormals": 398,
+        "withUV": 379,
+        "materialMaps": 30,
+        "nodes": 826,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -6,
+            -0.22999999940395355,
+            -2.119999997317791
+          ],
+          [
+            30,
+            3.510000000298023,
+            6.209983044453351
+          ]
+        ]
+      },
+      "unit": 100,
+      "deltaBounds": 1.283358308512561e-8,
+      "keyParts": [],
+      "preserved": true,
+      "passed": true
+    },
+    {
+      "file": "canine.fbx",
+      "folder": "02_十一科室场景",
+      "source": {
+        "triangles": 16234,
+        "meshes": 90,
+        "withNormals": 90,
+        "withUV": 83,
+        "materialMaps": 5,
+        "nodes": 102,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -3.0999999046325684,
+            -0.22999999940395355,
+            -6.165000006556511
+          ],
+          [
+            3.1130000000447033,
+            3.510000000298023,
+            -0.150000047683716
+          ]
+        ]
+      },
+      "target": {
+        "triangles": 16234,
+        "meshes": 90,
+        "withNormals": 90,
+        "withUV": 83,
+        "materialMaps": 5,
+        "nodes": 193,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -3.0999999046325684,
+            -0.22999999940395355,
+            -6.165000006556511
+          ],
+          [
+            3.1130000000447033,
+            3.510000000298023,
+            -0.150000047683716
+          ]
+        ]
+      },
+      "unit": 100,
+      "deltaBounds": 0,
+      "keyParts": [],
+      "preserved": true,
+      "passed": true
+    },
+    {
+      "file": "exotic.fbx",
+      "folder": "02_十一科室场景",
+      "source": {
+        "triangles": 15368,
+        "meshes": 84,
+        "withNormals": 84,
+        "withUV": 77,
+        "materialMaps": 4,
+        "nodes": 95,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -3.1130000000447033,
+            -0.22999999940395355,
+            -6.165000006556511
+          ],
+          [
+            3.1130000000447033,
+            3.510000000298023,
+            -0.150000047683716
+          ]
+        ]
+      },
+      "target": {
+        "triangles": 15368,
+        "meshes": 84,
+        "withNormals": 84,
+        "withUV": 77,
+        "materialMaps": 4,
+        "nodes": 180,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -3.1130000000447033,
+            -0.22999999940395355,
+            -6.165000006556511
+          ],
+          [
+            3.1130000000447033,
+            3.510000000298023,
+            -0.150000047683716
+          ]
+        ]
+      },
+      "unit": 100,
+      "deltaBounds": 0,
+      "keyParts": [],
+      "preserved": true,
+      "passed": true
+    },
+    {
+      "file": "feline.fbx",
+      "folder": "02_十一科室场景",
+      "source": {
+        "triangles": 15476,
+        "meshes": 84,
+        "withNormals": 84,
+        "withUV": 77,
+        "materialMaps": 4,
+        "nodes": 95,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -3.1130000000447033,
+            -0.22999999940395355,
+            -6.165000006556511
+          ],
+          [
+            3.1130000000447033,
+            3.510000000298023,
+            -0.150000047683716
+          ]
+        ]
+      },
+      "target": {
+        "triangles": 15476,
+        "meshes": 84,
+        "withNormals": 84,
+        "withUV": 77,
+        "materialMaps": 4,
+        "nodes": 180,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -3.1130000000447033,
+            -0.22999999940395355,
+            -6.165000006556511
+          ],
+          [
+            3.1130000000447033,
+            3.510000000298023,
+            -0.150000047683716
+          ]
+        ]
+      },
+      "unit": 100,
+      "deltaBounds": 0,
+      "keyParts": [],
+      "preserved": true,
+      "passed": true
+    },
+    {
+      "file": "grooming.fbx",
+      "folder": "02_十一科室场景",
+      "source": {
+        "triangles": 25864,
+        "meshes": 182,
+        "withNormals": 182,
+        "withUV": 175,
+        "materialMaps": 5,
+        "nodes": 197,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -3.1130000000447033,
+            -0.22999999940395355,
+            -0.1650000014901165
+          ],
+          [
+            3.0999999046325684,
+            3.510000000298023,
+            7.165000006556511
+          ]
+        ]
+      },
+      "target": {
+        "triangles": 25864,
+        "meshes": 182,
+        "withNormals": 182,
+        "withUV": 175,
+        "materialMaps": 5,
+        "nodes": 380,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -3.1130000000447033,
+            -0.22999999940395355,
+            -0.1650000014901165
+          ],
+          [
+            3.0999999046325684,
+            3.510000000298023,
+            7.165000006556511
+          ]
+        ]
+      },
+      "unit": 100,
+      "deltaBounds": 0,
+      "keyParts": [],
+      "preserved": true,
+      "passed": true
+    },
+    {
+      "file": "imaging.fbx",
+      "folder": "02_十一科室场景",
+      "source": {
+        "triangles": 31306,
+        "meshes": 220,
+        "withNormals": 220,
+        "withUV": 210,
+        "materialMaps": 6,
+        "nodes": 232,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -3.1130000000447033,
+            -0.22999999940395355,
+            -0.1650000014901165
+          ],
+          [
+            3.1130000000447033,
+            3.510000000298023,
+            7.165000006556511
+          ]
+        ]
+      },
+      "target": {
+        "triangles": 31306,
+        "meshes": 220,
+        "withNormals": 220,
+        "withUV": 210,
+        "materialMaps": 6,
+        "nodes": 453,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -3.1130000000447033,
+            -0.22999999940395355,
+            -0.1650000014901165
+          ],
+          [
+            3.1130000000447033,
+            3.510000000298023,
+            7.165000006556511
+          ]
+        ]
+      },
+      "unit": 100,
+      "deltaBounds": 0,
+      "keyParts": [],
+      "preserved": true,
+      "passed": true
+    },
+    {
+      "file": "lab.fbx",
+      "folder": "02_十一科室场景",
+      "source": {
+        "triangles": 38076,
+        "meshes": 144,
+        "withNormals": 144,
+        "withUV": 137,
+        "materialMaps": 5,
+        "nodes": 157,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -3.1130000000447033,
+            -0.22999999940395355,
+            -0.1650000014901165
+          ],
+          [
+            3.1130000000447033,
+            3.510000000298023,
+            7.165000006556511
+          ]
+        ]
+      },
+      "target": {
+        "triangles": 38076,
+        "meshes": 144,
+        "withNormals": 144,
+        "withUV": 137,
+        "materialMaps": 5,
+        "nodes": 302,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -3.1130000000447033,
+            -0.22999999940395355,
+            -0.1650000014901165
+          ],
+          [
+            3.1130000000447033,
+            3.510000000298023,
+            7.165000006556511
+          ]
+        ]
+      },
+      "unit": 100,
+      "deltaBounds": 0,
+      "keyParts": [],
+      "preserved": true,
+      "passed": true
+    },
+    {
+      "file": "pharmacy.fbx",
+      "folder": "02_十一科室场景",
+      "source": {
+        "triangles": 26640,
+        "meshes": 114,
+        "withNormals": 114,
+        "withUV": 107,
+        "materialMaps": 5,
+        "nodes": 121,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -3.0999999046325684,
+            -0.22999999940395355,
+            -0.1650000014901165
+          ],
+          [
+            3.1130000000447033,
+            3.510000000298023,
+            7.165000006556511
+          ]
+        ]
+      },
+      "target": {
+        "triangles": 26640,
+        "meshes": 114,
+        "withNormals": 114,
+        "withUV": 107,
+        "materialMaps": 5,
+        "nodes": 236,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -3.0999999046325684,
+            -0.22999999940395355,
+            -0.1650000014901165
+          ],
+          [
+            3.1130000000447033,
+            3.510000000298023,
+            7.165000006556511
+          ]
+        ]
+      },
+      "unit": 100,
+      "deltaBounds": 0,
+      "keyParts": [],
+      "preserved": true,
+      "passed": true
+    },
+    {
+      "file": "reception.fbx",
+      "folder": "02_十一科室场景",
+      "source": {
+        "triangles": 48074,
+        "meshes": 260,
+        "withNormals": 260,
+        "withUV": 241,
+        "materialMaps": 13,
+        "nodes": 289,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -3.300000011920929,
+            -0.22999999940395355,
+            -2.119999997317791
+          ],
+          [
+            7.416362363100052,
+            3.510000000298023,
+            6.209983057286934
+          ]
+        ]
+      },
+      "target": {
+        "triangles": 48074,
+        "meshes": 260,
+        "withNormals": 260,
+        "withUV": 241,
+        "materialMaps": 13,
+        "nodes": 550,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -3.300000011920929,
+            -0.22999999940395355,
+            -2.119999997317791
+          ],
+          [
+            7.416362363100052,
+            3.510000000298023,
+            6.209983044453351
+          ]
+        ]
+      },
+      "unit": 100,
+      "deltaBounds": 1.283358308512561e-8,
+      "keyParts": [],
+      "preserved": true,
+      "passed": true
+    },
+    {
+      "file": "surgery.fbx",
+      "folder": "02_十一科室场景",
+      "source": {
+        "triangles": 46868,
+        "meshes": 166,
+        "withNormals": 166,
+        "withUV": 158,
+        "materialMaps": 4,
+        "nodes": 178,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -3.1130000000447033,
+            -0.22999999940395355,
+            -6.165000006556511
+          ],
+          [
+            3.0999999046325684,
+            3.510000000298023,
+            -0.14999995231628382
+          ]
+        ]
+      },
+      "target": {
+        "triangles": 46868,
+        "meshes": 166,
+        "withNormals": 166,
+        "withUV": 158,
+        "materialMaps": 4,
+        "nodes": 345,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -3.1130000000447033,
+            -0.22999999940395355,
+            -6.165000006556511
+          ],
+          [
+            3.0999999046325684,
+            3.510000000298023,
+            -0.14999995231628382
+          ]
+        ]
+      },
+      "unit": 100,
+      "deltaBounds": 0,
+      "keyParts": [],
+      "preserved": true,
+      "passed": true
+    },
+    {
+      "file": "tcm.fbx",
+      "folder": "02_十一科室场景",
+      "source": {
+        "triangles": 18770,
+        "meshes": 82,
+        "withNormals": 82,
+        "withUV": 74,
+        "materialMaps": 3,
+        "nodes": 89,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -3.1130000000447033,
+            -0.22999999940395355,
+            -6.165000006556511
+          ],
+          [
+            3.1130000000447033,
+            3.510000000298023,
+            -0.150000047683716
+          ]
+        ]
+      },
+      "target": {
+        "triangles": 18770,
+        "meshes": 82,
+        "withNormals": 82,
+        "withUV": 74,
+        "materialMaps": 3,
+        "nodes": 172,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -3.1130000000447033,
+            -0.22999999940395355,
+            -6.165000006556511
+          ],
+          [
+            3.1130000000447033,
+            3.510000000298023,
+            -0.150000047683716
+          ]
+        ]
+      },
+      "unit": 100,
+      "deltaBounds": 0,
+      "keyParts": [],
+      "preserved": true,
+      "passed": true
+    },
+    {
+      "file": "ward.fbx",
+      "folder": "02_十一科室场景",
+      "source": {
+        "triangles": 23194,
+        "meshes": 118,
+        "withNormals": 118,
+        "withUV": 110,
+        "materialMaps": 6,
+        "nodes": 126,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -3.1130000000447033,
+            -0.22999999940395355,
+            -0.1650000014901165
+          ],
+          [
+            3.1130000000447033,
+            3.510000000298023,
+            7.165000006556511
+          ]
+        ]
+      },
+      "target": {
+        "triangles": 23194,
+        "meshes": 118,
+        "withNormals": 118,
+        "withUV": 110,
+        "materialMaps": 6,
+        "nodes": 245,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -3.1130000000447033,
+            -0.22999999940395355,
+            -0.1650000014901165
+          ],
+          [
+            3.1130000000447033,
+            3.510000000298023,
+            7.165000006556511
+          ]
+        ]
+      },
+      "unit": 100,
+      "deltaBounds": 0,
+      "keyParts": [],
+      "preserved": true,
+      "passed": true
+    },
+    {
+      "file": "A01.fbx",
+      "folder": "03_医疗设备",
+      "source": {
+        "triangles": 2648,
+        "meshes": 34,
+        "withNormals": 34,
+        "withUV": 34,
+        "materialMaps": 0,
+        "nodes": 37,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -0.875,
+            0,
+            -0.3799999952316284
+          ],
+          [
+            0.875,
+            1.065000057220459,
+            0.3799999952316284
+          ]
+        ]
+      },
+      "target": {
+        "triangles": 2648,
+        "meshes": 34,
+        "withNormals": 34,
+        "withUV": 34,
+        "materialMaps": 0,
+        "nodes": 72,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -0.875,
+            0,
+            -0.3799999952316284
+          ],
+          [
+            0.875,
+            1.065000057220459,
+            0.3799999952316284
+          ]
+        ]
+      },
+      "unit": 100,
+      "deltaBounds": 0,
+      "keyParts": [],
+      "preserved": true,
+      "passed": true
+    },
+    {
+      "file": "A02.fbx",
+      "folder": "03_医疗设备",
+      "source": {
+        "triangles": 7120,
+        "meshes": 46,
+        "withNormals": 46,
+        "withUV": 46,
+        "materialMaps": 0,
+        "nodes": 49,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -0.20999999344348907,
+            -0.003100000089034438,
+            -0.13199999928474426
+          ],
+          [
+            0.23100000619888306,
+            0.4050000011920929,
+            0.13699999451637268
+          ]
+        ]
+      },
+      "target": {
+        "triangles": 7120,
+        "meshes": 46,
+        "withNormals": 46,
+        "withUV": 46,
+        "materialMaps": 0,
+        "nodes": 96,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -0.20999999344348907,
+            -0.003100000089034438,
+            -0.13199999928474426
+          ],
+          [
+            0.23100000619888306,
+            0.4050000011920929,
+            0.13699999451637268
+          ]
+        ]
+      },
+      "unit": 100,
+      "deltaBounds": 0,
+      "keyParts": [],
+      "preserved": true,
+      "passed": true
+    },
+    {
+      "file": "A03.fbx",
+      "folder": "03_医疗设备",
+      "source": {
+        "triangles": 1012,
+        "meshes": 11,
+        "withNormals": 11,
+        "withUV": 11,
+        "materialMaps": 0,
+        "nodes": 14,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -0.18000000715255737,
+            0,
+            -0.15000000596046448
+          ],
+          [
+            0.18000000715255737,
+            0.17499999701976776,
+            0.2199999988079071
+          ]
+        ]
+      },
+      "target": {
+        "triangles": 1012,
+        "meshes": 11,
+        "withNormals": 11,
+        "withUV": 11,
+        "materialMaps": 0,
+        "nodes": 26,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -0.18000000715255737,
+            0,
+            -0.15000000596046448
+          ],
+          [
+            0.18000000715255737,
+            0.17499999701976776,
+            0.2199999988079071
+          ]
+        ]
+      },
+      "unit": 100,
+      "deltaBounds": 0,
+      "keyParts": [],
+      "preserved": true,
+      "passed": true
+    },
+    {
+      "file": "A04.fbx",
+      "folder": "03_医疗设备",
+      "source": {
+        "triangles": 2464,
+        "meshes": 8,
+        "withNormals": 8,
+        "withUV": 8,
+        "materialMaps": 0,
+        "nodes": 11,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -0.33500000834465027,
+            0.019999999552965164,
+            -0.01549999974668026
+          ],
+          [
+            0.33500000834465027,
+            0.2800000011920929,
+            0.022299999371170998
+          ]
+        ]
+      },
+      "target": {
+        "triangles": 2464,
+        "meshes": 8,
+        "withNormals": 8,
+        "withUV": 8,
+        "materialMaps": 0,
+        "nodes": 20,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -0.33500000834465027,
+            0.019999999552965164,
+            -0.01549999974668026
+          ],
+          [
+            0.33500000834465027,
+            0.2800000011920929,
+            0.022299999371170998
+          ]
+        ]
+      },
+      "unit": 100,
+      "deltaBounds": 0,
+      "keyParts": [],
+      "preserved": true,
+      "passed": true
+    },
+    {
+      "file": "A05.fbx",
+      "folder": "03_医疗设备",
+      "source": {
+        "triangles": 664,
+        "meshes": 10,
+        "withNormals": 10,
+        "withUV": 10,
+        "materialMaps": 0,
+        "nodes": 13,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -0.4449999928474426,
+            -0.09000000357627869,
+            -0.049
+          ],
+          [
+            0.4449999928474426,
+            0.2439999932050705,
+            0.02650000062584877
+          ]
+        ]
+      },
+      "target": {
+        "triangles": 664,
+        "meshes": 10,
+        "withNormals": 10,
+        "withUV": 10,
+        "materialMaps": 0,
+        "nodes": 24,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -0.4449999928474426,
+            -0.09000000357627869,
+            -0.049
+          ],
+          [
+            0.4449999928474426,
+            0.2439999932050705,
+            0.02650000062584877
+          ]
+        ]
+      },
+      "unit": 100,
+      "deltaBounds": 0,
+      "keyParts": [],
+      "preserved": true,
+      "passed": true
+    },
+    {
+      "file": "A06.fbx",
+      "folder": "03_医疗设备",
+      "source": {
+        "triangles": 1908,
+        "meshes": 10,
+        "withNormals": 10,
+        "withUV": 7,
+        "materialMaps": 0,
+        "nodes": 14,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -0.47249999940395354,
+            0,
+            -0.15000000596046448
+          ],
+          [
+            4.016362363100052,
+            1.084999998807907,
+            3.109983057286933
+          ]
+        ]
+      },
+      "target": {
+        "triangles": 1908,
+        "meshes": 10,
+        "withNormals": 10,
+        "withUV": 7,
+        "materialMaps": 0,
+        "nodes": 25,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -0.47249999940395354,
+            -1.2102936597369052e-8,
+            -0.15000000596046448
+          ],
+          [
+            4.016362363100052,
+            1.084999998807907,
+            3.10998304445335
+          ]
+        ]
+      },
+      "unit": 100,
+      "deltaBounds": 1.283358308512561e-8,
+      "keyParts": [],
+      "preserved": true,
+      "passed": true
+    },
+    {
+      "file": "A07.fbx",
+      "folder": "03_医疗设备",
+      "source": {
+        "triangles": 460,
+        "meshes": 5,
+        "withNormals": 5,
+        "withUV": 5,
+        "materialMaps": 0,
+        "nodes": 8,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -0.1599999964237213,
+            0,
+            -0.07500000298023224
+          ],
+          [
+            0.1599999964237213,
+            0.2884001135826111,
+            0.0949999988079071
+          ]
+        ]
+      },
+      "target": {
+        "triangles": 460,
+        "meshes": 5,
+        "withNormals": 5,
+        "withUV": 5,
+        "materialMaps": 0,
+        "nodes": 14,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -0.1599999964237213,
+            0,
+            -0.07500000298023224
+          ],
+          [
+            0.1599999964237213,
+            0.2884001135826111,
+            0.0949999988079071
+          ]
+        ]
+      },
+      "unit": 100,
+      "deltaBounds": 0,
+      "keyParts": [],
+      "preserved": true,
+      "passed": true
+    },
+    {
+      "file": "A08.fbx",
+      "folder": "03_医疗设备",
+      "source": {
+        "triangles": 6324,
+        "meshes": 8,
+        "withNormals": 8,
+        "withUV": 8,
+        "materialMaps": 0,
+        "nodes": 11,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -0.14389993250370026,
+            0.002250000135973096,
+            -0.14389991760253906
+          ],
+          [
+            0.14390000700950623,
+            0.0778999999165535,
+            0.14389996230602264
+          ]
+        ]
+      },
+      "target": {
+        "triangles": 6324,
+        "meshes": 8,
+        "withNormals": 8,
+        "withUV": 8,
+        "materialMaps": 0,
+        "nodes": 20,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -0.14389993250370026,
+            0.002250000135973096,
+            -0.14389991760253906
+          ],
+          [
+            0.14390000700950623,
+            0.0778999999165535,
+            0.14389996230602264
+          ]
+        ]
+      },
+      "unit": 100,
+      "deltaBounds": 0,
+      "keyParts": [],
+      "preserved": true,
+      "passed": true
+    },
+    {
+      "file": "A09.fbx",
+      "folder": "03_医疗设备",
+      "source": {
+        "triangles": 3964,
+        "meshes": 9,
+        "withNormals": 9,
+        "withUV": 9,
+        "materialMaps": 0,
+        "nodes": 12,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -0.06587846185266973,
+            -0.001131548623715728,
+            -0.04100000113248825
+          ],
+          [
+            0.06587846185266973,
+            0.09313154862371573,
+            0.08250000327825546
+          ]
+        ]
+      },
+      "target": {
+        "triangles": 3964,
+        "meshes": 9,
+        "withNormals": 9,
+        "withUV": 9,
+        "materialMaps": 0,
+        "nodes": 22,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -0.06587846185266973,
+            -0.001131548623715728,
+            -0.04100000113248825
+          ],
+          [
+            0.06587846185266973,
+            0.09313154862371573,
+            0.08250000327825546
+          ]
+        ]
+      },
+      "unit": 100,
+      "deltaBounds": 0,
+      "keyParts": [],
+      "preserved": true,
+      "passed": true
+    },
+    {
+      "file": "A10.fbx",
+      "folder": "03_医疗设备",
+      "source": {
+        "triangles": 2188,
+        "meshes": 11,
+        "withNormals": 11,
+        "withUV": 11,
+        "materialMaps": 0,
+        "nodes": 14,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -0.05000001937150955,
+            -0.004000000189989805,
+            -0.0446719266474247
+          ],
+          [
+            0.18500000035762787,
+            0.23499999955296516,
+            0.061831891536712646
+          ]
+        ]
+      },
+      "target": {
+        "triangles": 2188,
+        "meshes": 11,
+        "withNormals": 11,
+        "withUV": 11,
+        "materialMaps": 0,
+        "nodes": 26,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -0.05000001937150955,
+            -0.004000000189989805,
+            -0.0446719266474247
+          ],
+          [
+            0.18500000035762787,
+            0.23499999955296516,
+            0.061831891536712646
+          ]
+        ]
+      },
+      "unit": 100,
+      "deltaBounds": 0,
+      "keyParts": [],
+      "preserved": true,
+      "passed": true
+    },
+    {
+      "file": "A11.fbx",
+      "folder": "03_医疗设备",
+      "source": {
+        "triangles": 3916,
+        "meshes": 7,
+        "withNormals": 7,
+        "withUV": 7,
+        "materialMaps": 0,
+        "nodes": 10,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -0.15199992060661316,
+            0.004999999888241291,
+            -0.15199990570545197
+          ],
+          [
+            0.15199999511241913,
+            0.38049999870359896,
+            0.17499999701976776
+          ]
+        ]
+      },
+      "target": {
+        "triangles": 3916,
+        "meshes": 7,
+        "withNormals": 7,
+        "withUV": 7,
+        "materialMaps": 0,
+        "nodes": 18,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -0.15199992060661316,
+            0.004999999888241291,
+            -0.15199990570545197
+          ],
+          [
+            0.15199999511241913,
+            0.38049999870359896,
+            0.17499999701976776
+          ]
+        ]
+      },
+      "unit": 100,
+      "deltaBounds": 0,
+      "keyParts": [],
+      "preserved": true,
+      "passed": true
+    },
+    {
+      "file": "A12.fbx",
+      "folder": "03_医疗设备",
+      "source": {
+        "triangles": 3916,
+        "meshes": 7,
+        "withNormals": 7,
+        "withUV": 7,
+        "materialMaps": 0,
+        "nodes": 10,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -0.15199992060661316,
+            0.004999999888241291,
+            -0.15199990570545197
+          ],
+          [
+            0.15199999511241913,
+            0.38049999870359896,
+            0.17499999701976776
+          ]
+        ]
+      },
+      "target": {
+        "triangles": 3916,
+        "meshes": 7,
+        "withNormals": 7,
+        "withUV": 7,
+        "materialMaps": 0,
+        "nodes": 18,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -0.15199992060661316,
+            0.004999999888241291,
+            -0.15199990570545197
+          ],
+          [
+            0.15199999511241913,
+            0.38049999870359896,
+            0.17499999701976776
+          ]
+        ]
+      },
+      "unit": 100,
+      "deltaBounds": 0,
+      "keyParts": [],
+      "preserved": true,
+      "passed": true
+    },
+    {
+      "file": "A13.fbx",
+      "folder": "03_医疗设备",
+      "source": {
+        "triangles": 4924,
+        "meshes": 17,
+        "withNormals": 17,
+        "withUV": 17,
+        "materialMaps": 0,
+        "nodes": 20,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -0.33344945311546326,
+            0.0010842418996617198,
+            -0.824999988079071
+          ],
+          [
+            0.33344945311546326,
+            0.8550000190734863,
+            0.824999988079071
+          ]
+        ]
+      },
+      "target": {
+        "triangles": 4924,
+        "meshes": 17,
+        "withNormals": 17,
+        "withUV": 17,
+        "materialMaps": 0,
+        "nodes": 38,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -0.33344945311546326,
+            0.0010842418996617198,
+            -0.824999988079071
+          ],
+          [
+            0.33344945311546326,
+            0.8550000190734863,
+            0.824999988079071
+          ]
+        ]
+      },
+      "unit": 100,
+      "deltaBounds": 0,
+      "keyParts": [],
+      "preserved": true,
+      "passed": true
+    },
+    {
+      "file": "A14.fbx",
+      "folder": "03_医疗设备",
+      "source": {
+        "triangles": 3932,
+        "meshes": 7,
+        "withNormals": 7,
+        "withUV": 7,
+        "materialMaps": 0,
+        "nodes": 10,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -0.05319998785853386,
+            0.02250000089406967,
+            -0.08986876904964447
+          ],
+          [
+            0.05320000275969505,
+            0.03750000149011612,
+            0.09119999408721924
+          ]
+        ]
+      },
+      "target": {
+        "triangles": 3932,
+        "meshes": 7,
+        "withNormals": 7,
+        "withUV": 7,
+        "materialMaps": 0,
+        "nodes": 18,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -0.05319998785853386,
+            0.02250000089406967,
+            -0.08986876904964447
+          ],
+          [
+            0.05320000275969505,
+            0.03750000149011612,
+            0.09119999408721924
+          ]
+        ]
+      },
+      "unit": 100,
+      "deltaBounds": 0,
+      "keyParts": [],
+      "preserved": true,
+      "passed": true
+    },
+    {
+      "file": "A15.fbx",
+      "folder": "03_医疗设备",
+      "source": {
+        "triangles": 3136,
+        "meshes": 7,
+        "withNormals": 7,
+        "withUV": 7,
+        "materialMaps": 0,
+        "nodes": 10,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -0.11590000241994858,
+            0.007699999958276749,
+            -0.12734605371952057
+          ],
+          [
+            0.11509999632835388,
+            0.03530000150203705,
+            0.08284124732017517
+          ]
+        ]
+      },
+      "target": {
+        "triangles": 3136,
+        "meshes": 7,
+        "withNormals": 7,
+        "withUV": 7,
+        "materialMaps": 0,
+        "nodes": 18,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -0.11590000241994858,
+            0.007699999958276749,
+            -0.12734605371952057
+          ],
+          [
+            0.11509999632835388,
+            0.03530000150203705,
+            0.08284124732017517
+          ]
+        ]
+      },
+      "unit": 100,
+      "deltaBounds": 0,
+      "keyParts": [],
+      "preserved": true,
+      "passed": true
+    },
+    {
+      "file": "A16.fbx",
+      "folder": "03_医疗设备",
+      "source": {
+        "triangles": 920,
+        "meshes": 4,
+        "withNormals": 4,
+        "withUV": 4,
+        "materialMaps": 0,
+        "nodes": 7,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -0.0139999995008111,
+            0.0010999998776242137,
+            -0.08020474761724472
+          ],
+          [
+            0.0139999995008111,
+            0.01889999955892563,
+            0.06499999761581421
+          ]
+        ]
+      },
+      "target": {
+        "triangles": 920,
+        "meshes": 4,
+        "withNormals": 4,
+        "withUV": 4,
+        "materialMaps": 0,
+        "nodes": 12,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -0.014000000432133675,
+            0.0010999998776242137,
+            -0.08020474761724472
+          ],
+          [
+            0.014000000432133675,
+            0.01889999955892563,
+            0.06499999761581421
+          ]
+        ]
+      },
+      "unit": 100,
+      "deltaBounds": 9.313225746154785e-10,
+      "keyParts": [],
+      "preserved": true,
+      "passed": true
+    },
+    {
+      "file": "A17.fbx",
+      "folder": "03_医疗设备",
+      "source": {
+        "triangles": 10872,
+        "meshes": 18,
+        "withNormals": 18,
+        "withUV": 18,
+        "materialMaps": 0,
+        "nodes": 21,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -0.14499999582767487,
+            0.0010000005131587386,
+            -0.10000000149011612
+          ],
+          [
+            0.14499999582767487,
+            0.03498820587992668,
+            0.10000000149011612
+          ]
+        ]
+      },
+      "target": {
+        "triangles": 10872,
+        "meshes": 18,
+        "withNormals": 18,
+        "withUV": 18,
+        "materialMaps": 0,
+        "nodes": 40,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -0.14499999582767487,
+            0.0010000005131587386,
+            -0.10000000149011612
+          ],
+          [
+            0.14499999582767487,
+            0.03498820587992668,
+            0.10000000149011612
+          ]
+        ]
+      },
+      "unit": 100,
+      "deltaBounds": 0,
+      "keyParts": [],
+      "preserved": true,
+      "passed": true
+    },
+    {
+      "file": "A18.fbx",
+      "folder": "03_医疗设备",
+      "source": {
+        "triangles": 5420,
+        "meshes": 15,
+        "withNormals": 15,
+        "withUV": 15,
+        "materialMaps": 0,
+        "nodes": 18,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -0.3726494610309601,
+            0.0010842418996617198,
+            -0.8550000190734863
+          ],
+          [
+            0.3726494610309601,
+            0.8550000190734863,
+            0.8550000190734863
+          ]
+        ]
+      },
+      "target": {
+        "triangles": 5420,
+        "meshes": 15,
+        "withNormals": 15,
+        "withUV": 15,
+        "materialMaps": 0,
+        "nodes": 34,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -0.3726494610309601,
+            0.0010842418996617198,
+            -0.8550000190734863
+          ],
+          [
+            0.3726494610309601,
+            0.8550000190734863,
+            0.8550000190734863
+          ]
+        ]
+      },
+      "unit": 100,
+      "deltaBounds": 0,
+      "keyParts": [],
+      "preserved": true,
+      "passed": true
+    },
+    {
+      "file": "A19.fbx",
+      "folder": "03_医疗设备",
+      "source": {
+        "triangles": 2380,
+        "meshes": 29,
+        "withNormals": 29,
+        "withUV": 29,
+        "materialMaps": 0,
+        "nodes": 32,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -0.3310000002384186,
+            0,
+            -0.7749999761581421
+          ],
+          [
+            0.3310000002384186,
+            0.7990000247955322,
+            0.7749999761581421
+          ]
+        ]
+      },
+      "target": {
+        "triangles": 2380,
+        "meshes": 29,
+        "withNormals": 29,
+        "withUV": 29,
+        "materialMaps": 0,
+        "nodes": 62,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -0.3310000002384186,
+            0,
+            -0.7749999761581421
+          ],
+          [
+            0.3310000002384186,
+            0.7990000247955322,
+            0.7749999761581421
+          ]
+        ]
+      },
+      "unit": 100,
+      "deltaBounds": 0,
+      "keyParts": [
+        "lift_upper",
+        "top",
+        "top_frame",
+        "rail_left",
+        "rail_right"
+      ],
+      "preserved": true,
+      "passed": true
+    },
+    {
+      "file": "A20.fbx",
+      "folder": "03_医疗设备",
+      "source": {
+        "triangles": 13552,
+        "meshes": 16,
+        "withNormals": 16,
+        "withUV": 16,
+        "materialMaps": 0,
+        "nodes": 19,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -0.09994111210107803,
+            0.05000000074505806,
+            -0.27994123101234436
+          ],
+          [
+            0.599941074848175,
+            0.6150000095367432,
+            0.2799411416053772
+          ]
+        ]
+      },
+      "target": {
+        "triangles": 13552,
+        "meshes": 16,
+        "withNormals": 16,
+        "withUV": 16,
+        "materialMaps": 0,
+        "nodes": 36,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -0.09994111210107803,
+            0.05000000074505806,
+            -0.27994123101234436
+          ],
+          [
+            0.599941074848175,
+            0.6150000095367432,
+            0.2799411416053772
+          ]
+        ]
+      },
+      "unit": 100,
+      "deltaBounds": 0,
+      "keyParts": [],
+      "preserved": true,
+      "passed": true
+    },
+    {
+      "file": "A21.fbx",
+      "folder": "03_医疗设备",
+      "source": {
+        "triangles": 14260,
+        "meshes": 39,
+        "withNormals": 39,
+        "withUV": 39,
+        "materialMaps": 0,
+        "nodes": 42,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -0.3019157350063324,
+            0.0010842418996617198,
+            -0.26499998569488525
+          ],
+          [
+            0.3019157648086548,
+            1.1649999618530273,
+            0.26499998569488525
+          ]
+        ]
+      },
+      "target": {
+        "triangles": 14260,
+        "meshes": 39,
+        "withNormals": 39,
+        "withUV": 39,
+        "materialMaps": 0,
+        "nodes": 82,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -0.3019157350063324,
+            0.0010842418996617198,
+            -0.26499998569488525
+          ],
+          [
+            0.3019157648086548,
+            1.1649999618530273,
+            0.26499998569488525
+          ]
+        ]
+      },
+      "unit": 100,
+      "deltaBounds": 0,
+      "keyParts": [],
+      "preserved": true,
+      "passed": true
+    },
+    {
+      "file": "A22.fbx",
+      "folder": "03_医疗设备",
+      "source": {
+        "triangles": 13212,
+        "meshes": 29,
+        "withNormals": 29,
+        "withUV": 29,
+        "materialMaps": 0,
+        "nodes": 32,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -0.20999999344348907,
+            0.0030589092057198286,
+            -0.21898265182971954
+          ],
+          [
+            0.22669999301433563,
+            1.3350000381469727,
+            0.21898265182971954
+          ]
+        ]
+      },
+      "target": {
+        "triangles": 13212,
+        "meshes": 29,
+        "withNormals": 29,
+        "withUV": 29,
+        "materialMaps": 0,
+        "nodes": 62,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -0.20999999344348907,
+            0.0030589092057198286,
+            -0.21898265182971954
+          ],
+          [
+            0.22669999301433563,
+            1.3350000381469727,
+            0.21898265182971954
+          ]
+        ]
+      },
+      "unit": 100,
+      "deltaBounds": 0,
+      "keyParts": [],
+      "preserved": true,
+      "passed": true
+    },
+    {
+      "file": "A23.fbx",
+      "folder": "03_医疗设备",
+      "source": {
+        "triangles": 19900,
+        "meshes": 41,
+        "withNormals": 41,
+        "withUV": 41,
+        "materialMaps": 0,
+        "nodes": 44,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -0.5,
+            0,
+            -0.2150000035762787
+          ],
+          [
+            0.5,
+            1.7680000066757202,
+            0.25250000116229054
+          ]
+        ]
+      },
+      "target": {
+        "triangles": 19900,
+        "meshes": 41,
+        "withNormals": 41,
+        "withUV": 41,
+        "materialMaps": 0,
+        "nodes": 86,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -0.5,
+            0,
+            -0.2150000035762787
+          ],
+          [
+            0.5,
+            1.7680000066757202,
+            0.25250000116229054
+          ]
+        ]
+      },
+      "unit": 100,
+      "deltaBounds": 0,
+      "keyParts": [],
+      "preserved": true,
+      "passed": true
+    },
+    {
+      "file": "A24.fbx",
+      "folder": "03_医疗设备",
+      "source": {
+        "triangles": 3960,
+        "meshes": 18,
+        "withNormals": 18,
+        "withUV": 18,
+        "materialMaps": 0,
+        "nodes": 21,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -0.6850000023841858,
+            0,
+            -0.35499998927116394
+          ],
+          [
+            0.6850000023841858,
+            1.024999976158142,
+            0.3605000011622906
+          ]
+        ]
+      },
+      "target": {
+        "triangles": 3960,
+        "meshes": 18,
+        "withNormals": 18,
+        "withUV": 18,
+        "materialMaps": 0,
+        "nodes": 40,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -0.6850000023841858,
+            0,
+            -0.35499998927116394
+          ],
+          [
+            0.6850000023841858,
+            1.024999976158142,
+            0.3605000011622906
+          ]
+        ]
+      },
+      "unit": 100,
+      "deltaBounds": 0,
+      "keyParts": [],
+      "preserved": true,
+      "passed": true
+    },
+    {
+      "file": "A25.fbx",
+      "folder": "03_医疗设备",
+      "source": {
+        "triangles": 13724,
+        "meshes": 17,
+        "withNormals": 17,
+        "withUV": 17,
+        "materialMaps": 0,
+        "nodes": 20,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -0.14595605432987213,
+            0,
+            -0.15599999906122686
+          ],
+          [
+            0.14595599472522736,
+            0.19280000030994415,
+            0.15199999511241913
+          ]
+        ]
+      },
+      "target": {
+        "triangles": 13724,
+        "meshes": 17,
+        "withNormals": 17,
+        "withUV": 17,
+        "materialMaps": 0,
+        "nodes": 38,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -0.14595605432987213,
+            0,
+            -0.15599999906122686
+          ],
+          [
+            0.14595599472522736,
+            0.19280000030994415,
+            0.15199999511241913
+          ]
+        ]
+      },
+      "unit": 100,
+      "deltaBounds": 0,
+      "keyParts": [],
+      "preserved": true,
+      "passed": true
+    },
+    {
+      "file": "A26.fbx",
+      "folder": "03_医疗设备",
+      "source": {
+        "triangles": 3168,
+        "meshes": 16,
+        "withNormals": 16,
+        "withUV": 16,
+        "materialMaps": 0,
+        "nodes": 19,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -0.2199999988079071,
+            0.0005000000237487257,
+            -0.2409999966621399
+          ],
+          [
+            0.2199999988079071,
+            0.4399999976158142,
+            0.296099990606308
+          ]
+        ]
+      },
+      "target": {
+        "triangles": 3168,
+        "meshes": 16,
+        "withNormals": 16,
+        "withUV": 16,
+        "materialMaps": 0,
+        "nodes": 36,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -0.2199999988079071,
+            0.0005000000237487257,
+            -0.2409999966621399
+          ],
+          [
+            0.2199999988079071,
+            0.4399999976158142,
+            0.296099990606308
+          ]
+        ]
+      },
+      "unit": 100,
+      "deltaBounds": 0,
+      "keyParts": [],
+      "preserved": true,
+      "passed": true
+    },
+    {
+      "file": "A27.fbx",
+      "folder": "03_医疗设备",
+      "source": {
+        "triangles": 3168,
+        "meshes": 16,
+        "withNormals": 16,
+        "withUV": 16,
+        "materialMaps": 0,
+        "nodes": 19,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -0.14499999582767487,
+            0.0005000000237487257,
+            -0.20100000500679016
+          ],
+          [
+            0.14499999582767487,
+            0.25,
+            0.24570000171661377
+          ]
+        ]
+      },
+      "target": {
+        "triangles": 3168,
+        "meshes": 16,
+        "withNormals": 16,
+        "withUV": 16,
+        "materialMaps": 0,
+        "nodes": 36,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -0.14499999582767487,
+            0.0005000000237487257,
+            -0.20100000500679016
+          ],
+          [
+            0.14499999582767487,
+            0.25,
+            0.24570000171661377
+          ]
+        ]
+      },
+      "unit": 100,
+      "deltaBounds": 0,
+      "keyParts": [],
+      "preserved": true,
+      "passed": true
+    },
+    {
+      "file": "A28.fbx",
+      "folder": "03_医疗设备",
+      "source": {
+        "triangles": 11496,
+        "meshes": 18,
+        "withNormals": 18,
+        "withUV": 18,
+        "materialMaps": 0,
+        "nodes": 21,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -0.11500000208616257,
+            0.0004999997327104211,
+            -0.15000000596046448
+          ],
+          [
+            0.11500000208616257,
+            0.3864724934101105,
+            0.15000000596046448
+          ]
+        ]
+      },
+      "target": {
+        "triangles": 11496,
+        "meshes": 18,
+        "withNormals": 18,
+        "withUV": 18,
+        "materialMaps": 0,
+        "nodes": 40,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -0.11500000208616257,
+            0.0004999997327104211,
+            -0.15000000596046448
+          ],
+          [
+            0.11500000208616257,
+            0.3864724934101105,
+            0.15000000596046448
+          ]
+        ]
+      },
+      "unit": 100,
+      "deltaBounds": 0,
+      "keyParts": [],
+      "preserved": true,
+      "passed": true
+    },
+    {
+      "file": "A29.fbx",
+      "folder": "03_医疗设备",
+      "source": {
+        "triangles": 3836,
+        "meshes": 17,
+        "withNormals": 17,
+        "withUV": 17,
+        "materialMaps": 0,
+        "nodes": 20,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -0.1850000023841858,
+            0.0005000000237487257,
+            -0.22100000083446503
+          ],
+          [
+            0.1850000023841858,
+            0.3400000035762787,
+            0.27090001106262207
+          ]
+        ]
+      },
+      "target": {
+        "triangles": 3836,
+        "meshes": 17,
+        "withNormals": 17,
+        "withUV": 17,
+        "materialMaps": 0,
+        "nodes": 38,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -0.1850000023841858,
+            0.0005000000237487257,
+            -0.22100000083446503
+          ],
+          [
+            0.1850000023841858,
+            0.3400000035762787,
+            0.27090001106262207
+          ]
+        ]
+      },
+      "unit": 100,
+      "deltaBounds": 0,
+      "keyParts": [],
+      "preserved": true,
+      "passed": true
+    },
+    {
+      "file": "A30.fbx",
+      "folder": "03_医疗设备",
+      "source": {
+        "triangles": 2256,
+        "meshes": 21,
+        "withNormals": 21,
+        "withUV": 21,
+        "materialMaps": 0,
+        "nodes": 24,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -0.6850000023841858,
+            0,
+            -0.6499999761581421
+          ],
+          [
+            0.5149999856948853,
+            2.015000104904175,
+            0.6499999761581421
+          ]
+        ]
+      },
+      "target": {
+        "triangles": 2256,
+        "meshes": 21,
+        "withNormals": 21,
+        "withUV": 21,
+        "materialMaps": 0,
+        "nodes": 46,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -0.6850000023841858,
+            0,
+            -0.6499999761581421
+          ],
+          [
+            0.5149999856948853,
+            2.015000104904175,
+            0.6499999761581421
+          ]
+        ]
+      },
+      "unit": 100,
+      "deltaBounds": 0,
+      "keyParts": [],
+      "preserved": true,
+      "passed": true
+    },
+    {
+      "file": "A31.fbx",
+      "folder": "03_医疗设备",
+      "source": {
+        "triangles": 7084,
+        "meshes": 50,
+        "withNormals": 50,
+        "withUV": 50,
+        "materialMaps": 0,
+        "nodes": 53,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -0.8766496181488037,
+            0,
+            -0.38999998569488525
+          ],
+          [
+            0.8766500353813171,
+            1.9666495323181152,
+            1.8540000005960464
+          ]
+        ]
+      },
+      "target": {
+        "triangles": 7084,
+        "meshes": 50,
+        "withNormals": 50,
+        "withUV": 50,
+        "materialMaps": 0,
+        "nodes": 104,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -0.8766496181488037,
+            0,
+            -0.38999998569488525
+          ],
+          [
+            0.8766500353813171,
+            1.9666495323181152,
+            1.8540000005960464
+          ]
+        ]
+      },
+      "unit": 100,
+      "deltaBounds": 0,
+      "keyParts": [
+        "bed",
+        "slide",
+        "gantry",
+        "entrance"
+      ],
+      "preserved": true,
+      "passed": true
+    },
+    {
+      "file": "A32.fbx",
+      "folder": "03_医疗设备",
+      "source": {
+        "triangles": 7948,
+        "meshes": 51,
+        "withNormals": 51,
+        "withUV": 51,
+        "materialMaps": 0,
+        "nodes": 54,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -0.9751495122909546,
+            0,
+            -0.6650000214576721
+          ],
+          [
+            0.9751499891281128,
+            2.165149450302124,
+            1.8540000005960464
+          ]
+        ]
+      },
+      "target": {
+        "triangles": 7948,
+        "meshes": 51,
+        "withNormals": 51,
+        "withUV": 51,
+        "materialMaps": 0,
+        "nodes": 106,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -0.9751495122909546,
+            0,
+            -0.6650000214576721
+          ],
+          [
+            0.9751499891281128,
+            2.165149450302124,
+            1.8540000005960464
+          ]
+        ]
+      },
+      "unit": 100,
+      "deltaBounds": 0,
+      "keyParts": [],
+      "preserved": true,
+      "passed": true
+    },
+    {
+      "file": "A33.fbx",
+      "folder": "03_医疗设备",
+      "source": {
+        "triangles": 9904,
+        "meshes": 32,
+        "withNormals": 32,
+        "withUV": 32,
+        "materialMaps": 0,
+        "nodes": 35,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -0.2503642141819,
+            0,
+            -0.26499998569488525
+          ],
+          [
+            0.24500000476837158,
+            1.2350000143051147,
+            0.3711966574192047
+          ]
+        ]
+      },
+      "target": {
+        "triangles": 9904,
+        "meshes": 32,
+        "withNormals": 32,
+        "withUV": 32,
+        "materialMaps": 0,
+        "nodes": 68,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -0.2503642141819,
+            0,
+            -0.26499998569488525
+          ],
+          [
+            0.24500000476837158,
+            1.2350000143051147,
+            0.3711966574192047
+          ]
+        ]
+      },
+      "unit": 100,
+      "deltaBounds": 0,
+      "keyParts": [],
+      "preserved": true,
+      "passed": true
+    },
+    {
+      "file": "A34.fbx",
+      "folder": "03_医疗设备",
+      "source": {
+        "triangles": 6300,
+        "meshes": 25,
+        "withNormals": 25,
+        "withUV": 25,
+        "materialMaps": 0,
+        "nodes": 28,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -0.8050000071525574,
+            0,
+            -0.35499998927116394
+          ],
+          [
+            0.8050000071525574,
+            1.2200000286102295,
+            0.3605000011622906
+          ]
+        ]
+      },
+      "target": {
+        "triangles": 6300,
+        "meshes": 25,
+        "withNormals": 25,
+        "withUV": 25,
+        "materialMaps": 0,
+        "nodes": 54,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -0.8050000071525574,
+            0,
+            -0.35499998927116394
+          ],
+          [
+            0.8050000071525574,
+            1.2200000286102295,
+            0.3605000011622906
+          ]
+        ]
+      },
+      "unit": 100,
+      "deltaBounds": 0,
+      "keyParts": [],
+      "preserved": true,
+      "passed": true
+    },
+    {
+      "file": "A35.fbx",
+      "folder": "03_医疗设备",
+      "source": {
+        "triangles": 13212,
+        "meshes": 29,
+        "withNormals": 29,
+        "withUV": 29,
+        "materialMaps": 0,
+        "nodes": 32,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -0.19079427421092987,
+            0.0030589092057198286,
+            -0.21898265182971954
+          ],
+          [
+            0.22669999301433563,
+            1.184999942779541,
+            0.21898265182971954
+          ]
+        ]
+      },
+      "target": {
+        "triangles": 13212,
+        "meshes": 29,
+        "withNormals": 29,
+        "withUV": 29,
+        "materialMaps": 0,
+        "nodes": 62,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -0.19079427421092987,
+            0.0030589092057198286,
+            -0.21898265182971954
+          ],
+          [
+            0.22669999301433563,
+            1.184999942779541,
+            0.21898265182971954
+          ]
+        ]
+      },
+      "unit": 100,
+      "deltaBounds": 0,
+      "keyParts": [],
+      "preserved": true,
+      "passed": true
+    },
+    {
+      "file": "A36.fbx",
+      "folder": "03_医疗设备",
+      "source": {
+        "triangles": 5016,
+        "meshes": 18,
+        "withNormals": 18,
+        "withUV": 18,
+        "materialMaps": 0,
+        "nodes": 21,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -0.34324946999549866,
+            0.0010842418996617198,
+            -0.5099999904632568
+          ],
+          [
+            0.34324946999549866,
+            1.5867999792099,
+            0.5099999904632568
+          ]
+        ]
+      },
+      "target": {
+        "triangles": 5016,
+        "meshes": 18,
+        "withNormals": 18,
+        "withUV": 18,
+        "materialMaps": 0,
+        "nodes": 40,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -0.34324946999549866,
+            0.0010842418996617198,
+            -0.5099999904632568
+          ],
+          [
+            0.34324946999549866,
+            1.5867999792099,
+            0.5099999904632568
+          ]
+        ]
+      },
+      "unit": 100,
+      "deltaBounds": 0,
+      "keyParts": [],
+      "preserved": true,
+      "passed": true
+    },
+    {
+      "file": "A37.fbx",
+      "folder": "03_医疗设备",
+      "source": {
+        "triangles": 2048,
+        "meshes": 16,
+        "withNormals": 16,
+        "withUV": 16,
+        "materialMaps": 0,
+        "nodes": 19,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -0.025999998673796654,
+            0.0015000004786998034,
+            -0.08799999952316284
+          ],
+          [
+            0.025999998673796654,
+            0.03954999893903732,
+            0.08699999749660492
+          ]
+        ]
+      },
+      "target": {
+        "triangles": 2048,
+        "meshes": 16,
+        "withNormals": 16,
+        "withUV": 16,
+        "materialMaps": 0,
+        "nodes": 36,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -0.025999998673796654,
+            0.0015000004786998034,
+            -0.08799999952316284
+          ],
+          [
+            0.025999998673796654,
+            0.03954999893903732,
+            0.08699999749660492
+          ]
+        ]
+      },
+      "unit": 100,
+      "deltaBounds": 0,
+      "keyParts": [],
+      "preserved": true,
+      "passed": true
+    },
+    {
+      "file": "A38.fbx",
+      "folder": "03_医疗设备",
+      "source": {
+        "triangles": 4052,
+        "meshes": 21,
+        "withNormals": 21,
+        "withUV": 21,
+        "materialMaps": 0,
+        "nodes": 24,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -0.07029999047517776,
+            0.001999999862164259,
+            -0.07500000298023224
+          ],
+          [
+            0.07249999791383743,
+            0.01575000025331974,
+            0.08879999816417694
+          ]
+        ]
+      },
+      "target": {
+        "triangles": 4052,
+        "meshes": 21,
+        "withNormals": 21,
+        "withUV": 21,
+        "materialMaps": 0,
+        "nodes": 46,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -0.07029999047517776,
+            0.001999999862164259,
+            -0.07500000298023224
+          ],
+          [
+            0.07249999791383743,
+            0.01575000025331974,
+            0.08879999816417694
+          ]
+        ]
+      },
+      "unit": 100,
+      "deltaBounds": 0,
+      "keyParts": [],
+      "preserved": true,
+      "passed": true
+    },
+    {
+      "file": "A39.fbx",
+      "folder": "03_医疗设备",
+      "source": {
+        "triangles": 4996,
+        "meshes": 28,
+        "withNormals": 28,
+        "withUV": 28,
+        "materialMaps": 0,
+        "nodes": 31,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -0.48500001430511475,
+            0,
+            -0.32499998807907104
+          ],
+          [
+            0.48500001430511475,
+            1.314513087272644,
+            0.34550000116229057
+          ]
+        ]
+      },
+      "target": {
+        "triangles": 4996,
+        "meshes": 28,
+        "withNormals": 28,
+        "withUV": 28,
+        "materialMaps": 0,
+        "nodes": 60,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -0.48500001430511475,
+            0,
+            -0.32499998807907104
+          ],
+          [
+            0.48500001430511475,
+            1.314513087272644,
+            0.34550000116229057
+          ]
+        ]
+      },
+      "unit": 100,
+      "deltaBounds": 0,
+      "keyParts": [],
+      "preserved": true,
+      "passed": true
+    },
+    {
+      "file": "A40.fbx",
+      "folder": "03_医疗设备",
+      "source": {
+        "triangles": 3660,
+        "meshes": 21,
+        "withNormals": 21,
+        "withUV": 21,
+        "materialMaps": 0,
+        "nodes": 24,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -0.3700000047683716,
+            0,
+            -0.3305000066757202
+          ],
+          [
+            0.3700000047683716,
+            0.8080000281333923,
+            0.37399999871850015
+          ]
+        ]
+      },
+      "target": {
+        "triangles": 3660,
+        "meshes": 21,
+        "withNormals": 21,
+        "withUV": 21,
+        "materialMaps": 0,
+        "nodes": 46,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -0.3700000047683716,
+            0,
+            -0.3305000066757202
+          ],
+          [
+            0.3700000047683716,
+            0.8080000281333923,
+            0.37399999871850015
+          ]
+        ]
+      },
+      "unit": 100,
+      "deltaBounds": 0,
+      "keyParts": [],
+      "preserved": true,
+      "passed": true
+    },
+    {
+      "file": "A41.fbx",
+      "folder": "03_医疗设备",
+      "source": {
+        "triangles": 3660,
+        "meshes": 21,
+        "withNormals": 21,
+        "withUV": 21,
+        "materialMaps": 0,
+        "nodes": 24,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -0.2549999952316284,
+            0,
+            -0.265500009059906
+          ],
+          [
+            0.2549999952316284,
+            0.8180000185966492,
+            0.30899999871850015
+          ]
+        ]
+      },
+      "target": {
+        "triangles": 3660,
+        "meshes": 21,
+        "withNormals": 21,
+        "withUV": 21,
+        "materialMaps": 0,
+        "nodes": 46,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -0.2549999952316284,
+            0,
+            -0.265500009059906
+          ],
+          [
+            0.2549999952316284,
+            0.8180000185966492,
+            0.30899999871850015
+          ]
+        ]
+      },
+      "unit": 100,
+      "deltaBounds": 0,
+      "keyParts": [],
+      "preserved": true,
+      "passed": true
+    },
+    {
+      "file": "anatomy-canine-organs.fbx",
+      "folder": "03_医疗设备",
+      "source": {
+        "triangles": 47244,
+        "meshes": 3,
+        "withNormals": 3,
+        "withUV": 3,
+        "materialMaps": 0,
+        "nodes": 5,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -0.02662971056997776,
+            -0.02061517909169197,
+            -0.0349867157638073
+          ],
+          [
+            0.02662971056997776,
+            0.02061517909169197,
+            0.0349867157638073
+          ]
+        ]
+      },
+      "target": {
+        "triangles": 47244,
+        "meshes": 3,
+        "withNormals": 3,
+        "withUV": 3,
+        "materialMaps": 0,
+        "nodes": 9,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -0.02662971056997776,
+            -0.02061517909169197,
+            -0.0349867157638073
+          ],
+          [
+            0.02662971056997776,
+            0.02061517909169197,
+            0.0349867157638073
+          ]
+        ]
+      },
+      "unit": 100,
+      "deltaBounds": 0,
+      "keyParts": [],
+      "preserved": true,
+      "passed": true
+    },
+    {
+      "file": "anatomy-feline-organs.fbx",
+      "folder": "03_医疗设备",
+      "source": {
+        "triangles": 19712,
+        "meshes": 3,
+        "withNormals": 3,
+        "withUV": 3,
+        "materialMaps": 0,
+        "nodes": 5,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -0.019017841666936874,
+            -0.021229011937975883,
+            -0.016543768346309662
+          ],
+          [
+            0.019017841666936874,
+            0.021229011937975883,
+            0.016543768346309662
+          ]
+        ]
+      },
+      "target": {
+        "triangles": 19712,
+        "meshes": 3,
+        "withNormals": 3,
+        "withUV": 3,
+        "materialMaps": 0,
+        "nodes": 9,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -0.019017841666936874,
+            -0.021229011937975883,
+            -0.016543768346309662
+          ],
+          [
+            0.019017841666936874,
+            0.021229011937975883,
+            0.016543768346309662
+          ]
+        ]
+      },
+      "unit": 100,
+      "deltaBounds": 0,
+      "keyParts": [],
+      "preserved": true,
+      "passed": true
+    },
+    {
+      "file": "F01-waiting-chair.fbx",
+      "folder": "04_家具及辅助陈设",
+      "source": {
+        "triangles": 468,
+        "meshes": 3,
+        "withNormals": 3,
+        "withUV": 0,
+        "materialMaps": 0,
+        "nodes": 4,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -0.27000001072883606,
+            -0.003496109275147319,
+            -0.2549999952316284
+          ],
+          [
+            0.27000001072883606,
+            0.9649999737739563,
+            0.2549999952316284
+          ]
+        ]
+      },
+      "target": {
+        "triangles": 468,
+        "meshes": 3,
+        "withNormals": 3,
+        "withUV": 0,
+        "materialMaps": 0,
+        "nodes": 8,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -0.27000001072883606,
+            -0.003496109275147319,
+            -0.2549999952316284
+          ],
+          [
+            0.27000001072883606,
+            0.9649999737739563,
+            0.2549999952316284
+          ]
+        ]
+      },
+      "unit": 100,
+      "deltaBounds": 0,
+      "keyParts": [],
+      "preserved": true,
+      "passed": true
+    },
+    {
+      "file": "F02-planter.fbx",
+      "folder": "04_家具及辅助陈设",
+      "source": {
+        "triangles": 1632,
+        "meshes": 4,
+        "withNormals": 4,
+        "withUV": 0,
+        "materialMaps": 0,
+        "nodes": 5,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -0.35604867339134216,
+            4.410743770222325e-9,
+            -0.40676331520080566
+          ],
+          [
+            0.3947075605392456,
+            1.3068969249725342,
+            0.2825111448764801
+          ]
+        ]
+      },
+      "target": {
+        "triangles": 1632,
+        "meshes": 4,
+        "withNormals": 4,
+        "withUV": 0,
+        "materialMaps": 0,
+        "nodes": 10,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -0.35604867339134216,
+            4.410743770222325e-9,
+            -0.40676331520080566
+          ],
+          [
+            0.3947075605392456,
+            1.3068969249725342,
+            0.2825111448764801
+          ]
+        ]
+      },
+      "unit": 100,
+      "deltaBounds": 0,
+      "keyParts": [],
+      "preserved": true,
+      "passed": true
+    },
+    {
+      "file": "F03-care-display.fbx",
+      "folder": "04_家具及辅助陈设",
+      "source": {
+        "triangles": 528,
+        "meshes": 3,
+        "withNormals": 3,
+        "withUV": 0,
+        "materialMaps": 0,
+        "nodes": 4,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -0.671500027179718,
+            -7.450580707946131e-10,
+            -0.2160000056028366
+          ],
+          [
+            0.671500027179718,
+            1.0199999809265137,
+            0.24899999797344208
+          ]
+        ]
+      },
+      "target": {
+        "triangles": 528,
+        "meshes": 3,
+        "withNormals": 3,
+        "withUV": 0,
+        "materialMaps": 0,
+        "nodes": 8,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -0.671500027179718,
+            -7.450580707946131e-10,
+            -0.2160000056028366
+          ],
+          [
+            0.671500027179718,
+            1.0199999809265137,
+            0.24899999797344208
+          ]
+        ]
+      },
+      "unit": 100,
+      "deltaBounds": 0,
+      "keyParts": [],
+      "preserved": true,
+      "passed": true
+    },
+    {
+      "file": "F04-clinic-cabinet.fbx",
+      "folder": "04_家具及辅助陈设",
+      "source": {
+        "triangles": 636,
+        "meshes": 3,
+        "withNormals": 3,
+        "withUV": 0,
+        "materialMaps": 0,
+        "nodes": 4,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -0.40149998664855957,
+            -7.450580707946131e-10,
+            -0.1860000044107437
+          ],
+          [
+            0.40149998664855957,
+            0.7799999713897705,
+            0.21400000154972076
+          ]
+        ]
+      },
+      "target": {
+        "triangles": 636,
+        "meshes": 3,
+        "withNormals": 3,
+        "withUV": 0,
+        "materialMaps": 0,
+        "nodes": 8,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -0.40149998664855957,
+            -7.450580707946131e-10,
+            -0.1860000044107437
+          ],
+          [
+            0.40149998664855957,
+            0.7799999713897705,
+            0.21400000154972076
+          ]
+        ]
+      },
+      "unit": 100,
+      "deltaBounds": 0,
+      "keyParts": [],
+      "preserved": true,
+      "passed": true
+    },
+    {
+      "file": "F05-ceiling-light.fbx",
+      "folder": "04_家具及辅助陈设",
+      "source": {
+        "triangles": 120,
+        "meshes": 2,
+        "withNormals": 2,
+        "withUV": 0,
+        "materialMaps": 0,
+        "nodes": 3,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -0.925000011920929,
+            -0.0679999366402626,
+            -0.22499999403953552
+          ],
+          [
+            0.925000011920929,
+            0.05499996989965439,
+            0.22500000894069672
+          ]
+        ]
+      },
+      "target": {
+        "triangles": 120,
+        "meshes": 2,
+        "withNormals": 2,
+        "withUV": 0,
+        "materialMaps": 0,
+        "nodes": 6,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -0.925000011920929,
+            -0.0679999366402626,
+            -0.22499999403953552
+          ],
+          [
+            0.925000011920929,
+            0.05499996989965439,
+            0.22500000894069672
+          ]
+        ]
+      },
+      "unit": 100,
+      "deltaBounds": 0,
+      "keyParts": [],
+      "preserved": true,
+      "passed": true
+    },
+    {
+      "file": "F06-info-board.fbx",
+      "folder": "04_家具及辅助陈设",
+      "source": {
+        "triangles": 156,
+        "meshes": 5,
+        "withNormals": 5,
+        "withUV": 0,
+        "materialMaps": 0,
+        "nodes": 6,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -0.4749999940395355,
+            -0.3199999928474426,
+            -0.022499999031424522
+          ],
+          [
+            0.4749999940395355,
+            0.3199999928474426,
+            0.0430000014603138
+          ]
+        ]
+      },
+      "target": {
+        "triangles": 156,
+        "meshes": 5,
+        "withNormals": 5,
+        "withUV": 0,
+        "materialMaps": 0,
+        "nodes": 12,
+        "unnamedMeshes": 0,
+        "bounds": [
+          [
+            -0.4749999940395355,
+            -0.3199999928474426,
+            -0.022499999031424522
+          ],
+          [
+            0.4749999940395355,
+            0.3199999928474426,
+            0.0430000014603138
+          ]
+        ]
+      },
+      "unit": 100,
+      "deltaBounds": 0,
+      "keyParts": [],
+      "preserved": true,
+      "passed": true
+    }
+  ],
+  "errors": [],
+  "passed": 62,
+  "total": 62
+}

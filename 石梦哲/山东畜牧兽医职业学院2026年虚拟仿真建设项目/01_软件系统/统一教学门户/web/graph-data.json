@@ -1,0 +1,305 @@
+{
+  "schemaVersion": 1,
+  "curriculum": {
+    "iot": {
+      "e01": [
+        "低频识别",
+        "唯读标签状态"
+      ],
+      "e02": [
+        "近场耦合",
+        "ISO14443 标签与读写器"
+      ],
+      "e03": [
+        "多通道天线",
+        "ISO15693 块状态与 AFI"
+      ],
+      "e04": [
+        "UHF 识别",
+        "EPC 标签选择"
+      ],
+      "e05": [
+        "有源标签",
+        "广播与休眠状态"
+      ],
+      "e06": [
+        "无线传感网",
+        "网关接口与传感器回读"
+      ]
+    },
+    "pharma": {
+      "m01": [
+        "安瓿识别",
+        "清洗与干燥灭菌分段"
+      ],
+      "m02": [
+        "药液路径识别",
+        "配液与过滤顺序"
+      ],
+      "m03": [
+        "进料与封口结构",
+        "封口质量模拟观察"
+      ],
+      "m04": [
+        "柜门状态",
+        "联锁条件与时序"
+      ],
+      "m05": [
+        "灌装计量",
+        "轧盖结构认知"
+      ],
+      "m06": [
+        "冻干阶段",
+        "真空及趋势观察"
+      ],
+      "m07": [
+        "提取投料与过滤",
+        "浓缩与终点观察"
+      ]
+    }
+  },
+  "careers": {
+    "iot": {
+      "job": "物联网工程技术人员 · 系统集成与管理",
+      "source": "人社部、工信部 · 物联网工程技术人员国家职业技术技能标准",
+      "url": "https://www.gov.cn/zhengce/zhengceku/2021-10/09/5641623/files/5082cc624063437e8a1a6de48c197088.pdf#page=14",
+      "skills": [
+        {
+          "id": "iot-links",
+          "label": "感知设备组网",
+          "knowledge": "拓扑与端口、网络节点",
+          "course": "物联网拓扑教学",
+          "path": "/portal/#topology",
+          "target": 2,
+          "relationSource": "本项目课程节点及训练目标",
+          "metadata": {
+            "assessment": "学生自评",
+            "review": "待教师核定"
+          }
+        },
+        {
+          "id": "iot-test",
+          "label": "设备通信调试",
+          "knowledge": "网关采集与报文验证",
+          "course": "WSN 开发接口实验",
+          "path": "/portal/#lab?id=e06-17",
+          "target": 3,
+          "relationSource": "本项目课程节点及训练目标",
+          "metadata": {
+            "assessment": "学生自评",
+            "review": "待教师核定"
+          }
+        },
+        {
+          "id": "iot-demo",
+          "label": "标识与数据回读",
+          "knowledge": "标签状态与数据区",
+          "course": "卡存储结构实验",
+          "path": "/portal/#lab?id=e03-02",
+          "target": 2,
+          "relationSource": "本项目课程节点及训练目标",
+          "metadata": {
+            "assessment": "学生自评",
+            "review": "待教师核定"
+          }
+        },
+        {
+          "id": "iot-rfid",
+          "label": "核对射频识别过程",
+          "knowledge": "频段、卡类型、权限状态与错误回读",
+          "course": "停车管理收费系统实验",
+          "path": "/portal/#lab?id=e04-01",
+          "target": 2,
+          "relationSource": "本项目课程节点及训练目标",
+          "metadata": {
+            "assessment": "学生自评",
+            "review": "待教师核定"
+          }
+        },
+        {
+          "id": "iot-automation",
+          "label": "核对传感输入与执行输出",
+          "knowledge": "监测参数、控制响应与状态反馈",
+          "course": "WSN 组网操作",
+          "path": "/portal/#lab?id=e06-01",
+          "target": 2,
+          "relationSource": "本项目课程节点及训练目标",
+          "metadata": {
+            "assessment": "学生自评",
+            "review": "待教师核定"
+          }
+        }
+      ]
+    },
+    "pharma": {
+      "job": "药物制剂工 · 虚拟实训方向",
+      "source": "教育部 · 中药制药专业教学标准，职业面向",
+      "url": "https://www.moe.gov.cn/s78/A07/zcs_ztzl/2017_zt06/17zt06_bznr/bznr_zyjyzyjxbz/gdzyjy_zk/zk_yywsdl/yywsdl_zyyl/202502/P020250207534898851265.pdf#page=1",
+      "skills": [
+        {
+          "id": "pharma-prep",
+          "label": "生产前认知",
+          "knowledge": "设备部件、教学档位",
+          "course": "安瓿清洗与干燥灭菌",
+          "path": "/pharma/#m01",
+          "target": 2,
+          "relationSource": "本项目课程节点及训练目标",
+          "metadata": {
+            "assessment": "学生自评",
+            "review": "待教师核定"
+          }
+        },
+        {
+          "id": "pharma-control",
+          "label": "工艺与设备状态复核",
+          "knowledge": "联锁、报警与归档",
+          "course": "小容量注射剂灭菌检漏",
+          "path": "/pharma/#m04",
+          "target": 3,
+          "relationSource": "本项目课程节点及训练目标",
+          "metadata": {
+            "assessment": "学生自评",
+            "review": "待教师核定"
+          }
+        },
+        {
+          "id": "pharma-trend",
+          "label": "观察工艺趋势",
+          "knowledge": "阶段识别与趋势回读",
+          "course": "冷冻干燥机使用",
+          "path": "/pharma/#m06",
+          "target": 2,
+          "relationSource": "本项目课程节点及训练目标",
+          "metadata": {
+            "assessment": "学生自评",
+            "review": "待教师核定"
+          }
+        },
+        {
+          "id": "pharma-flow",
+          "label": "按顺序核对设备运行记录",
+          "knowledge": "浓配、过滤输送、取样与定容",
+          "course": "配液过滤工艺实训",
+          "path": "/pharma/#m02",
+          "target": 2,
+          "relationSource": "本项目课程节点及训练目标",
+          "metadata": {
+            "assessment": "学生自评",
+            "review": "待教师核定"
+          }
+        },
+        {
+          "id": "pharma-audit",
+          "label": "识别过程检查节点",
+          "knowledge": "试封、抽样与模拟记录",
+          "course": "灌封工艺实训",
+          "path": "/pharma/#m03",
+          "target": 2,
+          "relationSource": "本项目课程节点及训练目标",
+          "metadata": {
+            "assessment": "学生自评",
+            "review": "待教师核定"
+          }
+        },
+        {
+          "id": "pharma-fill",
+          "label": "执行口服液抽检",
+          "knowledge": "模拟装量、封口、抽样记录",
+          "course": "口服液灌装质量检查",
+          "path": "/pharma/#m05",
+          "target": 2,
+          "relationSource": "本项目课程节点及训练目标",
+          "metadata": {
+            "assessment": "学生自评",
+            "review": "待教师核定"
+          }
+        },
+        {
+          "id": "pharma-extract",
+          "label": "识别提取与浓缩流程",
+          "knowledge": "循环、过滤转运与模拟读数",
+          "course": "提取浓缩工艺实训",
+          "path": "/pharma/#m07",
+          "target": 2,
+          "relationSource": "本项目课程节点及训练目标",
+          "metadata": {
+            "assessment": "学生自评",
+            "review": "待教师核定"
+          }
+        }
+      ]
+    },
+    "hospital": {
+      "job": "宠物健康护理员 · 虚拟实训方向",
+      "source": "教育部 · 宠物医疗技术专业教学标准，职业面向及核心课程",
+      "url": "https://www.moe.gov.cn/s78/A07/zcs_ztzl/2017_zt06/17zt06_bznr/bznr_zyjyzyjxbz/gdzyjy_zk/zk_nlmydl/nlmydl_xmyl/202502/P020250207519926085986.pdf#page=2",
+      "skills": [
+        {
+          "id": "vet-work",
+          "label": "宠物医院实务认知",
+          "knowledge": "科室职能与设备位置",
+          "course": "医院训练模块",
+          "path": "/portal/enter-hospital?view=training",
+          "target": 2,
+          "relationSource": "本项目课程节点及训练目标",
+          "metadata": {
+            "assessment": "学生自评",
+            "review": "待教师核定"
+          }
+        },
+        {
+          "id": "vet-form",
+          "label": "识别犬猫体区",
+          "knowledge": "骨骼与器官定位草模",
+          "course": "犬猫解剖工作台",
+          "path": "/portal/enter-hospital?view=anatomy-hub",
+          "target": 2,
+          "relationSource": "本项目课程节点及训练目标",
+          "metadata": {
+            "assessment": "学生自评",
+            "review": "待教师核定"
+          }
+        },
+        {
+          "id": "vet-observe",
+          "label": "设备观察与学习记录",
+          "knowledge": "模拟监测与护理记录",
+          "course": "临床设备认知实训",
+          "path": "/portal/enter-hospital?view=training",
+          "target": 3,
+          "relationSource": "本项目课程节点及训练目标",
+          "metadata": {
+            "assessment": "学生自评",
+            "review": "待教师核定"
+          }
+        },
+        {
+          "id": "vet-wayfinding",
+          "label": "确认临床设备和空间位置",
+          "knowledge": "科室入口、设备标识与训练路径",
+          "course": "医院科室与设备导航",
+          "path": "/portal/enter-hospital?view=training",
+          "target": 2,
+          "relationSource": "本项目课程节点及训练目标",
+          "metadata": {
+            "assessment": "学生自评",
+            "review": "待教师核定"
+          }
+        },
+        {
+          "id": "vet-image",
+          "label": "识别影像设备模拟运动边界",
+          "knowledge": "CT 床板的停止、前进及复位",
+          "course": "影像设备识别实训",
+          "path": "/portal/enter-hospital?view=training",
+          "target": 2,
+          "relationSource": "本项目课程节点及训练目标",
+          "metadata": {
+            "assessment": "学生自评",
+            "review": "待教师核定"
+          }
+        }
+      ]
+    }
+  }
+}

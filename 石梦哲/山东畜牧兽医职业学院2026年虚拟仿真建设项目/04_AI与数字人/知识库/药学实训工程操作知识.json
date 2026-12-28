@@ -1,0 +1,260 @@
+[
+  {
+    "id": "pharma-ampoule-scope",
+    "title": "安瓿实训目的和课程范围",
+    "source": "采购文件第39页及项目实训说明",
+    "body": "实训区分生产前检查、洗瓶、干燥灭菌与转序。模型、档位和评分用于教学模拟。正式参数、样品检查规范及生产判定需教师审核。",
+    "review_status": "工程说明"
+  },
+  {
+    "id": "pharma-ampoule-records",
+    "title": "安瓿清洗练习报告",
+    "source": "药物制剂生产技术模块 · 报告规则",
+    "body": "完成练习并提交后，在学习报告展开记录查看操作时间、错误原因及得分。认知浏览没有成绩。考核需自行逐项操作。",
+    "review_status": "工程说明"
+  },
+  {
+    "id": "pharma-m02-process",
+    "title": "小容量注射剂配液过滤教学流程",
+    "source": "正式采购文件第40页",
+    "body": "流程包括浓配投料、可选活性炭吸附、过滤输送至稀配罐、稀配接料定容、过程取样检查及最终过滤。平台的物料和液位为教学状态，配方、投料量及放行标准需经药学教师审核。 本课堂浓度计算采用质量单位除以终体积。活性炭吸附和 pH 调节分别由批次卡决定。可见异物、微粒、含量和 pH 均有单独的操作记录。",
+    "review_status": "依据采购文件整理，专业审校待完成"
+  },
+  {
+    "id": "pharma-m03-process",
+    "title": "小容量注射剂拉丝灌封教学流程",
+    "source": "正式采购文件第40页",
+    "body": "流程包括检查燃气氧气教学状态、试封调整、试灌封、选择模拟速度并启动，以及过程抽检和不合格品识别。模型动作和设备联锁为教学方案，燃烧安全、设备实物结构与质量判定待专业审校。 泡头样件具有球状膨起。焦头样件、封口不严样件与装量不足样件分别用形态或装量提示识别。先登记偏差与样本，再完成模拟隔离。",
+    "review_status": "依据采购文件整理，专业审校待完成"
+  },
+  {
+    "id": "pharma-m04-process",
+    "title": "小容量注射剂灭菌检漏教学流程",
+    "source": "正式采购文件第41页及项目灭菌实训状态机",
+    "body": "柜门联锁的仿真规则：循环运行期间，后门保持锁定，系统拒绝后门解锁与开启操作。循环结束后，学生核对完成状态，再手动执行后门解锁和开启。本仿真流程包括托盘车装载、关闭前门、设定教学档、运行循环、后门卸载与检漏。模拟档位、时长与数值只供仿真教学。 F₀ 在此用于认识灭菌过程可用参考条件下的等效时间来表征，不用于判断本教学批次放行。破损和检漏未通过的教学样品需单独登记与隔离。",
+    "review_status": "仿真规则经代码核对，实物工艺审校待完成"
+  },
+  {
+    "id": "pharma-m05-process",
+    "title": "口服液灌装教学流程",
+    "source": "正式采购文件第41页",
+    "body": "流程为启动灌装机、调整教学装量、完成模拟灌装、启动轧盖以及抽样检查装量、封口和外观。采购文件所列抽检间隔仅作课程来源，尚未转换为正式生产检验规程。 系统将 3 秒实训时间换算为 15 分钟教学时间，抽检点由服务端确认。装量、封口、可见异物各自记录。教学防腐剂资料及实物标准待教师审核。",
+    "review_status": "依据采购文件整理，专业审校待完成"
+  },
+  {
+    "id": "pharma-m06-process",
+    "title": "冷冻干燥机教学阶段",
+    "source": "正式采购文件第41页",
+    "body": "采购文件描述开机准备、预冻、一次升华、再干燥、压塞和轧盖阶段。系统演示趋势为程序生成的教学曲线，不表示实际产品工艺；参数与时长须经教师和设备方审核。 升华是固相直接变为气相。课程图示用于辨识阶段及转段现象。塌陷和喷瓶作为独立的疑似外观异常，需与产品曲线共同复核。",
+    "review_status": "依据采购文件整理，专业审校待完成"
+  },
+  {
+    "id": "pharma-m07-process",
+    "title": "中药提取浓缩教学流程",
+    "source": "正式采购文件第42页",
+    "body": "教学流程包括生产准备、投料、提取、过滤和浓缩。当前无学校处方、设备规格及审核工艺，系统仅用空白模拟物料和离散工艺状态，不能替代真实生产操作。 本场景排入两次模拟水提循环。完成重复加水、加热、放液过滤后才排渣，浓缩液转至储罐后关闭设备并登记结束排放。",
+    "review_status": "依据采购文件整理，专业审校待完成"
+  },
+  {
+    "id": "pharma-workflow-boundary",
+    "title": "实训模式与考核规则",
+    "source": "项目内药学实训状态机",
+    "body": "认知模式可查看已部署工位。练习模式按步骤提示；考核模式隐藏步骤提示并由服务端检查顺序。自动演示不会推进考核。练习和考核分别保存记录。",
+    "review_status": "系统逻辑说明"
+  },
+  {
+    "id": "pharma-entry-guide",
+    "title": "工厂和报告入口",
+    "source": "项目制药实训正式网页",
+    "body": "从统一门户进入药物制剂生产技术。使用工位列表打开对应模块，学习报告入口可见个人提交。点击返回门户可切换专业。",
+    "review_status": "系统逻辑说明"
+  },
+  {
+    "id": "pharma-system-feedback",
+    "title": "教学设备错误与状态回读",
+    "source": "项目制药实训服务 training.py",
+    "body": "模拟操作记录给出设备、步骤、是否接受和原因。先检查设备归属、操作顺序和模拟档位。灭菌循环期间后门联锁保持锁定。仅解释模拟故障，实体设备异常须由现场专业人员依据对应手册确认。 授权故障考核只提供预置启发式问题。学生须先记录现象，再独立选择排查路径。所有观察、提示和判断都入个人报告。",
+    "review_status": "系统逻辑说明"
+  },
+  {
+    "id": "pharma-review-boundary",
+    "title": "药学资料审校状态",
+    "source": "项目药学教学工程知识库审核状态",
+    "body": "当前只有采购文件整理和项目工程说明，暂无教师审核的 GMP 具体条款。不得用模拟档位作为生产参数或放行标准。法规、设备规格和工艺验证须由课程负责人审核后纳入。 课堂把更衣、清场和清洁、生产前检查、质量与异常、记录归档作为独立事件。GMP 默认 25 分，教师可以在本课堂配置范围内调整。",
+    "review_status": "系统逻辑说明"
+  },
+  {
+    "id": "pharma-ref-cn-gmp",
+    "title": "人员资格、清洁与清场记录",
+    "source": "国家卫生部令第79号《药品生产质量管理规范（2010年修订）》 · 第72、194、196、199–201条 · https://www.beijing.gov.cn/zhengce/zhengcefagui/qtwj/201102/t20110212_781359.html",
+    "sourceName": "国家卫生部令第79号《药品生产质量管理规范（2010年修订）》",
+    "sourceUrl": "https://www.beijing.gov.cn/zhengce/zhengcefagui/qtwj/201102/t20110212_781359.html",
+    "sourceSection": "第72、194、196、199–201条",
+    "body": "生产区人员应经授权，设备使用和清洁需有记录。开工前核对上批遗留状况、清洁状态与物料标识。各生产阶段结束后记录清场及复核，并归入批生产记录。",
+    "modules": [
+      "m01",
+      "m02",
+      "m03",
+      "m04",
+      "m05",
+      "m06",
+      "m07"
+    ],
+    "roles": [
+      "gmp-coach",
+      "platform-guide"
+    ],
+    "review_status": "已核对发布来源 · 中文教学释义待学校审校",
+    "reviewedDate": "2026-12-14",
+    "usage": "课堂原理及安全质量记录，参数和正式评分另经学校审校。",
+    "redistribution": "仅提供自写中文释义及官方链接。"
+  },
+  {
+    "id": "pharma-ref-cn-ampoule",
+    "title": "安瓿设备清洁及工序记录",
+    "source": "国家卫生部令第79号《药品生产质量管理规范（2010年修订）》 · 第72、197及199条 · https://www.beijing.gov.cn/zhengce/zhengcefagui/qtwj/201102/t20110212_781359.html",
+    "sourceName": "国家卫生部令第79号《药品生产质量管理规范（2010年修订）》",
+    "sourceUrl": "https://www.beijing.gov.cn/zhengce/zhengcefagui/qtwj/201102/t20110212_781359.html",
+    "sourceSection": "第72、197及199条",
+    "body": "清洗工位和与物料接触的部件应按有依据的清洁程序处理。复习时区分进场检查、设备清洁与需防范的跨批污染，记录材质和物料接触状态。",
+    "modules": [
+      "m01"
+    ],
+    "roles": [
+      "ampoule-prep",
+      "equipment-diagnosis"
+    ],
+    "review_status": "已核对发布来源 · 中文教学释义待学校审校",
+    "reviewedDate": "2026-12-14",
+    "usage": "课堂原理及安全质量记录，参数和正式评分另经学校审校。",
+    "redistribution": "仅提供自写中文释义及官方链接。"
+  },
+  {
+    "id": "pharma-ref-who-filtration",
+    "title": "过滤与批次记录",
+    "source": "世界卫生组织 TRS 1044 附件2《无菌药品生产质量管理规范》 · 第8节，过滤灭菌与过程完整性 · https://cdn.who.int/media/docs/default-source/medicines/norms-and-standards/guidelines/production/trs1044-annex-2-gmp-for-sterile-pharmaceutical-products.pdf?download=true",
+    "sourceName": "世界卫生组织 TRS 1044 附件2《无菌药品生产质量管理规范》",
+    "sourceUrl": "https://cdn.who.int/media/docs/default-source/medicines/norms-and-standards/guidelines/production/trs1044-annex-2-gmp-for-sterile-pharmaceutical-products.pdf?download=true",
+    "sourceSection": "第8节，过滤灭菌与过程完整性",
+    "body": "过滤工艺应进行确认并保留可追溯记录。课堂需区分滤材身份、连接和完整性证据，以及后续样品检查。外观、完整性和批次记录应分别复核。",
+    "modules": [
+      "m02"
+    ],
+    "roles": [
+      "solution-filter",
+      "equipment-diagnosis"
+    ],
+    "review_status": "已核对发布来源 · 中文教学释义待学校审校",
+    "reviewedDate": "2026-12-14",
+    "usage": "课堂原理及安全质量记录，参数和正式评分另经学校审校。",
+    "redistribution": "仅提供自写中文释义及官方链接。"
+  },
+  {
+    "id": "pharma-ref-who-closure",
+    "title": "外观检查与容器密封完整性",
+    "source": "世界卫生组织 TRS 1044 附件2《无菌药品生产质量管理规范》 · 第8节，制剂终处理与密封检查 · https://cdn.who.int/media/docs/default-source/medicines/norms-and-standards/guidelines/production/trs1044-annex-2-gmp-for-sterile-pharmaceutical-products.pdf?download=true",
+    "sourceName": "世界卫生组织 TRS 1044 附件2《无菌药品生产质量管理规范》",
+    "sourceUrl": "https://cdn.who.int/media/docs/default-source/medicines/norms-and-standards/guidelines/production/trs1044-annex-2-gmp-for-sterile-pharmaceutical-products.pdf?download=true",
+    "sourceSection": "第8节，制剂终处理与密封检查",
+    "body": "容器密封完整性属于独立的质量证据。外观检查有助于识别可见缺陷，密封性能需按适用的验证方法考察。课堂应分开记录样品外观和密封判断。",
+    "modules": [
+      "m03",
+      "m04"
+    ],
+    "roles": [
+      "flame-seal",
+      "sterilize-inspect",
+      "equipment-diagnosis"
+    ],
+    "review_status": "已核对发布来源 · 中文教学释义待学校审校",
+    "reviewedDate": "2026-12-14",
+    "usage": "课堂原理及安全质量记录，参数和正式评分另经学校审校。",
+    "redistribution": "仅提供自写中文释义及官方链接。"
+  },
+  {
+    "id": "pharma-ref-cn-reject",
+    "title": "不合格品隔离和处置",
+    "source": "国家卫生部令第79号《药品生产质量管理规范（2010年修订）》 · 第61、195及200条 · https://www.beijing.gov.cn/zhengce/zhengcefagui/qtwj/201102/t20110212_781359.html",
+    "sourceName": "国家卫生部令第79号《药品生产质量管理规范（2010年修订）》",
+    "sourceUrl": "https://www.beijing.gov.cn/zhengce/zhengcefagui/qtwj/201102/t20110212_781359.html",
+    "sourceSection": "第61、195及200条",
+    "body": "不合格物料或产品需隔离，模拟批次发现偏差应留存处理及中间控制记录。练习区分设备状态、抽检现象和质量判定，确保隔离结果可以追溯。",
+    "modules": [
+      "m03",
+      "m04",
+      "m05",
+      "m06"
+    ],
+    "roles": [
+      "flame-seal",
+      "sterilize-inspect",
+      "oral-fill",
+      "lyophilize",
+      "equipment-diagnosis"
+    ],
+    "review_status": "已核对发布来源 · 中文教学释义待学校审校",
+    "reviewedDate": "2026-12-14",
+    "usage": "课堂原理及安全质量记录，参数和正式评分另经学校审校。",
+    "redistribution": "仅提供自写中文释义及官方链接。"
+  },
+  {
+    "id": "pharma-ref-fda-oral",
+    "title": "口服溶液及混悬剂质量关注点",
+    "source": "美国 FDA《Oral Solutions and Suspensions》检查参考指南 · 1994年，第V–VIII和XI节 · https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/inspection-guides/oral-solutions-and-suspensions-894",
+    "sourceName": "美国 FDA《Oral Solutions and Suspensions》检查参考指南",
+    "sourceUrl": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/inspection-guides/oral-solutions-and-suspensions-894",
+    "sourceSection": "1994年，第V–VIII和XI节",
+    "body": "口服液的检查需结合制剂类型，区分含量、微生物质量、装量和包装。混悬剂还须关注分层及灌装均匀性。适用项目由具体品种和经审查的规程决定。",
+    "modules": [
+      "m05"
+    ],
+    "roles": [
+      "oral-fill",
+      "equipment-diagnosis"
+    ],
+    "review_status": "已核对发布来源 · 中文教学释义待学校审校",
+    "reviewedDate": "2026-12-14",
+    "usage": "课堂原理及安全质量记录，参数和正式评分另经学校审校。",
+    "redistribution": "仅提供自写中文释义及官方链接。"
+  },
+  {
+    "id": "pharma-ref-fda-freeze",
+    "title": "冻干阶段和趋势读数",
+    "source": "美国 FDA《Lyophilization of Parenteral》检查参考指南 · 1993年，导论及 Lyophilization Cycle and Controls · https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/inspection-guides/lyophilization-parenteral-793",
+    "sourceName": "美国 FDA《Lyophilization of Parenteral》检查参考指南",
+    "sourceUrl": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/inspection-guides/lyophilization-parenteral-793",
+    "sourceSection": "1993年，导论及 Lyophilization Cycle and Controls",
+    "body": "冻干包括预冻、以升华为主的一次干燥和以解吸为主的再干燥。复习曲线时应区分产品、板层、冷凝系统和真空读数，阶段资料应能与观察记录对应。",
+    "modules": [
+      "m06"
+    ],
+    "roles": [
+      "lyophilize",
+      "equipment-diagnosis"
+    ],
+    "review_status": "已核对发布来源 · 中文教学释义待学校审校",
+    "reviewedDate": "2026-12-14",
+    "usage": "课堂原理及安全质量记录，参数和正式评分另经学校审校。",
+    "redistribution": "仅提供自写中文释义及官方链接。"
+  },
+  {
+    "id": "pharma-ref-who-herbal",
+    "title": "植物性药材样品的质量证据",
+    "source": "世界卫生组织《Quality Control Methods for Herbal Materials》 · 2011年，ISBN 9789241500739 · https://www.who.int/publications/i/item/9789241500739",
+    "sourceName": "世界卫生组织《Quality Control Methods for Herbal Materials》",
+    "sourceUrl": "https://www.who.int/publications/i/item/9789241500739",
+    "sourceSection": "2011年，ISBN 9789241500739",
+    "body": "植物性药材质量控制包含抽样、鉴别和外来物的检查等方法。教学记录应从原料身份、代表性样品和检查结果开始，保留提取之前的批次证据。",
+    "modules": [
+      "m07"
+    ],
+    "roles": [
+      "herbal-process",
+      "equipment-diagnosis"
+    ],
+    "review_status": "已核对发布来源 · 中文教学释义待学校审校",
+    "reviewedDate": "2026-12-14",
+    "usage": "课堂原理及安全质量记录，参数和正式评分另经学校审校。",
+    "redistribution": "仅提供自写中文释义及官方链接。"
+  }
+]

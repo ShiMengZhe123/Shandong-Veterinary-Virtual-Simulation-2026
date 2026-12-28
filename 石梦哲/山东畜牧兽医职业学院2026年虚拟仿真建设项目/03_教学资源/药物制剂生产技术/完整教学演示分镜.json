@@ -1,0 +1,470 @@
+[
+  {
+    "module": "m01",
+    "title": "安瓿清洗与干燥灭菌",
+    "sourcePage": 39,
+    "chapters": [
+      {
+        "title": "认知工位",
+        "steps": [
+          "washer",
+          "tunnel",
+          "conveyor"
+        ],
+        "narration": "课程目标是辨认洗瓶、干燥与转序设备，并能用记录说明何时进入下一阶段。设备包括清洗机、干燥灭菌隧道和输送线。观察不同管路和输送段的去向。"
+      },
+      {
+        "title": "开机前准备",
+        "steps": [
+          "joints",
+          "inspect_needle",
+          "inspect_return",
+          "filter",
+          "install_filter",
+          "fill",
+          "verify_fill",
+          "warmup",
+          "oven_limit",
+          "aircheck",
+          "air_pressure"
+        ],
+        "narration": "开机准备先核对人员资格、清洁记录和现场状态，再检查洗瓶机接头、针头与溢排路径。确认过滤器完整、滤芯就位，并记录入槽与清洗槽液位。烘箱的温控保护、风速和风压各有独立回读点。"
+      },
+      {
+        "title": "洗瓶与试样",
+        "steps": [
+          "supplies",
+          "air_supply",
+          "wash_pressure",
+          "heating",
+          "wash_pump",
+          "spray",
+          "spray_valve",
+          "ultrasonic",
+          "ultrasound_check",
+          "sample",
+          "wash_sample_result"
+        ],
+        "narration": "洗瓶练习沿供水、空气、加热、水泵、循环水、喷淋与超声进行。每项状态都需要回读，不要以面板显示启动代替状态检查。试洗后先取样，确认样品卡的判定，再进入自动阶段。"
+      },
+      {
+        "title": "自动清洗与干燥",
+        "steps": [
+          "autowash",
+          "main_freq",
+          "mesh_freq",
+          "confirm_heat",
+          "day_mode",
+          "belt_auto",
+          "transfer",
+          "drying_record"
+        ],
+        "narration": "自动运行时分别核对主机和网带两个信号。干燥前确认隧道状态及走带方式，把清洗后的教学样件转入隧道。按报告记录实际操作顺序和转序结论。"
+      },
+      {
+        "title": "课后复盘",
+        "steps": [
+          "gmp_gown",
+          "gmp_clearance",
+          "gmp_preflight",
+          "gmp_quality",
+          "gmp_finish"
+        ],
+        "narration": "常见错误是未核对清洁、跳过试洗取样，或把两个频率当成同一信号。回看错误归属及强化建议，思考如何保存清场、取样和转序证据。安瓿真实设备演示另行验收。"
+      }
+    ]
+  },
+  {
+    "module": "m02",
+    "title": "小容量注射剂配液与过滤",
+    "sourcePage": 40,
+    "chapters": [
+      {
+        "title": "辨认浓配与稀配",
+        "steps": [
+          "tank_concentrate",
+          "tank_dilute",
+          "pump_filter",
+          "qc_station"
+        ],
+        "narration": "课程目标是说明浓配、稀配和过滤为什么分别记录。设备包括浓配罐、稀配罐、输送泵、过滤器和模拟检查台。从总览辨认各设备在物料路径上的角色。"
+      },
+      {
+        "title": "浓配及条件吸附",
+        "steps": [
+          "prepare",
+          "charge_water",
+          "charge_temperature",
+          "add_material",
+          "stir_concentrate",
+          "adsorption_choice",
+          "adsorption_mix",
+          "sample_concentrate"
+        ],
+        "narration": "练习前核对人员、清洁、清场及设备状态。依教学批次卡核对加料前的状态，再登记投料与搅拌。观察系统如何提示吸附是否适用，适用时记录该分支，不适用时按卡跳过。"
+      },
+      {
+        "title": "转料与稀配",
+        "steps": [
+          "transfer_valve",
+          "pump_transfer",
+          "receive_dilute",
+          "add_dilution",
+          "stir_dilute",
+          "ph_measure",
+          "ph_decision",
+          "ph_mix",
+          "make_to_volume",
+          "concentration"
+        ],
+        "narration": "检查浓配回路后，在稀配罐确认接料和混匀。先读模拟酸碱度，再依批次卡判断是否需要调节。定容与浓度计算分别记录。"
+      },
+      {
+        "title": "中间检测与过滤",
+        "steps": [
+          "intermediate_qc",
+          "filter_inspect",
+          "visible_particles",
+          "subvisible_particles",
+          "sample_final"
+        ],
+        "narration": "样品检查分为含量、酸碱度、可见异物与微粒读数。回看过滤输送和最终检查的记录，比较两者目的。样品观察和滤器状态都应有证据。"
+      },
+      {
+        "title": "课后复盘",
+        "steps": [
+          "gmp_gown",
+          "gmp_clearance",
+          "gmp_preflight",
+          "gmp_quality",
+          "gmp_finish"
+        ],
+        "narration": "典型错误包括过早投料、忽略批次卡、以计算结果代替样品检查。课后解释本轮采用了哪条分支，分别列出一个工艺风险和一条可追溯记录。"
+      }
+    ]
+  },
+  {
+    "module": "m03",
+    "title": "小容量注射剂拉丝灌封",
+    "sourcePage": 40,
+    "chapters": [
+      {
+        "title": "灌封设备与样品",
+        "steps": [
+          "feed_line",
+          "seal_machine",
+          "qc_station"
+        ],
+        "narration": "课程目标是比较试封样本的外观和过程记录，并能复述检查、校正和隔离顺序。观察进料线、灌封机、灌装头与模拟检查台。"
+      },
+      {
+        "title": "开机检查和虚拟显示",
+        "steps": [
+          "check_feed",
+          "check_gas",
+          "gas_valve",
+          "oxygen_valve",
+          "flowmeter",
+          "flame_enable"
+        ],
+        "narration": "先完成更衣、清洁和生产前检查。核对进料防护、虚拟供给状态及两路显示信息。只在仿真画面中观察火焰和拉丝机构，现场设备按专业规程操作。"
+      },
+      {
+        "title": "试封、判断与校正",
+        "steps": [
+          "trial_seal",
+          "inspect_trial",
+          "trial_defect",
+          "adjust_flame",
+          "adjust_jaw",
+          "trial_release"
+        ],
+        "narration": "运行虚拟试封并观察样品。泡头可从球状膨起识别，焦头、开口和装量不足分别展示不同模型线索。登记样本再核对模拟校正和试封后的复查状态。"
+      },
+      {
+        "title": "自动灌封与抽检",
+        "steps": [
+          "set_speed",
+          "set_fill",
+          "auto_start",
+          "inspect_product",
+          "check_fill_variation",
+          "check_visible",
+          "correct_fill",
+          "reject_ampoules"
+        ],
+        "narration": "试封判断通过后，完成模拟自动灌封。检查装量、可见异物和机械偏差，并对照样品现象选择隔离对象。把偏差、校正与剔除记录关联到同一教学批次。"
+      },
+      {
+        "title": "课后复盘",
+        "steps": [
+          "gmp_gown",
+          "gmp_clearance",
+          "gmp_preflight",
+          "gmp_quality",
+          "gmp_finish"
+        ],
+        "narration": "常见错误是只凭一次外观判断放行、混放不合格样品，或跳过复查。课后从报告抽取一项观察和一项处置，说明它们的对应关系。"
+      }
+    ]
+  },
+  {
+    "module": "m04",
+    "title": "小容量注射剂灭菌与检漏",
+    "sourcePage": 41,
+    "chapters": [
+      {
+        "title": "灭菌车与柜体",
+        "steps": [
+          "autoclave",
+          "sterilizer_cart",
+          "autoclave_controls",
+          "inspection_table"
+        ],
+        "narration": "课程目标是理解装载、门位、联锁、循环记录和检漏之间的关系。观察灭菌车、托盘、柜体和检漏检查台的位置。"
+      },
+      {
+        "title": "准备、装载与设定",
+        "steps": [
+          "check_chamber",
+          "load_cart",
+          "cart_into_cabinet",
+          "close_front",
+          "check_service",
+          "cabinet_power",
+          "service_valves",
+          "set_cycle",
+          "cycle_temperature",
+          "cycle_time",
+          "spray_time"
+        ],
+        "narration": "核对人员与设备清洁、清场记录。检查前后门与联锁，装载教学托盘并推移灭菌车，再确认前门。控制台记录电源、虚拟公用工程和课程设定。"
+      },
+      {
+        "title": "循环与联锁",
+        "steps": [
+          "run_cycle",
+          "cycle_complete",
+          "unlock_rear"
+        ],
+        "narration": "启动模拟循环后回读门位、联锁和教学计时。循环没有完成时后门保持锁定。遇到错误先读提示和状态，避免把界面跳转当成解锁步骤。"
+      },
+      {
+        "title": "卸载和质量处置",
+        "steps": [
+          "open_rear",
+          "unload_cart",
+          "inspect_leak",
+          "broken_ampoule",
+          "leak_reject"
+        ],
+        "narration": "核对循环结束再执行后门解锁和卸载。按样品卡识别破碎品与检漏未通过的样品，分别隔离并登记。模拟参数仅用于课堂判断。"
+      },
+      {
+        "title": "课后复盘",
+        "steps": [
+          "gmp_gown",
+          "gmp_clearance",
+          "gmp_preflight",
+          "gmp_quality",
+          "gmp_finish"
+        ],
+        "narration": "典型错误是跳过门位核对、循环中尝试开后门，或把不合格品混入合格批。课后用自己的记录说明从发现异常到完成隔离的证据链。"
+      }
+    ]
+  },
+  {
+    "module": "m05",
+    "title": "口服液灌装",
+    "sourcePage": 41,
+    "chapters": [
+      {
+        "title": "供瓶、灌装及封口",
+        "steps": [
+          "bottle_feed",
+          "oral_filler",
+          "capper",
+          "qc_station"
+        ],
+        "narration": "课程目标是说明供瓶、灌装、轧盖和周期抽检的关系。观察进瓶输送线、灌装头、轧盖机与抽检台。"
+      },
+      {
+        "title": "生产准备与装量",
+        "steps": [
+          "check_bottles",
+          "check_filler",
+          "filler_power",
+          "set_volume"
+        ],
+        "narration": "课前完成更衣、清场与设备检查。确认教学供瓶、灌装防护及电源，按工单输入课堂量值。观察装量信号与实际取样记录属于不同证据。"
+      },
+      {
+        "title": "灌装与轧盖",
+        "steps": [
+          "start_fill",
+          "transfer_capper",
+          "start_capper",
+          "sample_clock"
+        ],
+        "narration": "运行模拟灌装，再转入轧盖。检查两种设备各自反馈。开启课堂抽检时钟后等到练习规定的抽检点。画面时钟为加速教学时间，与生产规程无关。"
+      },
+      {
+        "title": "抽检与隔离",
+        "steps": [
+          "inspect_oral",
+          "oral_volume",
+          "oral_seal",
+          "oral_visible",
+          "oral_reject",
+          "sample_second"
+        ],
+        "narration": "独立检查单瓶装量、封口与可见异物，选择应剔除的教学样品并记录。第二次抽检继续使用同一教学时钟，区分两轮记录和结论。"
+      },
+      {
+        "title": "课后复盘",
+        "steps": [
+          "gmp_gown",
+          "gmp_clearance",
+          "gmp_preflight",
+          "gmp_quality",
+          "gmp_finish"
+        ],
+        "narration": "典型错误是过早抽检、只检查装量、遗漏封口或混放缺陷品。课后回顾三项检查各自说明什么，并把异常登记和清场归档对应起来。"
+      }
+    ]
+  },
+  {
+    "module": "m06",
+    "title": "冷冻干燥机使用",
+    "sourcePage": 41,
+    "chapters": [
+      {
+        "title": "冻干结构与原理",
+        "steps": [
+          "lyophilizer",
+          "lyophilizer_controls",
+          "shelf_stack"
+        ],
+        "narration": "课程目标是区分预冻、一次干燥和再干燥，认识三相与升华的概念。观察冻干箱体、板层、冷阱、控制面板和教学托盘。"
+      },
+      {
+        "title": "开机及预冻",
+        "steps": [
+          "check_chamber",
+          "check_shelves",
+          "load_trays",
+          "close_door",
+          "power_up",
+          "power_subsystems",
+          "pre_freeze",
+          "evaluate_freeze"
+        ],
+        "narration": "先完成更衣、清洁与开机检查。确认门封、搁板与托盘，完成装载并按界面核对门位及电源状态。预冻阶段重点看教学曲线和样品状态。"
+      },
+      {
+        "title": "一次与再干燥",
+        "steps": [
+          "cold_trap",
+          "vacuum_enable",
+          "shelf_heat",
+          "primary_dry",
+          "transition_curve",
+          "secondary_dry",
+          "oil_curve",
+          "hold_check",
+          "inspect_curve"
+        ],
+        "narration": "观察冷阱、真空和板层回读。区分一次干燥显示和再干燥显示，按样本曲线给出阶段判断。曲线只用于课堂辨识，实际参数须经审核。"
+      },
+      {
+        "title": "样品判断与转运",
+        "steps": [
+          "collapse_fault",
+          "hydraulic_stop",
+          "finish_lyo",
+          "aseptic_transfer",
+          "lyo_cap"
+        ],
+        "narration": "遇到疑似塌陷或喷瓶时，分别记录形态和过程曲线线索。完成课堂压塞、样品转运与轧盖动作，再查看报告中的生产记录。"
+      },
+      {
+        "title": "课后复盘",
+        "steps": [
+          "gmp_gown",
+          "gmp_clearance",
+          "gmp_preflight",
+          "gmp_quality",
+          "gmp_finish"
+        ],
+        "narration": "常见错误是依据单条信号强行转段，或忽略外观异常。课后结合两类证据解释自己的误判，复核隔离、清场和转运记录。"
+      }
+    ]
+  },
+  {
+    "module": "m07",
+    "title": "中药提取与浓缩",
+    "sourcePage": 42,
+    "chapters": [
+      {
+        "title": "提取与浓缩结构",
+        "steps": [
+          "extractor",
+          "filter_vessel",
+          "holding_tank",
+          "evaporator"
+        ],
+        "narration": "课程目标是区分提取和浓缩的目的，沿设备分辨滤液、药渣、浓缩液和冷凝水。观察提取罐、过滤器、暂存罐和单效浓缩器。"
+      },
+      {
+        "title": "生产前与第一次提取",
+        "steps": [
+          "check_extract",
+          "charge_extract",
+          "extract_water",
+          "heat_extract",
+          "mix_extract",
+          "drain_extract",
+          "filter_extract",
+          "receive_extract"
+        ],
+        "narration": "先安全完成教学生产前准备，检查设备、容器和物料记录。按课堂顺序执行空白模拟投料、加水和加热。记录状态时区分进料和放液路径。"
+      },
+      {
+        "title": "重复提取与排渣",
+        "steps": [
+          "extract_repeat_water",
+          "extract_repeat_heat",
+          "extract_repeat_filter",
+          "remove_residue"
+        ],
+        "narration": "第一次提取后完成放液与过滤，再执行第二次课堂加水、加热和过滤。核对暂存变化，最后记录排渣。试着比较两次操作中相同和不同的读数。"
+      },
+      {
+        "title": "浓缩、转运与结束",
+        "steps": [
+          "evaporator_prepare",
+          "feed_evaporator",
+          "evaporator_start",
+          "drain_condensate",
+          "concentrate",
+          "inspect_extract",
+          "concentrate_transfer",
+          "evaporator_stop",
+          "final_condensate"
+        ],
+        "narration": "核对浓缩器与收集容器，启动模拟设备并登记冷凝水排放。观察浓缩阶段，再将模拟浓缩液转入储罐。关闭设备，完成结束排放与记录。"
+      },
+      {
+        "title": "课后复盘",
+        "steps": [
+          "gmp_gown",
+          "gmp_clearance",
+          "gmp_preflight",
+          "gmp_quality",
+          "gmp_finish"
+        ],
+        "narration": "典型错误是省略第二次提取、排错管路，或没有记录结束排放。课后沿四条物料路径复盘本轮操作，说明相应的质量及记录检查。"
+      }
+    ]
+  }
+]

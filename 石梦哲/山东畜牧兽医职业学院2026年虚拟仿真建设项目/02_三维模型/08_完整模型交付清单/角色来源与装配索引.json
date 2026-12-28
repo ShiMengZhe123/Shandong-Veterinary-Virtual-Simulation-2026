@@ -1,0 +1,437 @@
+{
+  "author": "Quaternius",
+  "license": "CC0-1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "license_scope": "允许使用、修改及再分发。角色为方案级，犬仅外观观察，不用于解剖、临床或专业诊疗。",
+  "source_mirror": "trebeljahr/quaternius-showcase/public/glb",
+  "assets": [
+    {
+      "asset": "receptionist",
+      "name": "前台接待员",
+      "original": "https://github.com/trebeljahr/quaternius-showcase/blob/main/public/glb/modular_men/Suit.glb",
+      "creator_page": "https://quaternius.com/packs/ultimatemodularcharacters.html",
+      "original_sha256": "a9896c1468fadbd24a89a2f86eecd8d47ae5ec6b3ef267b2194dc3b8bb9fb3d0",
+      "ma": "02_三维模型/04_家具及辅助陈设/Maya整改/前台接待员.ma",
+      "fbx": "02_三维模型/04_家具及辅助陈设/Maya整改/前台接待员.fbx",
+      "runtime_glb": "01_软件系统/宠物医院漫游虚拟仿真/web/assets/maya/receptionist.glb",
+      "maya": {
+        "meshes": 10,
+        "joints": 49,
+        "skins": 10,
+        "curves": 2,
+        "frames": [
+          1,
+          13,
+          25,
+          37,
+          49
+        ],
+        "bounds_cm": [
+          -26.098957657814026,
+          -0.1299432646061226,
+          -8.488782486383236,
+          26.098990440368652,
+          185.56287575760263,
+          28.668844721766007
+        ],
+        "glb_animations": 1
+      }
+    },
+    {
+      "asset": "care-worker",
+      "name": "护理工作人员",
+      "original": "https://github.com/trebeljahr/quaternius-showcase/blob/main/public/glb/modular_men/Worker.glb",
+      "creator_page": "https://quaternius.com/packs/ultimatemodularcharacters.html",
+      "original_sha256": "1c07d49d6ef060fb3d69897d91334093d389f0e729a874d7647fdb6b59f92127",
+      "ma": "02_三维模型/04_家具及辅助陈设/Maya整改/护理工作人员.ma",
+      "fbx": "02_三维模型/04_家具及辅助陈设/Maya整改/护理工作人员.fbx",
+      "runtime_glb": "01_软件系统/宠物医院漫游虚拟仿真/web/assets/maya/care-worker.glb",
+      "maya": {
+        "meshes": 13,
+        "joints": 49,
+        "skins": 13,
+        "curves": 2,
+        "frames": [
+          1,
+          13,
+          25,
+          37,
+          49
+        ],
+        "bounds_cm": [
+          -26.098957657814026,
+          -0.36725949530707663,
+          -10.256141387191306,
+          26.098990440368652,
+          182.5739054196074,
+          28.668844761774558
+        ],
+        "glb_animations": 1
+      }
+    },
+    {
+      "asset": "canine-companion",
+      "name": "犬外观观察样件",
+      "original": "https://github.com/trebeljahr/quaternius-showcase/blob/main/public/glb/animals_pack/ShibaInu.glb",
+      "creator_page": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+      "original_sha256": "4c8d4d9361a3abd4ef08a9a09aeabf1eb5d4cbddfd4ce271aacf64a254f1dbc1",
+      "ma": "02_三维模型/04_家具及辅助陈设/Maya整改/犬外观观察样件.ma",
+      "fbx": "02_三维模型/04_家具及辅助陈设/Maya整改/犬外观观察样件.fbx",
+      "runtime_glb": "01_软件系统/宠物医院漫游虚拟仿真/web/assets/maya/canine-companion.glb",
+      "maya": {
+        "meshes": 6,
+        "joints": 46,
+        "skins": 6,
+        "curves": 1,
+        "frames": [
+          1,
+          13,
+          25,
+          37,
+          49
+        ],
+        "bounds_cm": [
+          -53.55237126350403,
+          0.4425076839420377,
+          -145.4408336497774,
+          53.55237126350403,
+          310.0023390121644,
+          249.4038154025983
+        ],
+        "glb_animations": 1
+      }
+    },
+    {
+      "asset": "animal_cat",
+      "name": "猫外观观察样件",
+      "author": "Vuena",
+      "license": "CC0-1.0",
+      "original": "https://github.com/Vuena/free-low-poly-animals-cc0/blob/main/GLB/animal_cat.glb",
+      "original_sha256": "326acc214d5f700940df3313647464a5a74356c96eb412d4c841de0e8cbb1d6e",
+      "ma": "02_三维模型/04_家具及辅助陈设/Maya整改/猫外观观察样件.ma",
+      "fbx": "02_三维模型/04_家具及辅助陈设/Maya整改/猫外观观察样件.fbx",
+      "runtime_glb": "01_软件系统/宠物医院漫游虚拟仿真/web/assets/maya/animal_cat.glb",
+      "maya": {
+        "meshes": 2,
+        "joints": 19,
+        "skins": 2,
+        "curves": 2,
+        "frames": [
+          1,
+          13,
+          25,
+          37,
+          49
+        ],
+        "bounds_cm": [
+          -19.9661922454834,
+          1.214306433183765e-15,
+          -32.54460144042969,
+          19.9661922454834,
+          56.21769332885742,
+          23.741037368774414
+        ],
+        "glb_animations": 1
+      }
+    },
+    {
+      "asset": "animal_owl",
+      "name": "鸟类外观观察样件",
+      "author": "Vuena",
+      "license": "CC0-1.0",
+      "original": "https://github.com/Vuena/free-low-poly-animals-cc0/blob/main/GLB/animal_owl.glb",
+      "original_sha256": "598ee81d50d9538ea32ef1c5b42613a7812f9d5e7cc5fdde77910d19cd161808",
+      "ma": "02_三维模型/04_家具及辅助陈设/Maya整改/鸟类外观观察样件.ma",
+      "fbx": "02_三维模型/04_家具及辅助陈设/Maya整改/鸟类外观观察样件.fbx",
+      "runtime_glb": "01_软件系统/宠物医院漫游虚拟仿真/web/assets/maya/animal_owl.glb",
+      "maya": {
+        "meshes": 2,
+        "joints": 13,
+        "skins": 2,
+        "curves": 2,
+        "frames": [
+          1,
+          13,
+          25,
+          37,
+          49
+        ],
+        "bounds_cm": [
+          -23.325225830078125,
+          -0.10999999940395355,
+          -18.704784393310547,
+          23.325225830078125,
+          63.55876159667969,
+          17.50391387939453
+        ],
+        "glb_animations": 1
+      }
+    }
+  ],
+  "placements": [
+    {
+      "id": "front-receptionist",
+      "role": "前台接待员",
+      "asset": "receptionist",
+      "room": "reception",
+      "position": [
+        -1.86,
+        0,
+        0.02
+      ],
+      "yaw": 0,
+      "height": 1.7,
+      "action": "reception",
+      "file": "/assets/maya/receptionist.glb"
+    },
+    {
+      "id": "ward-care-worker",
+      "role": "护理工作人员",
+      "asset": "care-worker",
+      "room": "ward",
+      "position": [
+        15.67,
+        0,
+        9.12
+      ],
+      "yaw": 1.4,
+      "height": 1.67,
+      "file": "/assets/maya/care-worker.glb"
+    },
+    {
+      "id": "lab-care-worker",
+      "role": "检验工作人员方案角色",
+      "asset": "care-worker",
+      "room": "lab",
+      "position": [
+        8.24,
+        0,
+        7.86
+      ],
+      "yaw": -0.3,
+      "height": 1.72,
+      "color": "#4f757c",
+      "file": "/assets/maya/care-worker.glb"
+    },
+    {
+      "id": "pharmacy-worker",
+      "role": "药房工作人员方案角色",
+      "asset": "care-worker",
+      "room": "pharmacy",
+      "position": [
+        2.22,
+        0,
+        8.65
+      ],
+      "yaw": -0.7,
+      "height": 1.64,
+      "color": "#526c58",
+      "file": "/assets/maya/care-worker.glb"
+    },
+    {
+      "id": "waiting-dog",
+      "role": "犬外观观察样件",
+      "asset": "canine-companion",
+      "room": "reception",
+      "position": [
+        3.02,
+        0,
+        -0.55
+      ],
+      "yaw": 0.6,
+      "height": 0.48,
+      "file": "/assets/maya/canine-companion.glb"
+    },
+    {
+      "id": "canine-observation-dog",
+      "role": "犬外观观察样件",
+      "asset": "canine-companion",
+      "room": "canine",
+      "position": [
+        1.56,
+        0,
+        -5.65
+      ],
+      "yaw": 0.6,
+      "height": 0.48,
+      "file": "/assets/maya/canine-companion.glb"
+    },
+    {
+      "id": "waiting-cat",
+      "role": "候诊猫外观样件",
+      "asset": "animal_cat",
+      "room": "reception",
+      "position": [
+        4.15,
+        0,
+        -0.72
+      ],
+      "yaw": -0.25,
+      "height": 0.31,
+      "file": "/assets/maya/animal_cat.glb"
+    },
+    {
+      "id": "feline-observation",
+      "role": "猫外观观察样件",
+      "asset": "animal_cat",
+      "room": "feline",
+      "position": [
+        7.58,
+        0,
+        -6.65
+      ],
+      "yaw": 1.9,
+      "height": 0.37,
+      "file": "/assets/maya/animal_cat.glb"
+    },
+    {
+      "id": "exotic-bird-observation",
+      "role": "鸟类外观观察样件",
+      "asset": "animal_owl",
+      "room": "exotic",
+      "position": [
+        10.43,
+        0,
+        -5.8
+      ],
+      "yaw": 1.35,
+      "height": 0.46,
+      "file": "/assets/maya/animal_owl.glb"
+    },
+    {
+      "id": "ward-cat-observation",
+      "support_surface": "ward_care_bay_02/care_02_mattress",
+      "role": "住院观察位猫外观样件",
+      "asset": "animal_cat",
+      "room": "ward",
+      "position": [
+        17.6,
+        0.54,
+        10.88
+      ],
+      "yaw": -0.2,
+      "height": 0.31,
+      "file": "/assets/maya/animal_cat.glb"
+    },
+    {
+      "id": "grooming-dog-observation",
+      "role": "美容犬外观样件",
+      "asset": "canine-companion",
+      "room": "grooming",
+      "position": [
+        25.03,
+        0,
+        10.81
+      ],
+      "yaw": -0.3,
+      "height": 0.48,
+      "file": "/assets/maya/canine-companion.glb"
+    },
+    {
+      "id": "canine-clinician",
+      "role": "犬科人员方案角色",
+      "asset": "care-worker",
+      "room": "canine",
+      "position": [
+        -2.48,
+        0,
+        -5.55
+      ],
+      "yaw": 1.4,
+      "height": 1.7,
+      "color": "#526c73",
+      "file": "/assets/maya/care-worker.glb"
+    },
+    {
+      "id": "feline-clinician",
+      "role": "猫科人员方案角色",
+      "asset": "care-worker",
+      "room": "feline",
+      "position": [
+        3.61,
+        0,
+        -5.77
+      ],
+      "yaw": 1.65,
+      "height": 1.65,
+      "color": "#477363",
+      "file": "/assets/maya/care-worker.glb"
+    },
+    {
+      "id": "exotic-clinician",
+      "role": "异宠科人员方案角色",
+      "asset": "care-worker",
+      "room": "exotic",
+      "position": [
+        9.55,
+        0,
+        -5.7
+      ],
+      "yaw": 1.65,
+      "height": 1.74,
+      "color": "#477077",
+      "file": "/assets/maya/care-worker.glb"
+    },
+    {
+      "id": "tcm-clinician",
+      "role": "中兽医人员方案角色",
+      "asset": "care-worker",
+      "room": "tcm",
+      "position": [
+        15.56,
+        0,
+        -5.92
+      ],
+      "yaw": 1.65,
+      "height": 1.67,
+      "color": "#687658",
+      "file": "/assets/maya/care-worker.glb"
+    },
+    {
+      "id": "surgery-clinician",
+      "role": "手术室人员方案角色",
+      "asset": "care-worker",
+      "room": "surgery",
+      "position": [
+        26.38,
+        0,
+        -4.46
+      ],
+      "yaw": -1.45,
+      "height": 1.72,
+      "color": "#47766b",
+      "file": "/assets/maya/care-worker.glb"
+    },
+    {
+      "id": "imaging-operator",
+      "role": "影像操作人员方案角色",
+      "asset": "care-worker",
+      "room": "imaging",
+      "position": [
+        14.27,
+        0,
+        7.71
+      ],
+      "yaw": -1.2,
+      "height": 1.71,
+      "color": "#596879",
+      "file": "/assets/maya/care-worker.glb"
+    },
+    {
+      "id": "grooming-staff",
+      "role": "美容人员方案角色",
+      "asset": "care-worker",
+      "room": "grooming",
+      "position": [
+        26.45,
+        0,
+        7.73
+      ],
+      "yaw": -1.5,
+      "height": 1.63,
+      "color": "#525d6e",
+      "file": "/assets/maya/care-worker.glb"
+    }
+  ],
+  "assembly": "ActorAnchor_<id>，坐标以台面、床垫或地面实际世界坐标测定，位置与运行清单同步。"
+}

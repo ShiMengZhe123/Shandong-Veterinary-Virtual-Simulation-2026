@@ -1,0 +1,121 @@
+
+:root{--ai-teal:#1c695c;--ai-soft:#edf5f2}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+body[data-page=hospital] #hospital-panel{width:min(1590px,96vw);grid-template-columns:minmax(125px,155px) minmax(0,1fr) minmax(235px,285px);gap:12px}
+body[data-page=hospital] #hospital-panel[data-departments-collapsed=true]{grid-template-columns:minmax(0,1fr) minmax(235px,285px)}
+body[data-page=hospital] #hospital-panel[data-inspector-collapsed=true]{grid-template-columns:minmax(125px,155px) minmax(0,1fr)}
+body[data-page=hospital] #hospital-panel[data-departments-collapsed=true][data-inspector-collapsed=true]{grid-template-columns:minmax(0,1fr)}
+#hospital-panel[data-departments-collapsed=true] .department-rail,#hospital-panel[data-inspector-collapsed=true] .room-inspector{display:none}
+.department-rail{padding:14px 10px}
+.department-rail h2{font-size:15px;margin:0 6px 12px}
+#department-links{display:grid;gap:4px}
+#department-links button{text-align:left;border-color:transparent;background:transparent;padding:.44rem .55rem}
+#department-links button[aria-current=true]{background:var(--ai-soft);color:var(--ai-teal);font-weight:750}
+#view-quality{min-width:0;width:auto}
+.navigation{justify-content:flex-end;flex-wrap:wrap}
+.viewport:fullscreen{width:100%;height:100%;border:0;border-radius:0}
+body[data-page=home] #hospital-panel .viewport{background:url('/assets/reception-login.jpg') center 51% / cover}
+body[data-page=home] #hospital-panel #scene{visibility:hidden}
+.phase6-links{display:grid;grid-template-columns:repeat(auto-fit,minmax(205px,1fr));gap:12px}
+.phase6-links button{text-align:left;min-height:70px;font-size:1.05rem}
+#training-panel,#anatomy-hub-panel,#assistant-panel{padding-block:24px}
+.walk-route-status{position:absolute;left:12px;bottom:64px;z-index:2;display:flex;gap:8px;align-items:center;max-width:calc(100% - 24px);padding:7px 10px;border:1px solid var(--line);border-radius:9px;background:var(--workspace-soft);color:var(--text)}
+.walk-route-status[hidden],.walk-map-target[hidden]{display:none}
+.walk-map-target{position:absolute;width:10px;height:10px;border:2px solid #fff;border-radius:50%;background:#087d68;transform:translate(-50%,-50%);z-index:2}
+.walk-map-selected{outline:2px solid var(--accent);outline-offset:-2px}
+.ai-workspace{display:grid;grid-template-columns:minmax(164px,.8fr) minmax(360px,3.1fr) minmax(196px,1fr);gap:14px}
+.ai-workspace, .ai-settings {
+  --ai-chat-surface: #fcfdf9;
+  --ai-highlight: #edf5f2;
+  --ai-status-ready: #1c695c;
+  --ai-status-error: #9b2d26;
+  color: var(--ink);
+}
+@media (prefers-color-scheme: dark) {
+  .ai-workspace, .ai-settings {
+    --ai-chat-surface: #182b33;
+    --ai-highlight: #29464c;
+    --ai-status-ready: #8cdccb;
+    --ai-status-error: #ffaaa3;
+  }
+}
+.ai-workspace[hidden]{display:none}
+.ai-sidebar,.ai-chat,.ai-context{background:var(--surface);border:1px solid var(--border);border-radius:15px;min-width:0;padding:18px}
+.ai-chat{min-height:min(730px,calc(100vh - 150px));display:flex;flex-direction:column;background:var(--ai-chat-surface)}
+.ai-sidebar h2,.ai-context h2{font-size:1rem;margin:0}
+.ai-sidebar-header,.ai-heading,.ai-actions{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.ai-heading h1{font-size:clamp(1.3rem,2vw,2.1rem);margin:.23rem 0;overflow-wrap:anywhere}
+#ai-history,#ai-resources{display:grid;gap:7px;margin:16px 0;max-height:45vh;overflow:auto}
+#ai-history button,#ai-resources button{text-align:left;overflow-wrap:anywhere}
+#ai-history button[aria-current=true]{background:var(--ai-highlight);border-color:var(--ai-status-ready)}
+.ai-service{border-top:1px solid var(--border);padding-top:13px;font-size:.82rem}
+.ai-service[data-state=ready]{color:var(--ai-status-ready)}
+.ai-service[data-state=offline],#ai-status[data-error=true]{color:var(--ai-status-error)}
+#ai-empty{padding:34px 0 22px}
+#ai-empty h2{font-size:1.45rem;margin:0 0 8px}
+#ai-empty p,#ai-context-empty{color:var(--muted)}
+#ai-transcript{flex:1 1 auto;min-width:0;max-height:59vh;overflow:auto;overflow-wrap:anywhere}
+.ai-question{background:var(--ai-highlight);width:fit-content;max-width:92%;margin:16px 0 16px auto;padding:9px 14px;border-radius:14px 14px 4px 14px}
+.ai-response{padding:8px 0 16px;border-bottom:1px solid var(--border)}
+.ai-response header{font-weight:700;color:var(--ai-status-ready);font-size:.84rem}
+.ai-markdown p{margin:.6em 0;line-height:1.65}
+.ai-markdown pre,.ai-settings pre{white-space:pre-wrap;overflow-wrap:anywhere}
+.ai-sources{font-size:.87rem}
+.ai-sources ol{padding-left:1.4rem}
+.ai-sources li{margin:.35rem 0}
+.ai-sources small{display:block;color:var(--muted);overflow-wrap:anywhere}
+.ai-fact{padding:.65rem .8rem;background:var(--ai-highlight);border-left:3px solid var(--ai-status-ready)}
+#ai-form{padding-top:14px;border-top:1px solid var(--border)}
+#ai-form textarea{resize:vertical;width:100%;margin:6px 0}
+.ai-actions{justify-content:flex-end;flex-wrap:wrap}
+#ai-status{margin:0 auto 0 0;font-size:.84rem}
+#ai-context{display:grid;grid-template-columns:auto 1fr;gap:8px;font-size:.87rem;margin:13px 0}
+#ai-context dd{margin:0;font-weight:650}
+.ai-context label,.ai-context select{display:block;width:100%;margin:11px 0}
+.ai-settings{padding:18px;min-width:min(460px,76vw)}
+.ai-settings label{display:grid;gap:4px;margin:12px 0}
+.ai-settings .action-row{margin-top:14px}
+.ai-workspace :is(select, textarea), .ai-settings :is(select, input) {
+  min-width: 0;
+  max-width: 100%;
+  min-height: 44px;
+  padding: 8px 10px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--ink);
+  font: inherit;
+}
+#ai-query::placeholder{color:var(--muted);opacity:1}
+.ai-workspace :is(button, select, textarea):focus-visible,
+.ai-settings :is(button, select, input):focus-visible {
+  outline: 2px solid var(--ai-status-ready);
+  outline-offset: 2px;
+}
+@media(max-width:980px){
+ body[data-page=hospital] #hospital-panel,body[data-page=hospital] #hospital-panel[data-inspector-collapsed=true],body[data-page=hospital] #hospital-panel[data-departments-collapsed=true]{grid-template-columns:minmax(0,1fr)}
+ .department-rail{order:3}
+ #department-links{display:flex;flex-wrap:wrap}
+ .ai-workspace{grid-template-columns:minmax(0,1fr) minmax(185px,.5fr)}
+ .ai-chat{grid-column:1;grid-row:1 / span 2}
+}
+@media(max-width:660px){
+ .ai-workspace{display:flex;flex-direction:column}
+ .ai-chat{order:0;min-height:60vh}
+ .ai-sidebar{order:2}.ai-context{order:1}
+ .ai-chat,.ai-sidebar,.ai-context{padding:13px}
+ .navigation select#navigation{display:none}
+ .view-top{align-items:flex-start}
+ #ai-transcript{max-height:52vh}
+}
+
+body:not([data-page=hospital]) #lesson{display:none!important}
+
+#lesson-view:fullscreen{width:100%;height:100%;background:#d3dbdf}
+#door-control{border-color:#6a9990;background:#eaf5f0;color:#153f3a}
+#door-control:hover{background:#d6eae2;color:#123530}
+@media(prefers-color-scheme:dark){
+ #door-control{border-color:#688e88;background:#23443f;color:#f1faf6}
+ #door-control:hover{background:#315953;color:#fff}
+}
+

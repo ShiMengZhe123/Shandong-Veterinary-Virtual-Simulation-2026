@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WebRTC 远程实训</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/portal/teach-media.css">
+<script type="module" src="/portal/remote-render.js"></script>
+</head>
+<body class="remote-render">
+<header><h1>WebRTC 远程实训</h1><a href="/portal/">统一门户与登录</a></header>
+<main>
+  <div class="toolbar">
+    <label>场景
+      <select id="scene">
+        <optgroup label="药物制剂">
+          <option value="factory">制药工厂总览</option><option value="m01">安瓿处理</option>
+          <option value="m02">配液过滤</option><option value="m03">拉丝灌封</option>
+          <option value="m04">灭菌检漏</option><option value="m05">口服液灌装</option>
+          <option value="m06">冷冻干燥</option><option value="m07">提取浓缩</option>
+        </optgroup>
+        <optgroup label="宠物医院">
+          <option value="hospital-reception">候诊前台</option><option value="hospital-canine">犬科诊室</option>
+          <option value="hospital-feline">猫科诊室</option><option value="hospital-exotic">异宠物诊室</option>
+          <option value="hospital-tcm">中兽医诊室</option><option value="hospital-surgery">手术室</option>
+          <option value="hospital-pharmacy">药房</option><option value="hospital-lab">化验室</option>
+          <option value="hospital-imaging">影像科</option><option value="hospital-ward">住院部</option>
+          <option value="hospital-grooming">美容区</option>
+        </optgroup>
+      </select>
+    </label>
+    <label>编码
+      <select id="codec">
+        <option value="auto">自动 · 优先 H.264</option>
+        <option value="h264">仅 H.264</option><option value="vp8">仅 VP8</option>
+      </select>
+    </label>
+    <label><input id="test-audio" type="checkbox">音频链路测试音</label>
+    <button id="start" class="primary">连接服务端</button>
+    <button id="reconnect" disabled>重连</button>
+    <button id="fullscreen">全屏</button>
+    <button id="close" disabled>断开</button>
+  </div>
+  <output id="status" role="status">请连接已登录的隔离演示服务</output>
+  <figure class="preview"><video id="frame" autoplay playsinline width="1280" height="720" tabindex="0"
+    aria-label="服务端 WebRTC 画面"></video></figure>
+  <p id="metrics"></p>
+  <p id="gpu-status"></p>
+  <button id="scene-audio" type="button" hidden aria-pressed="false">播放场景导览语音</button>
+  <button id="course-audio" type="button" hidden aria-pressed="false">播放课程旁白</button>
+  <section id="remote-pharma" hidden aria-label="制药远程操作">
+    <p id="pharma-feedback" role="status"></p><p id="pharma-prompt"></p>
+    <div id="pharma-controls" class="toolbar"></div>
+    <form id="pharma-reading" hidden><label>模拟读数 <input type="number" required></label><button>应用读数</button></form>
+    <details id="pharma-diagnosis" hidden>
+      <summary>设备故障诊断</summary>
+      <p id="pharma-diagnosis-symptom"></p>
+      <form id="pharma-observation"><label>观察记录 <textarea required minlength="4" maxlength="150"></textarea></label>
+        <button type="submit">保存观察</button></form>
+      <form id="pharma-judgment"><label>排查路径 <select required></select></label>
+        <button type="submit">提交判断</button></form>
+      <button id="pharma-diagnosis-hint" type="button" hidden>请求启发式提问</button>
+      <p id="pharma-diagnosis-feedback" role="status"></p>
+    </details>
+  </section>
+  <div id="remote-devices" class="toolbar" aria-label="远程科室设备" hidden></div>
+  <div id="remote-lesson" hidden><p id="remote-lesson-status" role="status"></p>
+    <div id="remote-parts" class="toolbar" aria-label="远程设备部件"></div>
+    <div id="remote-lesson-actions" class="toolbar" aria-label="远程实训操作"></div>
+  </div>
+  <div class="toolbar" aria-label="远程移动">
+    <button data-key="w">前进 W</button><button data-key="a">左移 A</button>
+    <button data-key="s">后退 S</button><button data-key="d">右移 D</button>
+  </div>
+</main>
+</body>
+</html>

@@ -1,0 +1,5 @@
+﻿编号,专业,页面,问题描述,复现步骤,严重程度,根本原因,修改文件,修复结果,回归证据
+QA-001,制药,三维工厂,现场无法切到第三人称,打开工厂查看原控制区,P1,只有第一人称及固定外观视角,factory.js；index.html；roaming-view.js,已补跟随视角与移动控制,school-ui-chrome.json；school-ui-edge.json
+QA-002,宠物医院,医院漫游,现场无法切到第三人称,进入虚拟医院查看原控制区,P1,原漫游仅第一人称,main.js；index.html；roaming-view.js,已补切换和真实跟随移动,school-ui-chrome.json；school-ui-edge.json
+QA-003,制药,三维工厂,接入跟随角色后的首测无法加载场景,点击药物制剂生产技术,P0,新增公共模块依赖 three/addons，而制药 import map 缺少该映射,药物制剂 web/index.html,补映射并复测通过,school-ui-chrome.json；school-ui-edge.json
+QA-004,移动示教,师生工作台,没有发起、加入及多终端同场直播的实际入口,进入移动示教检查教师和学生流程,P1,现有组件支持本机采集和归档，缺直播房间与加入流程,,开放,现用示教及采购条目 P2-3.2-28.D11

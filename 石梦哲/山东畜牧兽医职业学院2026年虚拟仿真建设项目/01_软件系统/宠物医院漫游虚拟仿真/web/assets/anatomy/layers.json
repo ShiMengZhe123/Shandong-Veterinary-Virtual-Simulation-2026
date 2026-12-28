@@ -1,0 +1,4502 @@
+{
+  "canine": {
+    "skin": {
+      "file": "/assets/anatomy/canine-skin.glb",
+      "parts": [
+        {
+          "id": "canine-skin-body",
+          "node": "body",
+          "label": "躯干与颈部",
+          "description": "躯干与颈部的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skin-head",
+          "node": "head",
+          "label": "头部与吻部",
+          "description": "头颈交界共边，保留可单独选取的头部与吻部。犬猫采用不同吻长及颊部轮廓，待兽医审校。"
+        },
+        {
+          "id": "canine-skin-nose",
+          "node": "nose",
+          "label": "鼻镜",
+          "description": "鼻镜的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skin-tail",
+          "node": "tail",
+          "label": "尾部",
+          "description": "尾部的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skin-fore_l",
+          "node": "fore_l",
+          "label": "左前肢与足",
+          "description": "左前肢与足的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skin-fore_main_pad_l",
+          "node": "fore_main_pad_l",
+          "label": "左前足中央肉垫",
+          "description": "左前足中央肉垫的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skin-fore_toe_l_2",
+          "node": "fore_toe_l_2",
+          "label": "左前足第2趾外形",
+          "description": "左前足第2趾外形的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skin-fore_pad_l_2",
+          "node": "fore_pad_l_2",
+          "label": "左前足第2趾垫",
+          "description": "左前足第2趾垫的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skin-fore_claw_l_2",
+          "node": "fore_claw_l_2",
+          "label": "左前足第2趾爪",
+          "description": "犬足教学方案近似外露趾爪；猫采用静息收爪外观。"
+        },
+        {
+          "id": "canine-skin-fore_toe_l_3",
+          "node": "fore_toe_l_3",
+          "label": "左前足第3趾外形",
+          "description": "左前足第3趾外形的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skin-fore_pad_l_3",
+          "node": "fore_pad_l_3",
+          "label": "左前足第3趾垫",
+          "description": "左前足第3趾垫的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skin-fore_claw_l_3",
+          "node": "fore_claw_l_3",
+          "label": "左前足第3趾爪",
+          "description": "犬足教学方案近似外露趾爪；猫采用静息收爪外观。"
+        },
+        {
+          "id": "canine-skin-fore_toe_l_4",
+          "node": "fore_toe_l_4",
+          "label": "左前足第4趾外形",
+          "description": "左前足第4趾外形的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skin-fore_pad_l_4",
+          "node": "fore_pad_l_4",
+          "label": "左前足第4趾垫",
+          "description": "左前足第4趾垫的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skin-fore_claw_l_4",
+          "node": "fore_claw_l_4",
+          "label": "左前足第4趾爪",
+          "description": "犬足教学方案近似外露趾爪；猫采用静息收爪外观。"
+        },
+        {
+          "id": "canine-skin-fore_toe_l_5",
+          "node": "fore_toe_l_5",
+          "label": "左前足第5趾外形",
+          "description": "左前足第5趾外形的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skin-fore_pad_l_5",
+          "node": "fore_pad_l_5",
+          "label": "左前足第5趾垫",
+          "description": "左前足第5趾垫的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skin-fore_claw_l_5",
+          "node": "fore_claw_l_5",
+          "label": "左前足第5趾爪",
+          "description": "犬足教学方案近似外露趾爪；猫采用静息收爪外观。"
+        },
+        {
+          "id": "canine-skin-hind_l",
+          "node": "hind_l",
+          "label": "左后肢与足",
+          "description": "左后肢与足的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skin-hind_main_pad_l",
+          "node": "hind_main_pad_l",
+          "label": "左后足中央肉垫",
+          "description": "左后足中央肉垫的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skin-hind_toe_l_2",
+          "node": "hind_toe_l_2",
+          "label": "左后足第2趾外形",
+          "description": "左后足第2趾外形的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skin-hind_pad_l_2",
+          "node": "hind_pad_l_2",
+          "label": "左后足第2趾垫",
+          "description": "左后足第2趾垫的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skin-hind_claw_l_2",
+          "node": "hind_claw_l_2",
+          "label": "左后足第2趾爪",
+          "description": "犬足教学方案近似外露趾爪；猫采用静息收爪外观。"
+        },
+        {
+          "id": "canine-skin-hind_toe_l_3",
+          "node": "hind_toe_l_3",
+          "label": "左后足第3趾外形",
+          "description": "左后足第3趾外形的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skin-hind_pad_l_3",
+          "node": "hind_pad_l_3",
+          "label": "左后足第3趾垫",
+          "description": "左后足第3趾垫的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skin-hind_claw_l_3",
+          "node": "hind_claw_l_3",
+          "label": "左后足第3趾爪",
+          "description": "犬足教学方案近似外露趾爪；猫采用静息收爪外观。"
+        },
+        {
+          "id": "canine-skin-hind_toe_l_4",
+          "node": "hind_toe_l_4",
+          "label": "左后足第4趾外形",
+          "description": "左后足第4趾外形的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skin-hind_pad_l_4",
+          "node": "hind_pad_l_4",
+          "label": "左后足第4趾垫",
+          "description": "左后足第4趾垫的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skin-hind_claw_l_4",
+          "node": "hind_claw_l_4",
+          "label": "左后足第4趾爪",
+          "description": "犬足教学方案近似外露趾爪；猫采用静息收爪外观。"
+        },
+        {
+          "id": "canine-skin-hind_toe_l_5",
+          "node": "hind_toe_l_5",
+          "label": "左后足第5趾外形",
+          "description": "左后足第5趾外形的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skin-hind_pad_l_5",
+          "node": "hind_pad_l_5",
+          "label": "左后足第5趾垫",
+          "description": "左后足第5趾垫的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skin-hind_claw_l_5",
+          "node": "hind_claw_l_5",
+          "label": "左后足第5趾爪",
+          "description": "犬足教学方案近似外露趾爪；猫采用静息收爪外观。"
+        },
+        {
+          "id": "canine-skin-pinna_l",
+          "node": "pinna_l",
+          "label": "左耳廓",
+          "description": "左耳廓的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skin-eye_l",
+          "node": "eye_l",
+          "label": "左眼部",
+          "description": "左眼部的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skin-pupil_l",
+          "node": "pupil_l",
+          "label": "左瞳孔",
+          "description": "左瞳孔的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skin-fore_r",
+          "node": "fore_r",
+          "label": "右前肢与足",
+          "description": "右前肢与足的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skin-fore_main_pad_r",
+          "node": "fore_main_pad_r",
+          "label": "右前足中央肉垫",
+          "description": "右前足中央肉垫的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skin-fore_toe_r_2",
+          "node": "fore_toe_r_2",
+          "label": "右前足第2趾外形",
+          "description": "右前足第2趾外形的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skin-fore_pad_r_2",
+          "node": "fore_pad_r_2",
+          "label": "右前足第2趾垫",
+          "description": "右前足第2趾垫的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skin-fore_claw_r_2",
+          "node": "fore_claw_r_2",
+          "label": "右前足第2趾爪",
+          "description": "犬足教学方案近似外露趾爪；猫采用静息收爪外观。"
+        },
+        {
+          "id": "canine-skin-fore_toe_r_3",
+          "node": "fore_toe_r_3",
+          "label": "右前足第3趾外形",
+          "description": "右前足第3趾外形的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skin-fore_pad_r_3",
+          "node": "fore_pad_r_3",
+          "label": "右前足第3趾垫",
+          "description": "右前足第3趾垫的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skin-fore_claw_r_3",
+          "node": "fore_claw_r_3",
+          "label": "右前足第3趾爪",
+          "description": "犬足教学方案近似外露趾爪；猫采用静息收爪外观。"
+        },
+        {
+          "id": "canine-skin-fore_toe_r_4",
+          "node": "fore_toe_r_4",
+          "label": "右前足第4趾外形",
+          "description": "右前足第4趾外形的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skin-fore_pad_r_4",
+          "node": "fore_pad_r_4",
+          "label": "右前足第4趾垫",
+          "description": "右前足第4趾垫的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skin-fore_claw_r_4",
+          "node": "fore_claw_r_4",
+          "label": "右前足第4趾爪",
+          "description": "犬足教学方案近似外露趾爪；猫采用静息收爪外观。"
+        },
+        {
+          "id": "canine-skin-fore_toe_r_5",
+          "node": "fore_toe_r_5",
+          "label": "右前足第5趾外形",
+          "description": "右前足第5趾外形的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skin-fore_pad_r_5",
+          "node": "fore_pad_r_5",
+          "label": "右前足第5趾垫",
+          "description": "右前足第5趾垫的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skin-fore_claw_r_5",
+          "node": "fore_claw_r_5",
+          "label": "右前足第5趾爪",
+          "description": "犬足教学方案近似外露趾爪；猫采用静息收爪外观。"
+        },
+        {
+          "id": "canine-skin-hind_r",
+          "node": "hind_r",
+          "label": "右后肢与足",
+          "description": "右后肢与足的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skin-hind_main_pad_r",
+          "node": "hind_main_pad_r",
+          "label": "右后足中央肉垫",
+          "description": "右后足中央肉垫的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skin-hind_toe_r_2",
+          "node": "hind_toe_r_2",
+          "label": "右后足第2趾外形",
+          "description": "右后足第2趾外形的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skin-hind_pad_r_2",
+          "node": "hind_pad_r_2",
+          "label": "右后足第2趾垫",
+          "description": "右后足第2趾垫的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skin-hind_claw_r_2",
+          "node": "hind_claw_r_2",
+          "label": "右后足第2趾爪",
+          "description": "犬足教学方案近似外露趾爪；猫采用静息收爪外观。"
+        },
+        {
+          "id": "canine-skin-hind_toe_r_3",
+          "node": "hind_toe_r_3",
+          "label": "右后足第3趾外形",
+          "description": "右后足第3趾外形的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skin-hind_pad_r_3",
+          "node": "hind_pad_r_3",
+          "label": "右后足第3趾垫",
+          "description": "右后足第3趾垫的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skin-hind_claw_r_3",
+          "node": "hind_claw_r_3",
+          "label": "右后足第3趾爪",
+          "description": "犬足教学方案近似外露趾爪；猫采用静息收爪外观。"
+        },
+        {
+          "id": "canine-skin-hind_toe_r_4",
+          "node": "hind_toe_r_4",
+          "label": "右后足第4趾外形",
+          "description": "右后足第4趾外形的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skin-hind_pad_r_4",
+          "node": "hind_pad_r_4",
+          "label": "右后足第4趾垫",
+          "description": "右后足第4趾垫的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skin-hind_claw_r_4",
+          "node": "hind_claw_r_4",
+          "label": "右后足第4趾爪",
+          "description": "犬足教学方案近似外露趾爪；猫采用静息收爪外观。"
+        },
+        {
+          "id": "canine-skin-hind_toe_r_5",
+          "node": "hind_toe_r_5",
+          "label": "右后足第5趾外形",
+          "description": "右后足第5趾外形的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skin-hind_pad_r_5",
+          "node": "hind_pad_r_5",
+          "label": "右后足第5趾垫",
+          "description": "右后足第5趾垫的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skin-hind_claw_r_5",
+          "node": "hind_claw_r_5",
+          "label": "右后足第5趾爪",
+          "description": "犬足教学方案近似外露趾爪；猫采用静息收爪外观。"
+        },
+        {
+          "id": "canine-skin-pinna_r",
+          "node": "pinna_r",
+          "label": "右耳廓",
+          "description": "右耳廓的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skin-eye_r",
+          "node": "eye_r",
+          "label": "右眼部",
+          "description": "右眼部的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skin-pupil_r",
+          "node": "pupil_r",
+          "label": "右瞳孔",
+          "description": "右瞳孔的定位示意。形态及边界待兽医专业审校。"
+        }
+      ],
+      "author": "项目自主建模",
+      "reviewed": false,
+      "source": "University of Minnesota College of Veterinary Medicine, Carnivore Dissection Labs",
+      "references": [
+        {
+          "title": "University of Minnesota: Carnivore Anatomy Lab 4, Antebrachium and Manus",
+          "url": "https://vanat.ahc.umn.edu/carnLabs/Lab04/Lab04.html"
+        },
+        {
+          "title": "University of Minnesota: Carnivore Anatomy Lab 24, Orbit and Eyeball",
+          "url": "https://vanat.ahc.umn.edu/carnLabs/Lab24/Lab24.html"
+        }
+      ],
+      "scope": "待兽医专业审校 · 主要结构位置与形态示意",
+      "framing": [
+        [
+          -0.81,
+          0,
+          -0.17
+        ],
+        [
+          0.69,
+          0.86,
+          0.17
+        ]
+      ]
+    },
+    "skeleton": {
+      "file": "/assets/anatomy/canine-skeleton.glb",
+      "parts": [
+        {
+          "id": "canine-skeleton-cranium",
+          "node": "cranium",
+          "label": "颅骨与上颌",
+          "description": "犬猫分别使用短吻和长吻的颅顶、鼻梁及上颌轮廓。眼眶和鼻腔深层空间待兽医审校。"
+        },
+        {
+          "id": "canine-skeleton-cervical_01",
+          "node": "cervical_01",
+          "label": "颈椎1",
+          "description": "环状寰椎及椎管示意。"
+        },
+        {
+          "id": "canine-skeleton-cervical_02",
+          "node": "cervical_02",
+          "label": "颈椎2",
+          "description": "枢椎齿突、背侧棘突及椎管示意。"
+        },
+        {
+          "id": "canine-skeleton-cervical_03",
+          "node": "cervical_03",
+          "label": "颈椎3",
+          "description": "椎管与棘突形态示意，待兽医审校。"
+        },
+        {
+          "id": "canine-skeleton-cervical_04",
+          "node": "cervical_04",
+          "label": "颈椎4",
+          "description": "椎管与棘突形态示意，待兽医审校。"
+        },
+        {
+          "id": "canine-skeleton-cervical_05",
+          "node": "cervical_05",
+          "label": "颈椎5",
+          "description": "椎管与棘突形态示意，待兽医审校。"
+        },
+        {
+          "id": "canine-skeleton-cervical_06",
+          "node": "cervical_06",
+          "label": "颈椎6",
+          "description": "椎管与棘突形态示意，待兽医审校。"
+        },
+        {
+          "id": "canine-skeleton-cervical_07",
+          "node": "cervical_07",
+          "label": "颈椎7",
+          "description": "椎管与棘突形态示意，待兽医审校。"
+        },
+        {
+          "id": "canine-skeleton-thoracic_01",
+          "node": "thoracic_01",
+          "label": "胸椎1",
+          "description": "椎管与棘突形态示意，待兽医审校。"
+        },
+        {
+          "id": "canine-skeleton-thoracic_02",
+          "node": "thoracic_02",
+          "label": "胸椎2",
+          "description": "椎管与棘突形态示意，待兽医审校。"
+        },
+        {
+          "id": "canine-skeleton-thoracic_03",
+          "node": "thoracic_03",
+          "label": "胸椎3",
+          "description": "椎管与棘突形态示意，待兽医审校。"
+        },
+        {
+          "id": "canine-skeleton-thoracic_04",
+          "node": "thoracic_04",
+          "label": "胸椎4",
+          "description": "椎管与棘突形态示意，待兽医审校。"
+        },
+        {
+          "id": "canine-skeleton-thoracic_05",
+          "node": "thoracic_05",
+          "label": "胸椎5",
+          "description": "椎管与棘突形态示意，待兽医审校。"
+        },
+        {
+          "id": "canine-skeleton-thoracic_06",
+          "node": "thoracic_06",
+          "label": "胸椎6",
+          "description": "椎管与棘突形态示意，待兽医审校。"
+        },
+        {
+          "id": "canine-skeleton-thoracic_07",
+          "node": "thoracic_07",
+          "label": "胸椎7",
+          "description": "椎管与棘突形态示意，待兽医审校。"
+        },
+        {
+          "id": "canine-skeleton-thoracic_08",
+          "node": "thoracic_08",
+          "label": "胸椎8",
+          "description": "椎管与棘突形态示意，待兽医审校。"
+        },
+        {
+          "id": "canine-skeleton-thoracic_09",
+          "node": "thoracic_09",
+          "label": "胸椎9",
+          "description": "椎管与棘突形态示意，待兽医审校。"
+        },
+        {
+          "id": "canine-skeleton-thoracic_10",
+          "node": "thoracic_10",
+          "label": "胸椎10",
+          "description": "椎管与棘突形态示意，待兽医审校。"
+        },
+        {
+          "id": "canine-skeleton-thoracic_11",
+          "node": "thoracic_11",
+          "label": "胸椎11",
+          "description": "椎管与棘突形态示意，待兽医审校。"
+        },
+        {
+          "id": "canine-skeleton-thoracic_12",
+          "node": "thoracic_12",
+          "label": "胸椎12",
+          "description": "椎管与棘突形态示意，待兽医审校。"
+        },
+        {
+          "id": "canine-skeleton-thoracic_13",
+          "node": "thoracic_13",
+          "label": "胸椎13",
+          "description": "椎管与棘突形态示意，待兽医审校。"
+        },
+        {
+          "id": "canine-skeleton-lumbar_01",
+          "node": "lumbar_01",
+          "label": "腰椎1",
+          "description": "椎管与棘突形态示意，待兽医审校。"
+        },
+        {
+          "id": "canine-skeleton-lumbar_02",
+          "node": "lumbar_02",
+          "label": "腰椎2",
+          "description": "椎管与棘突形态示意，待兽医审校。"
+        },
+        {
+          "id": "canine-skeleton-lumbar_03",
+          "node": "lumbar_03",
+          "label": "腰椎3",
+          "description": "椎管与棘突形态示意，待兽医审校。"
+        },
+        {
+          "id": "canine-skeleton-lumbar_04",
+          "node": "lumbar_04",
+          "label": "腰椎4",
+          "description": "椎管与棘突形态示意，待兽医审校。"
+        },
+        {
+          "id": "canine-skeleton-lumbar_05",
+          "node": "lumbar_05",
+          "label": "腰椎5",
+          "description": "椎管与棘突形态示意，待兽医审校。"
+        },
+        {
+          "id": "canine-skeleton-lumbar_06",
+          "node": "lumbar_06",
+          "label": "腰椎6",
+          "description": "椎管与棘突形态示意，待兽医审校。"
+        },
+        {
+          "id": "canine-skeleton-lumbar_07",
+          "node": "lumbar_07",
+          "label": "腰椎7",
+          "description": "椎管与棘突形态示意，待兽医审校。"
+        },
+        {
+          "id": "canine-skeleton-sacral_01",
+          "node": "sacral_01",
+          "label": "骶骨",
+          "description": "椎管与棘突形态示意，待兽医审校。"
+        },
+        {
+          "id": "canine-skeleton-caudal_01",
+          "node": "caudal_01",
+          "label": "尾椎1",
+          "description": "尾椎1的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-caudal_02",
+          "node": "caudal_02",
+          "label": "尾椎2",
+          "description": "尾椎2的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-caudal_03",
+          "node": "caudal_03",
+          "label": "尾椎3",
+          "description": "尾椎3的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-caudal_04",
+          "node": "caudal_04",
+          "label": "尾椎4",
+          "description": "尾椎4的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-caudal_05",
+          "node": "caudal_05",
+          "label": "尾椎5",
+          "description": "尾椎5的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-caudal_06",
+          "node": "caudal_06",
+          "label": "尾椎6",
+          "description": "尾椎6的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-caudal_07",
+          "node": "caudal_07",
+          "label": "尾椎7",
+          "description": "尾椎7的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-caudal_08",
+          "node": "caudal_08",
+          "label": "尾椎8",
+          "description": "尾椎8的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-caudal_09",
+          "node": "caudal_09",
+          "label": "尾椎9",
+          "description": "尾椎9的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-caudal_10",
+          "node": "caudal_10",
+          "label": "尾椎10",
+          "description": "尾椎10的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-caudal_11",
+          "node": "caudal_11",
+          "label": "尾椎11",
+          "description": "尾椎11的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-caudal_12",
+          "node": "caudal_12",
+          "label": "尾椎12",
+          "description": "尾椎12的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-caudal_13",
+          "node": "caudal_13",
+          "label": "尾椎13",
+          "description": "尾椎13的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-caudal_14",
+          "node": "caudal_14",
+          "label": "尾椎14",
+          "description": "尾椎14的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-caudal_15",
+          "node": "caudal_15",
+          "label": "尾椎15",
+          "description": "尾椎15的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-sternum",
+          "node": "sternum",
+          "label": "胸骨",
+          "description": "胸骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-mandible_l",
+          "node": "mandible_l",
+          "label": "左下颌骨",
+          "description": "下颌支、下颌角、下颌体及与颞下颌关节衔接的髁突示意，待兽医审校。"
+        },
+        {
+          "id": "canine-skeleton-tooth_upper_incisor_l_1",
+          "node": "tooth_upper_incisor_l_1",
+          "label": "左上颌第1切齿",
+          "description": "改良 Triadan 恒牙编号 201。比例和咬合形态待兽医审校。"
+        },
+        {
+          "id": "canine-skeleton-tooth_upper_incisor_l_2",
+          "node": "tooth_upper_incisor_l_2",
+          "label": "左上颌第2切齿",
+          "description": "改良 Triadan 恒牙编号 202。比例和咬合形态待兽医审校。"
+        },
+        {
+          "id": "canine-skeleton-tooth_upper_incisor_l_3",
+          "node": "tooth_upper_incisor_l_3",
+          "label": "左上颌第3切齿",
+          "description": "改良 Triadan 恒牙编号 203。比例和咬合形态待兽医审校。"
+        },
+        {
+          "id": "canine-skeleton-tooth_upper_canine_l_1",
+          "node": "tooth_upper_canine_l_1",
+          "label": "左上颌第1犬齿",
+          "description": "改良 Triadan 恒牙编号 204。比例和咬合形态待兽医审校。"
+        },
+        {
+          "id": "canine-skeleton-tooth_upper_premolar_l_1",
+          "node": "tooth_upper_premolar_l_1",
+          "label": "左上颌第1前臼齿",
+          "description": "改良 Triadan 恒牙编号 205。比例和咬合形态待兽医审校。"
+        },
+        {
+          "id": "canine-skeleton-tooth_upper_premolar_l_2",
+          "node": "tooth_upper_premolar_l_2",
+          "label": "左上颌第2前臼齿",
+          "description": "改良 Triadan 恒牙编号 206。比例和咬合形态待兽医审校。"
+        },
+        {
+          "id": "canine-skeleton-tooth_upper_premolar_l_3",
+          "node": "tooth_upper_premolar_l_3",
+          "label": "左上颌第3前臼齿",
+          "description": "改良 Triadan 恒牙编号 207。比例和咬合形态待兽医审校。"
+        },
+        {
+          "id": "canine-skeleton-tooth_upper_premolar_l_4",
+          "node": "tooth_upper_premolar_l_4",
+          "label": "左上颌第4前臼齿",
+          "description": "改良 Triadan 恒牙编号 208。裂齿，显示剪切齿冠及典型多根布局。比例和咬合形态待兽医审校。"
+        },
+        {
+          "id": "canine-skeleton-tooth_upper_molar_l_1",
+          "node": "tooth_upper_molar_l_1",
+          "label": "左上颌第1臼齿",
+          "description": "改良 Triadan 恒牙编号 209。比例和咬合形态待兽医审校。"
+        },
+        {
+          "id": "canine-skeleton-tooth_upper_molar_l_2",
+          "node": "tooth_upper_molar_l_2",
+          "label": "左上颌第2臼齿",
+          "description": "改良 Triadan 恒牙编号 210。比例和咬合形态待兽医审校。"
+        },
+        {
+          "id": "canine-skeleton-tooth_lower_incisor_l_1",
+          "node": "tooth_lower_incisor_l_1",
+          "label": "左下颌第1切齿",
+          "description": "改良 Triadan 恒牙编号 301。比例和咬合形态待兽医审校。"
+        },
+        {
+          "id": "canine-skeleton-tooth_lower_incisor_l_2",
+          "node": "tooth_lower_incisor_l_2",
+          "label": "左下颌第2切齿",
+          "description": "改良 Triadan 恒牙编号 302。比例和咬合形态待兽医审校。"
+        },
+        {
+          "id": "canine-skeleton-tooth_lower_incisor_l_3",
+          "node": "tooth_lower_incisor_l_3",
+          "label": "左下颌第3切齿",
+          "description": "改良 Triadan 恒牙编号 303。比例和咬合形态待兽医审校。"
+        },
+        {
+          "id": "canine-skeleton-tooth_lower_canine_l_1",
+          "node": "tooth_lower_canine_l_1",
+          "label": "左下颌第1犬齿",
+          "description": "改良 Triadan 恒牙编号 304。比例和咬合形态待兽医审校。"
+        },
+        {
+          "id": "canine-skeleton-tooth_lower_premolar_l_1",
+          "node": "tooth_lower_premolar_l_1",
+          "label": "左下颌第1前臼齿",
+          "description": "改良 Triadan 恒牙编号 305。比例和咬合形态待兽医审校。"
+        },
+        {
+          "id": "canine-skeleton-tooth_lower_premolar_l_2",
+          "node": "tooth_lower_premolar_l_2",
+          "label": "左下颌第2前臼齿",
+          "description": "改良 Triadan 恒牙编号 306。比例和咬合形态待兽医审校。"
+        },
+        {
+          "id": "canine-skeleton-tooth_lower_premolar_l_3",
+          "node": "tooth_lower_premolar_l_3",
+          "label": "左下颌第3前臼齿",
+          "description": "改良 Triadan 恒牙编号 307。比例和咬合形态待兽医审校。"
+        },
+        {
+          "id": "canine-skeleton-tooth_lower_premolar_l_4",
+          "node": "tooth_lower_premolar_l_4",
+          "label": "左下颌第4前臼齿",
+          "description": "改良 Triadan 恒牙编号 308。比例和咬合形态待兽医审校。"
+        },
+        {
+          "id": "canine-skeleton-tooth_lower_molar_l_1",
+          "node": "tooth_lower_molar_l_1",
+          "label": "左下颌第1臼齿",
+          "description": "改良 Triadan 恒牙编号 309。裂齿，显示剪切齿冠及典型多根布局。比例和咬合形态待兽医审校。"
+        },
+        {
+          "id": "canine-skeleton-tooth_lower_molar_l_2",
+          "node": "tooth_lower_molar_l_2",
+          "label": "左下颌第2臼齿",
+          "description": "改良 Triadan 恒牙编号 310。比例和咬合形态待兽医审校。"
+        },
+        {
+          "id": "canine-skeleton-tooth_lower_molar_l_3",
+          "node": "tooth_lower_molar_l_3",
+          "label": "左下颌第3臼齿",
+          "description": "改良 Triadan 恒牙编号 311。比例和咬合形态待兽医审校。"
+        },
+        {
+          "id": "canine-skeleton-rib_l_01",
+          "node": "rib_l_01",
+          "label": "左第1肋骨",
+          "description": "左第1肋骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-rib_l_02",
+          "node": "rib_l_02",
+          "label": "左第2肋骨",
+          "description": "左第2肋骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-rib_l_03",
+          "node": "rib_l_03",
+          "label": "左第3肋骨",
+          "description": "左第3肋骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-rib_l_04",
+          "node": "rib_l_04",
+          "label": "左第4肋骨",
+          "description": "左第4肋骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-rib_l_05",
+          "node": "rib_l_05",
+          "label": "左第5肋骨",
+          "description": "左第5肋骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-rib_l_06",
+          "node": "rib_l_06",
+          "label": "左第6肋骨",
+          "description": "左第6肋骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-rib_l_07",
+          "node": "rib_l_07",
+          "label": "左第7肋骨",
+          "description": "左第7肋骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-rib_l_08",
+          "node": "rib_l_08",
+          "label": "左第8肋骨",
+          "description": "左第8肋骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-rib_l_09",
+          "node": "rib_l_09",
+          "label": "左第9肋骨",
+          "description": "左第9肋骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-rib_l_10",
+          "node": "rib_l_10",
+          "label": "左第10肋骨",
+          "description": "左第10肋骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-rib_l_11",
+          "node": "rib_l_11",
+          "label": "左第11肋骨",
+          "description": "左第11肋骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-rib_l_12",
+          "node": "rib_l_12",
+          "label": "左第12肋骨",
+          "description": "左第12肋骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-rib_l_13",
+          "node": "rib_l_13",
+          "label": "左第13肋骨",
+          "description": "左第13肋骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-scapula_l",
+          "node": "scapula_l",
+          "label": "左肩胛骨",
+          "description": "近似显示肩胛骨板、冈上窝、冈下窝、清楚的肩胛冈与向腹侧延伸的肩峰近似轮廓。肩胛盂与肱骨头相邻，具体个体比例、关节面和骨性标志仍待兽医审校。"
+        },
+        {
+          "id": "canine-skeleton-pelvis_l",
+          "node": "pelvis_l",
+          "label": "左髋骨",
+          "description": "闭孔及髂骨翼为独立可编辑拓扑，髋臼及骨盆比例待兽医审校。"
+        },
+        {
+          "id": "canine-skeleton-humerus_l",
+          "node": "humerus_l",
+          "label": "左肱骨",
+          "description": "左肱骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-radius_l",
+          "node": "radius_l",
+          "label": "左桡骨",
+          "description": "左桡骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-metacarpus_l",
+          "node": "metacarpus_l",
+          "label": "左掌部主要骨",
+          "description": "左掌部主要骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-ulna_l",
+          "node": "ulna_l",
+          "label": "左尺骨",
+          "description": "左尺骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-fore_joint_l_0_0",
+          "node": "fore_joint_l_0_0",
+          "label": "左腕部第1列骨块 1",
+          "description": "腕部教学分区骨块，排列和亚骨名称待兽医审校。"
+        },
+        {
+          "id": "canine-skeleton-fore_joint_l_0_1",
+          "node": "fore_joint_l_0_1",
+          "label": "左腕部第1列骨块 2",
+          "description": "腕部教学分区骨块，排列和亚骨名称待兽医审校。"
+        },
+        {
+          "id": "canine-skeleton-fore_joint_l_0_2",
+          "node": "fore_joint_l_0_2",
+          "label": "左腕部第1列骨块 3",
+          "description": "腕部教学分区骨块，排列和亚骨名称待兽医审校。"
+        },
+        {
+          "id": "canine-skeleton-fore_joint_l_1_0",
+          "node": "fore_joint_l_1_0",
+          "label": "左腕部第2列骨块 1",
+          "description": "腕部教学分区骨块，排列和亚骨名称待兽医审校。"
+        },
+        {
+          "id": "canine-skeleton-fore_joint_l_1_1",
+          "node": "fore_joint_l_1_1",
+          "label": "左腕部第2列骨块 2",
+          "description": "腕部教学分区骨块，排列和亚骨名称待兽医审校。"
+        },
+        {
+          "id": "canine-skeleton-fore_joint_l_1_2",
+          "node": "fore_joint_l_1_2",
+          "label": "左腕部第2列骨块 3",
+          "description": "腕部教学分区骨块，排列和亚骨名称待兽医审校。"
+        },
+        {
+          "id": "canine-skeleton-carpal_accessory_l",
+          "node": "carpal_accessory_l",
+          "label": "左副腕骨",
+          "description": "左副腕骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-fore_ray_l_1",
+          "node": "fore_ray_l_1",
+          "label": "左前足第一掌骨",
+          "description": "左前足第一掌骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-fore_digit_l_1_1",
+          "node": "fore_digit_l_1_1",
+          "label": "左前足第一趾第1趾骨",
+          "description": "左前足第一趾第1趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-fore_digit_l_1_2",
+          "node": "fore_digit_l_1_2",
+          "label": "左前足第一趾第2趾骨",
+          "description": "左前足第一趾第2趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-fore_ray_l_2",
+          "node": "fore_ray_l_2",
+          "label": "左前足第2掌骨",
+          "description": "左前足第2掌骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-fore_digit_l_2_1",
+          "node": "fore_digit_l_2_1",
+          "label": "左前足第2趾第1趾骨",
+          "description": "左前足第2趾第1趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-fore_digit_l_2_2",
+          "node": "fore_digit_l_2_2",
+          "label": "左前足第2趾第2趾骨",
+          "description": "左前足第2趾第2趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-fore_digit_l_2_3",
+          "node": "fore_digit_l_2_3",
+          "label": "左前足第2趾第3趾骨",
+          "description": "左前足第2趾第3趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-fore_ray_l_3",
+          "node": "fore_ray_l_3",
+          "label": "左前足第3掌骨",
+          "description": "左前足第3掌骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-fore_digit_l_3_1",
+          "node": "fore_digit_l_3_1",
+          "label": "左前足第3趾第1趾骨",
+          "description": "左前足第3趾第1趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-fore_digit_l_3_2",
+          "node": "fore_digit_l_3_2",
+          "label": "左前足第3趾第2趾骨",
+          "description": "左前足第3趾第2趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-fore_digit_l_3_3",
+          "node": "fore_digit_l_3_3",
+          "label": "左前足第3趾第3趾骨",
+          "description": "左前足第3趾第3趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-fore_ray_l_4",
+          "node": "fore_ray_l_4",
+          "label": "左前足第4掌骨",
+          "description": "左前足第4掌骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-fore_digit_l_4_1",
+          "node": "fore_digit_l_4_1",
+          "label": "左前足第4趾第1趾骨",
+          "description": "左前足第4趾第1趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-fore_digit_l_4_2",
+          "node": "fore_digit_l_4_2",
+          "label": "左前足第4趾第2趾骨",
+          "description": "左前足第4趾第2趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-fore_digit_l_4_3",
+          "node": "fore_digit_l_4_3",
+          "label": "左前足第4趾第3趾骨",
+          "description": "左前足第4趾第3趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-fore_ray_l_5",
+          "node": "fore_ray_l_5",
+          "label": "左前足第5掌骨",
+          "description": "左前足第5掌骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-fore_digit_l_5_1",
+          "node": "fore_digit_l_5_1",
+          "label": "左前足第5趾第1趾骨",
+          "description": "左前足第5趾第1趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-fore_digit_l_5_2",
+          "node": "fore_digit_l_5_2",
+          "label": "左前足第5趾第2趾骨",
+          "description": "左前足第5趾第2趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-fore_digit_l_5_3",
+          "node": "fore_digit_l_5_3",
+          "label": "左前足第5趾第3趾骨",
+          "description": "左前足第5趾第3趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-femur_l",
+          "node": "femur_l",
+          "label": "左股骨",
+          "description": "左股骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-tibia_l",
+          "node": "tibia_l",
+          "label": "左胫骨",
+          "description": "左胫骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-metatarsus_l",
+          "node": "metatarsus_l",
+          "label": "左跖部主要骨",
+          "description": "左跖部主要骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-fibula_l",
+          "node": "fibula_l",
+          "label": "左腓骨",
+          "description": "左腓骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-hind_joint_l_0_0",
+          "node": "hind_joint_l_0_0",
+          "label": "左跗部第1列骨块 1",
+          "description": "跗部教学分区骨块，排列和亚骨名称待兽医审校。"
+        },
+        {
+          "id": "canine-skeleton-hind_joint_l_0_1",
+          "node": "hind_joint_l_0_1",
+          "label": "左跗部第1列骨块 2",
+          "description": "跗部教学分区骨块，排列和亚骨名称待兽医审校。"
+        },
+        {
+          "id": "canine-skeleton-hind_joint_l_0_2",
+          "node": "hind_joint_l_0_2",
+          "label": "左跗部第1列骨块 3",
+          "description": "跗部教学分区骨块，排列和亚骨名称待兽医审校。"
+        },
+        {
+          "id": "canine-skeleton-hind_joint_l_1_0",
+          "node": "hind_joint_l_1_0",
+          "label": "左跗部第2列骨块 1",
+          "description": "跗部教学分区骨块，排列和亚骨名称待兽医审校。"
+        },
+        {
+          "id": "canine-skeleton-hind_joint_l_1_1",
+          "node": "hind_joint_l_1_1",
+          "label": "左跗部第2列骨块 2",
+          "description": "跗部教学分区骨块，排列和亚骨名称待兽医审校。"
+        },
+        {
+          "id": "canine-skeleton-hind_joint_l_1_2",
+          "node": "hind_joint_l_1_2",
+          "label": "左跗部第2列骨块 3",
+          "description": "跗部教学分区骨块，排列和亚骨名称待兽医审校。"
+        },
+        {
+          "id": "canine-skeleton-calcaneus_l",
+          "node": "calcaneus_l",
+          "label": "左跟骨",
+          "description": "左跟骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-patella_l",
+          "node": "patella_l",
+          "label": "左髌骨",
+          "description": "左髌骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-hind_ray_l_2",
+          "node": "hind_ray_l_2",
+          "label": "左后足第2跖骨",
+          "description": "左后足第2跖骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-hind_digit_l_2_1",
+          "node": "hind_digit_l_2_1",
+          "label": "左后足第2趾第1趾骨",
+          "description": "左后足第2趾第1趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-hind_digit_l_2_2",
+          "node": "hind_digit_l_2_2",
+          "label": "左后足第2趾第2趾骨",
+          "description": "左后足第2趾第2趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-hind_digit_l_2_3",
+          "node": "hind_digit_l_2_3",
+          "label": "左后足第2趾第3趾骨",
+          "description": "左后足第2趾第3趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-hind_ray_l_3",
+          "node": "hind_ray_l_3",
+          "label": "左后足第3跖骨",
+          "description": "左后足第3跖骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-hind_digit_l_3_1",
+          "node": "hind_digit_l_3_1",
+          "label": "左后足第3趾第1趾骨",
+          "description": "左后足第3趾第1趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-hind_digit_l_3_2",
+          "node": "hind_digit_l_3_2",
+          "label": "左后足第3趾第2趾骨",
+          "description": "左后足第3趾第2趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-hind_digit_l_3_3",
+          "node": "hind_digit_l_3_3",
+          "label": "左后足第3趾第3趾骨",
+          "description": "左后足第3趾第3趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-hind_ray_l_4",
+          "node": "hind_ray_l_4",
+          "label": "左后足第4跖骨",
+          "description": "左后足第4跖骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-hind_digit_l_4_1",
+          "node": "hind_digit_l_4_1",
+          "label": "左后足第4趾第1趾骨",
+          "description": "左后足第4趾第1趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-hind_digit_l_4_2",
+          "node": "hind_digit_l_4_2",
+          "label": "左后足第4趾第2趾骨",
+          "description": "左后足第4趾第2趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-hind_digit_l_4_3",
+          "node": "hind_digit_l_4_3",
+          "label": "左后足第4趾第3趾骨",
+          "description": "左后足第4趾第3趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-hind_ray_l_5",
+          "node": "hind_ray_l_5",
+          "label": "左后足第5跖骨",
+          "description": "左后足第5跖骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-hind_digit_l_5_1",
+          "node": "hind_digit_l_5_1",
+          "label": "左后足第5趾第1趾骨",
+          "description": "左后足第5趾第1趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-hind_digit_l_5_2",
+          "node": "hind_digit_l_5_2",
+          "label": "左后足第5趾第2趾骨",
+          "description": "左后足第5趾第2趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-hind_digit_l_5_3",
+          "node": "hind_digit_l_5_3",
+          "label": "左后足第5趾第3趾骨",
+          "description": "左后足第5趾第3趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-mandible_r",
+          "node": "mandible_r",
+          "label": "右下颌骨",
+          "description": "下颌支、下颌角、下颌体及与颞下颌关节衔接的髁突示意，待兽医审校。"
+        },
+        {
+          "id": "canine-skeleton-tooth_upper_incisor_r_1",
+          "node": "tooth_upper_incisor_r_1",
+          "label": "右上颌第1切齿",
+          "description": "改良 Triadan 恒牙编号 101。比例和咬合形态待兽医审校。"
+        },
+        {
+          "id": "canine-skeleton-tooth_upper_incisor_r_2",
+          "node": "tooth_upper_incisor_r_2",
+          "label": "右上颌第2切齿",
+          "description": "改良 Triadan 恒牙编号 102。比例和咬合形态待兽医审校。"
+        },
+        {
+          "id": "canine-skeleton-tooth_upper_incisor_r_3",
+          "node": "tooth_upper_incisor_r_3",
+          "label": "右上颌第3切齿",
+          "description": "改良 Triadan 恒牙编号 103。比例和咬合形态待兽医审校。"
+        },
+        {
+          "id": "canine-skeleton-tooth_upper_canine_r_1",
+          "node": "tooth_upper_canine_r_1",
+          "label": "右上颌第1犬齿",
+          "description": "改良 Triadan 恒牙编号 104。比例和咬合形态待兽医审校。"
+        },
+        {
+          "id": "canine-skeleton-tooth_upper_premolar_r_1",
+          "node": "tooth_upper_premolar_r_1",
+          "label": "右上颌第1前臼齿",
+          "description": "改良 Triadan 恒牙编号 105。比例和咬合形态待兽医审校。"
+        },
+        {
+          "id": "canine-skeleton-tooth_upper_premolar_r_2",
+          "node": "tooth_upper_premolar_r_2",
+          "label": "右上颌第2前臼齿",
+          "description": "改良 Triadan 恒牙编号 106。比例和咬合形态待兽医审校。"
+        },
+        {
+          "id": "canine-skeleton-tooth_upper_premolar_r_3",
+          "node": "tooth_upper_premolar_r_3",
+          "label": "右上颌第3前臼齿",
+          "description": "改良 Triadan 恒牙编号 107。比例和咬合形态待兽医审校。"
+        },
+        {
+          "id": "canine-skeleton-tooth_upper_premolar_r_4",
+          "node": "tooth_upper_premolar_r_4",
+          "label": "右上颌第4前臼齿",
+          "description": "改良 Triadan 恒牙编号 108。裂齿，显示剪切齿冠及典型多根布局。比例和咬合形态待兽医审校。"
+        },
+        {
+          "id": "canine-skeleton-tooth_upper_molar_r_1",
+          "node": "tooth_upper_molar_r_1",
+          "label": "右上颌第1臼齿",
+          "description": "改良 Triadan 恒牙编号 109。比例和咬合形态待兽医审校。"
+        },
+        {
+          "id": "canine-skeleton-tooth_upper_molar_r_2",
+          "node": "tooth_upper_molar_r_2",
+          "label": "右上颌第2臼齿",
+          "description": "改良 Triadan 恒牙编号 110。比例和咬合形态待兽医审校。"
+        },
+        {
+          "id": "canine-skeleton-tooth_lower_incisor_r_1",
+          "node": "tooth_lower_incisor_r_1",
+          "label": "右下颌第1切齿",
+          "description": "改良 Triadan 恒牙编号 401。比例和咬合形态待兽医审校。"
+        },
+        {
+          "id": "canine-skeleton-tooth_lower_incisor_r_2",
+          "node": "tooth_lower_incisor_r_2",
+          "label": "右下颌第2切齿",
+          "description": "改良 Triadan 恒牙编号 402。比例和咬合形态待兽医审校。"
+        },
+        {
+          "id": "canine-skeleton-tooth_lower_incisor_r_3",
+          "node": "tooth_lower_incisor_r_3",
+          "label": "右下颌第3切齿",
+          "description": "改良 Triadan 恒牙编号 403。比例和咬合形态待兽医审校。"
+        },
+        {
+          "id": "canine-skeleton-tooth_lower_canine_r_1",
+          "node": "tooth_lower_canine_r_1",
+          "label": "右下颌第1犬齿",
+          "description": "改良 Triadan 恒牙编号 404。比例和咬合形态待兽医审校。"
+        },
+        {
+          "id": "canine-skeleton-tooth_lower_premolar_r_1",
+          "node": "tooth_lower_premolar_r_1",
+          "label": "右下颌第1前臼齿",
+          "description": "改良 Triadan 恒牙编号 405。比例和咬合形态待兽医审校。"
+        },
+        {
+          "id": "canine-skeleton-tooth_lower_premolar_r_2",
+          "node": "tooth_lower_premolar_r_2",
+          "label": "右下颌第2前臼齿",
+          "description": "改良 Triadan 恒牙编号 406。比例和咬合形态待兽医审校。"
+        },
+        {
+          "id": "canine-skeleton-tooth_lower_premolar_r_3",
+          "node": "tooth_lower_premolar_r_3",
+          "label": "右下颌第3前臼齿",
+          "description": "改良 Triadan 恒牙编号 407。比例和咬合形态待兽医审校。"
+        },
+        {
+          "id": "canine-skeleton-tooth_lower_premolar_r_4",
+          "node": "tooth_lower_premolar_r_4",
+          "label": "右下颌第4前臼齿",
+          "description": "改良 Triadan 恒牙编号 408。比例和咬合形态待兽医审校。"
+        },
+        {
+          "id": "canine-skeleton-tooth_lower_molar_r_1",
+          "node": "tooth_lower_molar_r_1",
+          "label": "右下颌第1臼齿",
+          "description": "改良 Triadan 恒牙编号 409。裂齿，显示剪切齿冠及典型多根布局。比例和咬合形态待兽医审校。"
+        },
+        {
+          "id": "canine-skeleton-tooth_lower_molar_r_2",
+          "node": "tooth_lower_molar_r_2",
+          "label": "右下颌第2臼齿",
+          "description": "改良 Triadan 恒牙编号 410。比例和咬合形态待兽医审校。"
+        },
+        {
+          "id": "canine-skeleton-tooth_lower_molar_r_3",
+          "node": "tooth_lower_molar_r_3",
+          "label": "右下颌第3臼齿",
+          "description": "改良 Triadan 恒牙编号 411。比例和咬合形态待兽医审校。"
+        },
+        {
+          "id": "canine-skeleton-rib_r_01",
+          "node": "rib_r_01",
+          "label": "右第1肋骨",
+          "description": "右第1肋骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-rib_r_02",
+          "node": "rib_r_02",
+          "label": "右第2肋骨",
+          "description": "右第2肋骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-rib_r_03",
+          "node": "rib_r_03",
+          "label": "右第3肋骨",
+          "description": "右第3肋骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-rib_r_04",
+          "node": "rib_r_04",
+          "label": "右第4肋骨",
+          "description": "右第4肋骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-rib_r_05",
+          "node": "rib_r_05",
+          "label": "右第5肋骨",
+          "description": "右第5肋骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-rib_r_06",
+          "node": "rib_r_06",
+          "label": "右第6肋骨",
+          "description": "右第6肋骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-rib_r_07",
+          "node": "rib_r_07",
+          "label": "右第7肋骨",
+          "description": "右第7肋骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-rib_r_08",
+          "node": "rib_r_08",
+          "label": "右第8肋骨",
+          "description": "右第8肋骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-rib_r_09",
+          "node": "rib_r_09",
+          "label": "右第9肋骨",
+          "description": "右第9肋骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-rib_r_10",
+          "node": "rib_r_10",
+          "label": "右第10肋骨",
+          "description": "右第10肋骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-rib_r_11",
+          "node": "rib_r_11",
+          "label": "右第11肋骨",
+          "description": "右第11肋骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-rib_r_12",
+          "node": "rib_r_12",
+          "label": "右第12肋骨",
+          "description": "右第12肋骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-rib_r_13",
+          "node": "rib_r_13",
+          "label": "右第13肋骨",
+          "description": "右第13肋骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-scapula_r",
+          "node": "scapula_r",
+          "label": "右肩胛骨",
+          "description": "近似显示肩胛骨板、冈上窝、冈下窝、清楚的肩胛冈与向腹侧延伸的肩峰近似轮廓。肩胛盂与肱骨头相邻，具体个体比例、关节面和骨性标志仍待兽医审校。"
+        },
+        {
+          "id": "canine-skeleton-pelvis_r",
+          "node": "pelvis_r",
+          "label": "右髋骨",
+          "description": "闭孔及髂骨翼为独立可编辑拓扑，髋臼及骨盆比例待兽医审校。"
+        },
+        {
+          "id": "canine-skeleton-humerus_r",
+          "node": "humerus_r",
+          "label": "右肱骨",
+          "description": "右肱骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-radius_r",
+          "node": "radius_r",
+          "label": "右桡骨",
+          "description": "右桡骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-metacarpus_r",
+          "node": "metacarpus_r",
+          "label": "右掌部主要骨",
+          "description": "右掌部主要骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-ulna_r",
+          "node": "ulna_r",
+          "label": "右尺骨",
+          "description": "右尺骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-fore_joint_r_0_0",
+          "node": "fore_joint_r_0_0",
+          "label": "右腕部第1列骨块 1",
+          "description": "腕部教学分区骨块，排列和亚骨名称待兽医审校。"
+        },
+        {
+          "id": "canine-skeleton-fore_joint_r_0_1",
+          "node": "fore_joint_r_0_1",
+          "label": "右腕部第1列骨块 2",
+          "description": "腕部教学分区骨块，排列和亚骨名称待兽医审校。"
+        },
+        {
+          "id": "canine-skeleton-fore_joint_r_0_2",
+          "node": "fore_joint_r_0_2",
+          "label": "右腕部第1列骨块 3",
+          "description": "腕部教学分区骨块，排列和亚骨名称待兽医审校。"
+        },
+        {
+          "id": "canine-skeleton-fore_joint_r_1_0",
+          "node": "fore_joint_r_1_0",
+          "label": "右腕部第2列骨块 1",
+          "description": "腕部教学分区骨块，排列和亚骨名称待兽医审校。"
+        },
+        {
+          "id": "canine-skeleton-fore_joint_r_1_1",
+          "node": "fore_joint_r_1_1",
+          "label": "右腕部第2列骨块 2",
+          "description": "腕部教学分区骨块，排列和亚骨名称待兽医审校。"
+        },
+        {
+          "id": "canine-skeleton-fore_joint_r_1_2",
+          "node": "fore_joint_r_1_2",
+          "label": "右腕部第2列骨块 3",
+          "description": "腕部教学分区骨块，排列和亚骨名称待兽医审校。"
+        },
+        {
+          "id": "canine-skeleton-carpal_accessory_r",
+          "node": "carpal_accessory_r",
+          "label": "右副腕骨",
+          "description": "右副腕骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-fore_ray_r_1",
+          "node": "fore_ray_r_1",
+          "label": "右前足第一掌骨",
+          "description": "右前足第一掌骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-fore_digit_r_1_1",
+          "node": "fore_digit_r_1_1",
+          "label": "右前足第一趾第1趾骨",
+          "description": "右前足第一趾第1趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-fore_digit_r_1_2",
+          "node": "fore_digit_r_1_2",
+          "label": "右前足第一趾第2趾骨",
+          "description": "右前足第一趾第2趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-fore_ray_r_2",
+          "node": "fore_ray_r_2",
+          "label": "右前足第2掌骨",
+          "description": "右前足第2掌骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-fore_digit_r_2_1",
+          "node": "fore_digit_r_2_1",
+          "label": "右前足第2趾第1趾骨",
+          "description": "右前足第2趾第1趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-fore_digit_r_2_2",
+          "node": "fore_digit_r_2_2",
+          "label": "右前足第2趾第2趾骨",
+          "description": "右前足第2趾第2趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-fore_digit_r_2_3",
+          "node": "fore_digit_r_2_3",
+          "label": "右前足第2趾第3趾骨",
+          "description": "右前足第2趾第3趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-fore_ray_r_3",
+          "node": "fore_ray_r_3",
+          "label": "右前足第3掌骨",
+          "description": "右前足第3掌骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-fore_digit_r_3_1",
+          "node": "fore_digit_r_3_1",
+          "label": "右前足第3趾第1趾骨",
+          "description": "右前足第3趾第1趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-fore_digit_r_3_2",
+          "node": "fore_digit_r_3_2",
+          "label": "右前足第3趾第2趾骨",
+          "description": "右前足第3趾第2趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-fore_digit_r_3_3",
+          "node": "fore_digit_r_3_3",
+          "label": "右前足第3趾第3趾骨",
+          "description": "右前足第3趾第3趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-fore_ray_r_4",
+          "node": "fore_ray_r_4",
+          "label": "右前足第4掌骨",
+          "description": "右前足第4掌骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-fore_digit_r_4_1",
+          "node": "fore_digit_r_4_1",
+          "label": "右前足第4趾第1趾骨",
+          "description": "右前足第4趾第1趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-fore_digit_r_4_2",
+          "node": "fore_digit_r_4_2",
+          "label": "右前足第4趾第2趾骨",
+          "description": "右前足第4趾第2趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-fore_digit_r_4_3",
+          "node": "fore_digit_r_4_3",
+          "label": "右前足第4趾第3趾骨",
+          "description": "右前足第4趾第3趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-fore_ray_r_5",
+          "node": "fore_ray_r_5",
+          "label": "右前足第5掌骨",
+          "description": "右前足第5掌骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-fore_digit_r_5_1",
+          "node": "fore_digit_r_5_1",
+          "label": "右前足第5趾第1趾骨",
+          "description": "右前足第5趾第1趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-fore_digit_r_5_2",
+          "node": "fore_digit_r_5_2",
+          "label": "右前足第5趾第2趾骨",
+          "description": "右前足第5趾第2趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-fore_digit_r_5_3",
+          "node": "fore_digit_r_5_3",
+          "label": "右前足第5趾第3趾骨",
+          "description": "右前足第5趾第3趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-femur_r",
+          "node": "femur_r",
+          "label": "右股骨",
+          "description": "右股骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-tibia_r",
+          "node": "tibia_r",
+          "label": "右胫骨",
+          "description": "右胫骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-metatarsus_r",
+          "node": "metatarsus_r",
+          "label": "右跖部主要骨",
+          "description": "右跖部主要骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-fibula_r",
+          "node": "fibula_r",
+          "label": "右腓骨",
+          "description": "右腓骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-hind_joint_r_0_0",
+          "node": "hind_joint_r_0_0",
+          "label": "右跗部第1列骨块 1",
+          "description": "跗部教学分区骨块，排列和亚骨名称待兽医审校。"
+        },
+        {
+          "id": "canine-skeleton-hind_joint_r_0_1",
+          "node": "hind_joint_r_0_1",
+          "label": "右跗部第1列骨块 2",
+          "description": "跗部教学分区骨块，排列和亚骨名称待兽医审校。"
+        },
+        {
+          "id": "canine-skeleton-hind_joint_r_0_2",
+          "node": "hind_joint_r_0_2",
+          "label": "右跗部第1列骨块 3",
+          "description": "跗部教学分区骨块，排列和亚骨名称待兽医审校。"
+        },
+        {
+          "id": "canine-skeleton-hind_joint_r_1_0",
+          "node": "hind_joint_r_1_0",
+          "label": "右跗部第2列骨块 1",
+          "description": "跗部教学分区骨块，排列和亚骨名称待兽医审校。"
+        },
+        {
+          "id": "canine-skeleton-hind_joint_r_1_1",
+          "node": "hind_joint_r_1_1",
+          "label": "右跗部第2列骨块 2",
+          "description": "跗部教学分区骨块，排列和亚骨名称待兽医审校。"
+        },
+        {
+          "id": "canine-skeleton-hind_joint_r_1_2",
+          "node": "hind_joint_r_1_2",
+          "label": "右跗部第2列骨块 3",
+          "description": "跗部教学分区骨块，排列和亚骨名称待兽医审校。"
+        },
+        {
+          "id": "canine-skeleton-calcaneus_r",
+          "node": "calcaneus_r",
+          "label": "右跟骨",
+          "description": "右跟骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-patella_r",
+          "node": "patella_r",
+          "label": "右髌骨",
+          "description": "右髌骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-hind_ray_r_2",
+          "node": "hind_ray_r_2",
+          "label": "右后足第2跖骨",
+          "description": "右后足第2跖骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-hind_digit_r_2_1",
+          "node": "hind_digit_r_2_1",
+          "label": "右后足第2趾第1趾骨",
+          "description": "右后足第2趾第1趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-hind_digit_r_2_2",
+          "node": "hind_digit_r_2_2",
+          "label": "右后足第2趾第2趾骨",
+          "description": "右后足第2趾第2趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-hind_digit_r_2_3",
+          "node": "hind_digit_r_2_3",
+          "label": "右后足第2趾第3趾骨",
+          "description": "右后足第2趾第3趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-hind_ray_r_3",
+          "node": "hind_ray_r_3",
+          "label": "右后足第3跖骨",
+          "description": "右后足第3跖骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-hind_digit_r_3_1",
+          "node": "hind_digit_r_3_1",
+          "label": "右后足第3趾第1趾骨",
+          "description": "右后足第3趾第1趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-hind_digit_r_3_2",
+          "node": "hind_digit_r_3_2",
+          "label": "右后足第3趾第2趾骨",
+          "description": "右后足第3趾第2趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-hind_digit_r_3_3",
+          "node": "hind_digit_r_3_3",
+          "label": "右后足第3趾第3趾骨",
+          "description": "右后足第3趾第3趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-hind_ray_r_4",
+          "node": "hind_ray_r_4",
+          "label": "右后足第4跖骨",
+          "description": "右后足第4跖骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-hind_digit_r_4_1",
+          "node": "hind_digit_r_4_1",
+          "label": "右后足第4趾第1趾骨",
+          "description": "右后足第4趾第1趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-hind_digit_r_4_2",
+          "node": "hind_digit_r_4_2",
+          "label": "右后足第4趾第2趾骨",
+          "description": "右后足第4趾第2趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-hind_digit_r_4_3",
+          "node": "hind_digit_r_4_3",
+          "label": "右后足第4趾第3趾骨",
+          "description": "右后足第4趾第3趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-hind_ray_r_5",
+          "node": "hind_ray_r_5",
+          "label": "右后足第5跖骨",
+          "description": "右后足第5跖骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-hind_digit_r_5_1",
+          "node": "hind_digit_r_5_1",
+          "label": "右后足第5趾第1趾骨",
+          "description": "右后足第5趾第1趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-hind_digit_r_5_2",
+          "node": "hind_digit_r_5_2",
+          "label": "右后足第5趾第2趾骨",
+          "description": "右后足第5趾第2趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-skeleton-hind_digit_r_5_3",
+          "node": "hind_digit_r_5_3",
+          "label": "右后足第5趾第3趾骨",
+          "description": "右后足第5趾第3趾骨的定位示意。形态及边界待兽医专业审校。"
+        }
+      ],
+      "author": "项目自主建模",
+      "reviewed": false,
+      "source": "University of Minnesota College of Veterinary Medicine, Carnivore Dissection Labs",
+      "references": [
+        {
+          "title": "Geometric Morphometric Analysis of Scapula at Cats and Dogs",
+          "url": "https://doi.org/10.9775/kvfd.2024.31683"
+        },
+        {
+          "title": "University of Minnesota: Carnivore Anatomy Lab 4, Antebrachium and Manus",
+          "url": "https://vanat.ahc.umn.edu/carnLabs/Lab04/Lab04.html"
+        },
+        {
+          "title": "University of Minnesota: Carnivore Anatomy Lab 24, Orbit and Eyeball",
+          "url": "https://vanat.ahc.umn.edu/carnLabs/Lab24/Lab24.html"
+        },
+        {
+          "title": "World Small Animal Veterinary Association: Global Dental Guidelines",
+          "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/jsap.13132"
+        },
+        {
+          "title": "American Veterinary Dental College: Modified Triadan Tooth Numbering",
+          "url": "https://avdc.org/PDF/Triadan_Tooth_Numbering_System.pdf"
+        },
+        {
+          "title": "Comparative Anatomy of the Quadruped Skeleton: pelvis",
+          "url": "https://carta.anthropogeny.org/sites/default/files/file_fields/pubexchange/pubexchange/Quadruped_Skeleton_Manual.pdf"
+        },
+        {
+          "title": "British Small Animal Veterinary Association: Distal limbs – carpus/tarsus and distally",
+          "url": "https://www.bsavalibrary.com/content/chapter/10.22233/9781910443293.chap16"
+        }
+      ],
+      "scope": "待兽医专业审校 · 主要结构位置与形态示意",
+      "framing": [
+        [
+          -0.81,
+          0,
+          -0.17
+        ],
+        [
+          0.69,
+          0.86,
+          0.17
+        ]
+      ]
+    },
+    "muscles": {
+      "file": "/assets/anatomy/canine-muscles.glb",
+      "parts": [
+        {
+          "id": "canine-muscles-masseter_l",
+          "node": "masseter_l",
+          "label": "左咬肌",
+          "description": "左咬肌的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-muscles-brachiocephalicus_l",
+          "node": "brachiocephalicus_l",
+          "label": "左臂头肌",
+          "description": "左臂头肌的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-muscles-trapezius_l",
+          "node": "trapezius_l",
+          "label": "左斜方肌",
+          "description": "左斜方肌的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-muscles-latissimus_l",
+          "node": "latissimus_l",
+          "label": "左背阔肌",
+          "description": "左背阔肌的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-muscles-triceps_l",
+          "node": "triceps_l",
+          "label": "左肱三头肌",
+          "description": "左肱三头肌的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-muscles-pectoral_l",
+          "node": "pectoral_l",
+          "label": "左胸肌",
+          "description": "左胸肌的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-muscles-oblique_l",
+          "node": "oblique_l",
+          "label": "左腹外斜肌",
+          "description": "左腹外斜肌的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-muscles-gluteal_l",
+          "node": "gluteal_l",
+          "label": "左臀肌",
+          "description": "左臀肌的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-muscles-biceps_femoris_l",
+          "node": "biceps_femoris_l",
+          "label": "左股二头肌",
+          "description": "左股二头肌的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-muscles-quadriceps_l",
+          "node": "quadriceps_l",
+          "label": "左股四头肌",
+          "description": "左股四头肌的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-muscles-gastrocnemius_l",
+          "node": "gastrocnemius_l",
+          "label": "左腓肠肌",
+          "description": "左腓肠肌的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-muscles-infraspinatus_l",
+          "node": "infraspinatus_l",
+          "label": "左冈下肌",
+          "description": "左冈下肌的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-muscles-supraspinatus_l",
+          "node": "supraspinatus_l",
+          "label": "左冈上肌",
+          "description": "左冈上肌的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-muscles-biceps_brachii_l",
+          "node": "biceps_brachii_l",
+          "label": "左肱二头肌",
+          "description": "左肱二头肌的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-muscles-extensor_digitorum_l",
+          "node": "extensor_digitorum_l",
+          "label": "左趾总伸肌",
+          "description": "左趾总伸肌的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-muscles-tibialis_cranialis_l",
+          "node": "tibialis_cranialis_l",
+          "label": "左胫骨前肌",
+          "description": "左胫骨前肌的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-muscles-semitendinosus_l",
+          "node": "semitendinosus_l",
+          "label": "左半腱肌",
+          "description": "左半腱肌的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-muscles-semimembranosus_l",
+          "node": "semimembranosus_l",
+          "label": "左半膜肌",
+          "description": "左半膜肌的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-muscles-teres_major_l",
+          "node": "teres_major_l",
+          "label": "左大圆肌",
+          "description": "左大圆肌的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-muscles-calcaneal_tendon_l",
+          "node": "calcaneal_tendon_l",
+          "label": "左跟总腱",
+          "description": "左跟总腱的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-muscles-digital_extensor_tendon_l",
+          "node": "digital_extensor_tendon_l",
+          "label": "左趾伸肌腱",
+          "description": "左趾伸肌腱的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-muscles-masseter_r",
+          "node": "masseter_r",
+          "label": "右咬肌",
+          "description": "右咬肌的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-muscles-brachiocephalicus_r",
+          "node": "brachiocephalicus_r",
+          "label": "右臂头肌",
+          "description": "右臂头肌的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-muscles-trapezius_r",
+          "node": "trapezius_r",
+          "label": "右斜方肌",
+          "description": "右斜方肌的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-muscles-latissimus_r",
+          "node": "latissimus_r",
+          "label": "右背阔肌",
+          "description": "右背阔肌的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-muscles-triceps_r",
+          "node": "triceps_r",
+          "label": "右肱三头肌",
+          "description": "右肱三头肌的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-muscles-pectoral_r",
+          "node": "pectoral_r",
+          "label": "右胸肌",
+          "description": "右胸肌的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-muscles-oblique_r",
+          "node": "oblique_r",
+          "label": "右腹外斜肌",
+          "description": "右腹外斜肌的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-muscles-gluteal_r",
+          "node": "gluteal_r",
+          "label": "右臀肌",
+          "description": "右臀肌的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-muscles-biceps_femoris_r",
+          "node": "biceps_femoris_r",
+          "label": "右股二头肌",
+          "description": "右股二头肌的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-muscles-quadriceps_r",
+          "node": "quadriceps_r",
+          "label": "右股四头肌",
+          "description": "右股四头肌的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-muscles-gastrocnemius_r",
+          "node": "gastrocnemius_r",
+          "label": "右腓肠肌",
+          "description": "右腓肠肌的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-muscles-infraspinatus_r",
+          "node": "infraspinatus_r",
+          "label": "右冈下肌",
+          "description": "右冈下肌的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-muscles-supraspinatus_r",
+          "node": "supraspinatus_r",
+          "label": "右冈上肌",
+          "description": "右冈上肌的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-muscles-biceps_brachii_r",
+          "node": "biceps_brachii_r",
+          "label": "右肱二头肌",
+          "description": "右肱二头肌的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-muscles-extensor_digitorum_r",
+          "node": "extensor_digitorum_r",
+          "label": "右趾总伸肌",
+          "description": "右趾总伸肌的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-muscles-tibialis_cranialis_r",
+          "node": "tibialis_cranialis_r",
+          "label": "右胫骨前肌",
+          "description": "右胫骨前肌的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-muscles-semitendinosus_r",
+          "node": "semitendinosus_r",
+          "label": "右半腱肌",
+          "description": "右半腱肌的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-muscles-semimembranosus_r",
+          "node": "semimembranosus_r",
+          "label": "右半膜肌",
+          "description": "右半膜肌的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-muscles-teres_major_r",
+          "node": "teres_major_r",
+          "label": "右大圆肌",
+          "description": "右大圆肌的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-muscles-calcaneal_tendon_r",
+          "node": "calcaneal_tendon_r",
+          "label": "右跟总腱",
+          "description": "右跟总腱的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-muscles-digital_extensor_tendon_r",
+          "node": "digital_extensor_tendon_r",
+          "label": "右趾伸肌腱",
+          "description": "右趾伸肌腱的定位示意。形态及边界待兽医专业审校。"
+        }
+      ],
+      "author": "项目自主建模",
+      "reviewed": false,
+      "source": "University of Minnesota College of Veterinary Medicine, Carnivore Dissection Labs",
+      "scope": "待兽医专业审校 · 主要结构位置与形态示意",
+      "framing": [
+        [
+          -0.81,
+          0,
+          -0.17
+        ],
+        [
+          0.69,
+          0.86,
+          0.17
+        ]
+      ]
+    },
+    "visceral": {
+      "file": "/assets/anatomy/canine-visceral.glb",
+      "parts": [
+        {
+          "id": "canine-visceral-trachea",
+          "node": "trachea",
+          "label": "气管",
+          "description": "气管的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-visceral-lung_l",
+          "node": "lung_l",
+          "label": "左肺",
+          "description": "左肺的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-visceral-lung_r",
+          "node": "lung_r",
+          "label": "右肺",
+          "description": "右肺的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-visceral-heart",
+          "node": "heart",
+          "label": "心脏",
+          "description": "心脏的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-visceral-liver_l",
+          "node": "liver_l",
+          "label": "肝左侧叶群",
+          "description": "肝左侧叶群的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-visceral-liver_r",
+          "node": "liver_r",
+          "label": "肝右侧叶群",
+          "description": "肝右侧叶群的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-visceral-stomach",
+          "node": "stomach",
+          "label": "胃",
+          "description": "胃的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-visceral-spleen",
+          "node": "spleen",
+          "label": "脾",
+          "description": "脾的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-visceral-small_intestine",
+          "node": "small_intestine",
+          "label": "小肠袢",
+          "description": "小肠袢的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-visceral-large_intestine",
+          "node": "large_intestine",
+          "label": "结肠与直肠",
+          "description": "结肠与直肠的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-visceral-kidney_l",
+          "node": "kidney_l",
+          "label": "左肾",
+          "description": "左肾的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-visceral-kidney_r",
+          "node": "kidney_r",
+          "label": "右肾",
+          "description": "右肾的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-visceral-diaphragm",
+          "node": "diaphragm",
+          "label": "膈肌",
+          "description": "膈肌的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-visceral-esophagus",
+          "node": "esophagus",
+          "label": "食管",
+          "description": "食管的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-visceral-aortic_arch",
+          "node": "aortic_arch",
+          "label": "主动脉弓",
+          "description": "主动脉弓的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-visceral-ureter_l",
+          "node": "ureter_l",
+          "label": "左输尿管",
+          "description": "左输尿管的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-visceral-ureter_r",
+          "node": "ureter_r",
+          "label": "右输尿管",
+          "description": "右输尿管的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-visceral-bladder",
+          "node": "bladder",
+          "label": "膀胱",
+          "description": "膀胱的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-visceral-main_bronchus_l",
+          "node": "main_bronchus_l",
+          "label": "左主支气管",
+          "description": "左主支气管的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-visceral-main_bronchus_r",
+          "node": "main_bronchus_r",
+          "label": "右主支气管",
+          "description": "右主支气管的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "canine-visceral-pulmonary_trunk",
+          "node": "pulmonary_trunk",
+          "label": "肺动脉干",
+          "description": "肺动脉干的定位示意。形态及边界待兽医专业审校。"
+        }
+      ],
+      "author": "项目自主建模",
+      "reviewed": false,
+      "source": "University of Minnesota College of Veterinary Medicine, Carnivore Dissection Labs",
+      "scope": "待兽医专业审校 · 主要结构位置与形态示意",
+      "framing": [
+        [
+          -0.81,
+          0,
+          -0.17
+        ],
+        [
+          0.69,
+          0.86,
+          0.17
+        ]
+      ]
+    }
+  },
+  "feline": {
+    "skin": {
+      "file": "/assets/anatomy/feline-skin.glb",
+      "parts": [
+        {
+          "id": "feline-skin-body",
+          "node": "body",
+          "label": "躯干与颈部",
+          "description": "躯干与颈部的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skin-head",
+          "node": "head",
+          "label": "头部与吻部",
+          "description": "头颈交界共边，保留可单独选取的头部与吻部。犬猫采用不同吻长及颊部轮廓，待兽医审校。"
+        },
+        {
+          "id": "feline-skin-nose",
+          "node": "nose",
+          "label": "鼻镜",
+          "description": "鼻镜的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skin-tail",
+          "node": "tail",
+          "label": "尾部",
+          "description": "尾部的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skin-fore_l",
+          "node": "fore_l",
+          "label": "左前肢与足",
+          "description": "左前肢与足的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skin-fore_main_pad_l",
+          "node": "fore_main_pad_l",
+          "label": "左前足中央肉垫",
+          "description": "左前足中央肉垫的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skin-fore_toe_l_2",
+          "node": "fore_toe_l_2",
+          "label": "左前足第2趾外形",
+          "description": "左前足第2趾外形的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skin-fore_pad_l_2",
+          "node": "fore_pad_l_2",
+          "label": "左前足第2趾垫",
+          "description": "左前足第2趾垫的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skin-fore_toe_l_3",
+          "node": "fore_toe_l_3",
+          "label": "左前足第3趾外形",
+          "description": "左前足第3趾外形的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skin-fore_pad_l_3",
+          "node": "fore_pad_l_3",
+          "label": "左前足第3趾垫",
+          "description": "左前足第3趾垫的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skin-fore_toe_l_4",
+          "node": "fore_toe_l_4",
+          "label": "左前足第4趾外形",
+          "description": "左前足第4趾外形的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skin-fore_pad_l_4",
+          "node": "fore_pad_l_4",
+          "label": "左前足第4趾垫",
+          "description": "左前足第4趾垫的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skin-fore_toe_l_5",
+          "node": "fore_toe_l_5",
+          "label": "左前足第5趾外形",
+          "description": "左前足第5趾外形的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skin-fore_pad_l_5",
+          "node": "fore_pad_l_5",
+          "label": "左前足第5趾垫",
+          "description": "左前足第5趾垫的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skin-hind_l",
+          "node": "hind_l",
+          "label": "左后肢与足",
+          "description": "左后肢与足的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skin-hind_main_pad_l",
+          "node": "hind_main_pad_l",
+          "label": "左后足中央肉垫",
+          "description": "左后足中央肉垫的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skin-hind_toe_l_2",
+          "node": "hind_toe_l_2",
+          "label": "左后足第2趾外形",
+          "description": "左后足第2趾外形的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skin-hind_pad_l_2",
+          "node": "hind_pad_l_2",
+          "label": "左后足第2趾垫",
+          "description": "左后足第2趾垫的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skin-hind_toe_l_3",
+          "node": "hind_toe_l_3",
+          "label": "左后足第3趾外形",
+          "description": "左后足第3趾外形的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skin-hind_pad_l_3",
+          "node": "hind_pad_l_3",
+          "label": "左后足第3趾垫",
+          "description": "左后足第3趾垫的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skin-hind_toe_l_4",
+          "node": "hind_toe_l_4",
+          "label": "左后足第4趾外形",
+          "description": "左后足第4趾外形的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skin-hind_pad_l_4",
+          "node": "hind_pad_l_4",
+          "label": "左后足第4趾垫",
+          "description": "左后足第4趾垫的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skin-hind_toe_l_5",
+          "node": "hind_toe_l_5",
+          "label": "左后足第5趾外形",
+          "description": "左后足第5趾外形的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skin-hind_pad_l_5",
+          "node": "hind_pad_l_5",
+          "label": "左后足第5趾垫",
+          "description": "左后足第5趾垫的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skin-pinna_l",
+          "node": "pinna_l",
+          "label": "左耳廓",
+          "description": "左耳廓的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skin-pinna_inner_l",
+          "node": "pinna_inner_l",
+          "label": "左耳廓内面",
+          "description": "左耳廓内面的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skin-eye_l",
+          "node": "eye_l",
+          "label": "左眼部",
+          "description": "左眼部的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skin-pupil_l",
+          "node": "pupil_l",
+          "label": "左瞳孔",
+          "description": "左瞳孔的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skin-fore_r",
+          "node": "fore_r",
+          "label": "右前肢与足",
+          "description": "右前肢与足的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skin-fore_main_pad_r",
+          "node": "fore_main_pad_r",
+          "label": "右前足中央肉垫",
+          "description": "右前足中央肉垫的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skin-fore_toe_r_2",
+          "node": "fore_toe_r_2",
+          "label": "右前足第2趾外形",
+          "description": "右前足第2趾外形的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skin-fore_pad_r_2",
+          "node": "fore_pad_r_2",
+          "label": "右前足第2趾垫",
+          "description": "右前足第2趾垫的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skin-fore_toe_r_3",
+          "node": "fore_toe_r_3",
+          "label": "右前足第3趾外形",
+          "description": "右前足第3趾外形的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skin-fore_pad_r_3",
+          "node": "fore_pad_r_3",
+          "label": "右前足第3趾垫",
+          "description": "右前足第3趾垫的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skin-fore_toe_r_4",
+          "node": "fore_toe_r_4",
+          "label": "右前足第4趾外形",
+          "description": "右前足第4趾外形的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skin-fore_pad_r_4",
+          "node": "fore_pad_r_4",
+          "label": "右前足第4趾垫",
+          "description": "右前足第4趾垫的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skin-fore_toe_r_5",
+          "node": "fore_toe_r_5",
+          "label": "右前足第5趾外形",
+          "description": "右前足第5趾外形的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skin-fore_pad_r_5",
+          "node": "fore_pad_r_5",
+          "label": "右前足第5趾垫",
+          "description": "右前足第5趾垫的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skin-hind_r",
+          "node": "hind_r",
+          "label": "右后肢与足",
+          "description": "右后肢与足的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skin-hind_main_pad_r",
+          "node": "hind_main_pad_r",
+          "label": "右后足中央肉垫",
+          "description": "右后足中央肉垫的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skin-hind_toe_r_2",
+          "node": "hind_toe_r_2",
+          "label": "右后足第2趾外形",
+          "description": "右后足第2趾外形的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skin-hind_pad_r_2",
+          "node": "hind_pad_r_2",
+          "label": "右后足第2趾垫",
+          "description": "右后足第2趾垫的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skin-hind_toe_r_3",
+          "node": "hind_toe_r_3",
+          "label": "右后足第3趾外形",
+          "description": "右后足第3趾外形的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skin-hind_pad_r_3",
+          "node": "hind_pad_r_3",
+          "label": "右后足第3趾垫",
+          "description": "右后足第3趾垫的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skin-hind_toe_r_4",
+          "node": "hind_toe_r_4",
+          "label": "右后足第4趾外形",
+          "description": "右后足第4趾外形的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skin-hind_pad_r_4",
+          "node": "hind_pad_r_4",
+          "label": "右后足第4趾垫",
+          "description": "右后足第4趾垫的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skin-hind_toe_r_5",
+          "node": "hind_toe_r_5",
+          "label": "右后足第5趾外形",
+          "description": "右后足第5趾外形的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skin-hind_pad_r_5",
+          "node": "hind_pad_r_5",
+          "label": "右后足第5趾垫",
+          "description": "右后足第5趾垫的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skin-pinna_r",
+          "node": "pinna_r",
+          "label": "右耳廓",
+          "description": "右耳廓的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skin-pinna_inner_r",
+          "node": "pinna_inner_r",
+          "label": "右耳廓内面",
+          "description": "右耳廓内面的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skin-eye_r",
+          "node": "eye_r",
+          "label": "右眼部",
+          "description": "右眼部的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skin-pupil_r",
+          "node": "pupil_r",
+          "label": "右瞳孔",
+          "description": "右瞳孔的定位示意。形态及边界待兽医专业审校。"
+        }
+      ],
+      "author": "项目自主建模",
+      "reviewed": false,
+      "source": "University of Minnesota College of Veterinary Medicine, Carnivore Dissection Labs",
+      "references": [
+        {
+          "title": "University of Minnesota: Carnivore Anatomy Lab 4, Antebrachium and Manus",
+          "url": "https://vanat.ahc.umn.edu/carnLabs/Lab04/Lab04.html"
+        },
+        {
+          "title": "University of Minnesota: Carnivore Anatomy Lab 24, Orbit and Eyeball",
+          "url": "https://vanat.ahc.umn.edu/carnLabs/Lab24/Lab24.html"
+        }
+      ],
+      "scope": "待兽医专业审校 · 主要结构位置与形态示意",
+      "framing": [
+        [
+          -0.5184000000000001,
+          0,
+          -0.10880000000000001
+        ],
+        [
+          0.4416,
+          0.5504,
+          0.10880000000000001
+        ]
+      ]
+    },
+    "skeleton": {
+      "file": "/assets/anatomy/feline-skeleton.glb",
+      "parts": [
+        {
+          "id": "feline-skeleton-cranium",
+          "node": "cranium",
+          "label": "颅骨与上颌",
+          "description": "犬猫分别使用短吻和长吻的颅顶、鼻梁及上颌轮廓。眼眶和鼻腔深层空间待兽医审校。"
+        },
+        {
+          "id": "feline-skeleton-cervical_01",
+          "node": "cervical_01",
+          "label": "颈椎1",
+          "description": "环状寰椎及椎管示意。"
+        },
+        {
+          "id": "feline-skeleton-cervical_02",
+          "node": "cervical_02",
+          "label": "颈椎2",
+          "description": "枢椎齿突、背侧棘突及椎管示意。"
+        },
+        {
+          "id": "feline-skeleton-cervical_03",
+          "node": "cervical_03",
+          "label": "颈椎3",
+          "description": "椎管与棘突形态示意，待兽医审校。"
+        },
+        {
+          "id": "feline-skeleton-cervical_04",
+          "node": "cervical_04",
+          "label": "颈椎4",
+          "description": "椎管与棘突形态示意，待兽医审校。"
+        },
+        {
+          "id": "feline-skeleton-cervical_05",
+          "node": "cervical_05",
+          "label": "颈椎5",
+          "description": "椎管与棘突形态示意，待兽医审校。"
+        },
+        {
+          "id": "feline-skeleton-cervical_06",
+          "node": "cervical_06",
+          "label": "颈椎6",
+          "description": "椎管与棘突形态示意，待兽医审校。"
+        },
+        {
+          "id": "feline-skeleton-cervical_07",
+          "node": "cervical_07",
+          "label": "颈椎7",
+          "description": "椎管与棘突形态示意，待兽医审校。"
+        },
+        {
+          "id": "feline-skeleton-thoracic_01",
+          "node": "thoracic_01",
+          "label": "胸椎1",
+          "description": "椎管与棘突形态示意，待兽医审校。"
+        },
+        {
+          "id": "feline-skeleton-thoracic_02",
+          "node": "thoracic_02",
+          "label": "胸椎2",
+          "description": "椎管与棘突形态示意，待兽医审校。"
+        },
+        {
+          "id": "feline-skeleton-thoracic_03",
+          "node": "thoracic_03",
+          "label": "胸椎3",
+          "description": "椎管与棘突形态示意，待兽医审校。"
+        },
+        {
+          "id": "feline-skeleton-thoracic_04",
+          "node": "thoracic_04",
+          "label": "胸椎4",
+          "description": "椎管与棘突形态示意，待兽医审校。"
+        },
+        {
+          "id": "feline-skeleton-thoracic_05",
+          "node": "thoracic_05",
+          "label": "胸椎5",
+          "description": "椎管与棘突形态示意，待兽医审校。"
+        },
+        {
+          "id": "feline-skeleton-thoracic_06",
+          "node": "thoracic_06",
+          "label": "胸椎6",
+          "description": "椎管与棘突形态示意，待兽医审校。"
+        },
+        {
+          "id": "feline-skeleton-thoracic_07",
+          "node": "thoracic_07",
+          "label": "胸椎7",
+          "description": "椎管与棘突形态示意，待兽医审校。"
+        },
+        {
+          "id": "feline-skeleton-thoracic_08",
+          "node": "thoracic_08",
+          "label": "胸椎8",
+          "description": "椎管与棘突形态示意，待兽医审校。"
+        },
+        {
+          "id": "feline-skeleton-thoracic_09",
+          "node": "thoracic_09",
+          "label": "胸椎9",
+          "description": "椎管与棘突形态示意，待兽医审校。"
+        },
+        {
+          "id": "feline-skeleton-thoracic_10",
+          "node": "thoracic_10",
+          "label": "胸椎10",
+          "description": "椎管与棘突形态示意，待兽医审校。"
+        },
+        {
+          "id": "feline-skeleton-thoracic_11",
+          "node": "thoracic_11",
+          "label": "胸椎11",
+          "description": "椎管与棘突形态示意，待兽医审校。"
+        },
+        {
+          "id": "feline-skeleton-thoracic_12",
+          "node": "thoracic_12",
+          "label": "胸椎12",
+          "description": "椎管与棘突形态示意，待兽医审校。"
+        },
+        {
+          "id": "feline-skeleton-thoracic_13",
+          "node": "thoracic_13",
+          "label": "胸椎13",
+          "description": "椎管与棘突形态示意，待兽医审校。"
+        },
+        {
+          "id": "feline-skeleton-lumbar_01",
+          "node": "lumbar_01",
+          "label": "腰椎1",
+          "description": "椎管与棘突形态示意，待兽医审校。"
+        },
+        {
+          "id": "feline-skeleton-lumbar_02",
+          "node": "lumbar_02",
+          "label": "腰椎2",
+          "description": "椎管与棘突形态示意，待兽医审校。"
+        },
+        {
+          "id": "feline-skeleton-lumbar_03",
+          "node": "lumbar_03",
+          "label": "腰椎3",
+          "description": "椎管与棘突形态示意，待兽医审校。"
+        },
+        {
+          "id": "feline-skeleton-lumbar_04",
+          "node": "lumbar_04",
+          "label": "腰椎4",
+          "description": "椎管与棘突形态示意，待兽医审校。"
+        },
+        {
+          "id": "feline-skeleton-lumbar_05",
+          "node": "lumbar_05",
+          "label": "腰椎5",
+          "description": "椎管与棘突形态示意，待兽医审校。"
+        },
+        {
+          "id": "feline-skeleton-lumbar_06",
+          "node": "lumbar_06",
+          "label": "腰椎6",
+          "description": "椎管与棘突形态示意，待兽医审校。"
+        },
+        {
+          "id": "feline-skeleton-lumbar_07",
+          "node": "lumbar_07",
+          "label": "腰椎7",
+          "description": "椎管与棘突形态示意，待兽医审校。"
+        },
+        {
+          "id": "feline-skeleton-sacral_01",
+          "node": "sacral_01",
+          "label": "骶骨",
+          "description": "椎管与棘突形态示意，待兽医审校。"
+        },
+        {
+          "id": "feline-skeleton-caudal_01",
+          "node": "caudal_01",
+          "label": "尾椎1",
+          "description": "尾椎1的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-caudal_02",
+          "node": "caudal_02",
+          "label": "尾椎2",
+          "description": "尾椎2的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-caudal_03",
+          "node": "caudal_03",
+          "label": "尾椎3",
+          "description": "尾椎3的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-caudal_04",
+          "node": "caudal_04",
+          "label": "尾椎4",
+          "description": "尾椎4的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-caudal_05",
+          "node": "caudal_05",
+          "label": "尾椎5",
+          "description": "尾椎5的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-caudal_06",
+          "node": "caudal_06",
+          "label": "尾椎6",
+          "description": "尾椎6的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-caudal_07",
+          "node": "caudal_07",
+          "label": "尾椎7",
+          "description": "尾椎7的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-caudal_08",
+          "node": "caudal_08",
+          "label": "尾椎8",
+          "description": "尾椎8的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-caudal_09",
+          "node": "caudal_09",
+          "label": "尾椎9",
+          "description": "尾椎9的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-caudal_10",
+          "node": "caudal_10",
+          "label": "尾椎10",
+          "description": "尾椎10的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-caudal_11",
+          "node": "caudal_11",
+          "label": "尾椎11",
+          "description": "尾椎11的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-caudal_12",
+          "node": "caudal_12",
+          "label": "尾椎12",
+          "description": "尾椎12的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-caudal_13",
+          "node": "caudal_13",
+          "label": "尾椎13",
+          "description": "尾椎13的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-caudal_14",
+          "node": "caudal_14",
+          "label": "尾椎14",
+          "description": "尾椎14的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-caudal_15",
+          "node": "caudal_15",
+          "label": "尾椎15",
+          "description": "尾椎15的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-caudal_16",
+          "node": "caudal_16",
+          "label": "尾椎16",
+          "description": "尾椎16的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-caudal_17",
+          "node": "caudal_17",
+          "label": "尾椎17",
+          "description": "尾椎17的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-sternum",
+          "node": "sternum",
+          "label": "胸骨",
+          "description": "胸骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-mandible_l",
+          "node": "mandible_l",
+          "label": "左下颌骨",
+          "description": "下颌支、下颌角、下颌体及与颞下颌关节衔接的髁突示意，待兽医审校。"
+        },
+        {
+          "id": "feline-skeleton-tooth_upper_incisor_l_1",
+          "node": "tooth_upper_incisor_l_1",
+          "label": "左上颌第1切齿",
+          "description": "改良 Triadan 恒牙编号 201。比例和咬合形态待兽医审校。"
+        },
+        {
+          "id": "feline-skeleton-tooth_upper_incisor_l_2",
+          "node": "tooth_upper_incisor_l_2",
+          "label": "左上颌第2切齿",
+          "description": "改良 Triadan 恒牙编号 202。比例和咬合形态待兽医审校。"
+        },
+        {
+          "id": "feline-skeleton-tooth_upper_incisor_l_3",
+          "node": "tooth_upper_incisor_l_3",
+          "label": "左上颌第3切齿",
+          "description": "改良 Triadan 恒牙编号 203。比例和咬合形态待兽医审校。"
+        },
+        {
+          "id": "feline-skeleton-tooth_upper_canine_l_1",
+          "node": "tooth_upper_canine_l_1",
+          "label": "左上颌第1犬齿",
+          "description": "改良 Triadan 恒牙编号 204。比例和咬合形态待兽医审校。"
+        },
+        {
+          "id": "feline-skeleton-tooth_upper_premolar_l_1",
+          "node": "tooth_upper_premolar_l_1",
+          "label": "左上颌第1前臼齿",
+          "description": "改良 Triadan 恒牙编号 206。解剖命名为 P2，列表名称沿用从前向后计数。比例和咬合形态待兽医审校。"
+        },
+        {
+          "id": "feline-skeleton-tooth_upper_premolar_l_2",
+          "node": "tooth_upper_premolar_l_2",
+          "label": "左上颌第2前臼齿",
+          "description": "改良 Triadan 恒牙编号 207。解剖命名为 P3，列表名称沿用从前向后计数。比例和咬合形态待兽医审校。"
+        },
+        {
+          "id": "feline-skeleton-tooth_upper_premolar_l_3",
+          "node": "tooth_upper_premolar_l_3",
+          "label": "左上颌第3前臼齿",
+          "description": "改良 Triadan 恒牙编号 208。解剖命名为 P4，列表名称沿用从前向后计数。裂齿，显示剪切齿冠及典型多根布局。比例和咬合形态待兽医审校。"
+        },
+        {
+          "id": "feline-skeleton-tooth_upper_molar_l_1",
+          "node": "tooth_upper_molar_l_1",
+          "label": "左上颌第1臼齿",
+          "description": "改良 Triadan 恒牙编号 209。比例和咬合形态待兽医审校。"
+        },
+        {
+          "id": "feline-skeleton-tooth_lower_incisor_l_1",
+          "node": "tooth_lower_incisor_l_1",
+          "label": "左下颌第1切齿",
+          "description": "改良 Triadan 恒牙编号 301。比例和咬合形态待兽医审校。"
+        },
+        {
+          "id": "feline-skeleton-tooth_lower_incisor_l_2",
+          "node": "tooth_lower_incisor_l_2",
+          "label": "左下颌第2切齿",
+          "description": "改良 Triadan 恒牙编号 302。比例和咬合形态待兽医审校。"
+        },
+        {
+          "id": "feline-skeleton-tooth_lower_incisor_l_3",
+          "node": "tooth_lower_incisor_l_3",
+          "label": "左下颌第3切齿",
+          "description": "改良 Triadan 恒牙编号 303。比例和咬合形态待兽医审校。"
+        },
+        {
+          "id": "feline-skeleton-tooth_lower_canine_l_1",
+          "node": "tooth_lower_canine_l_1",
+          "label": "左下颌第1犬齿",
+          "description": "改良 Triadan 恒牙编号 304。比例和咬合形态待兽医审校。"
+        },
+        {
+          "id": "feline-skeleton-tooth_lower_premolar_l_1",
+          "node": "tooth_lower_premolar_l_1",
+          "label": "左下颌第1前臼齿",
+          "description": "改良 Triadan 恒牙编号 307。解剖命名为 P3，列表名称沿用从前向后计数。比例和咬合形态待兽医审校。"
+        },
+        {
+          "id": "feline-skeleton-tooth_lower_premolar_l_2",
+          "node": "tooth_lower_premolar_l_2",
+          "label": "左下颌第2前臼齿",
+          "description": "改良 Triadan 恒牙编号 308。解剖命名为 P4，列表名称沿用从前向后计数。比例和咬合形态待兽医审校。"
+        },
+        {
+          "id": "feline-skeleton-tooth_lower_molar_l_1",
+          "node": "tooth_lower_molar_l_1",
+          "label": "左下颌第1臼齿",
+          "description": "改良 Triadan 恒牙编号 309。裂齿，显示剪切齿冠及典型多根布局。比例和咬合形态待兽医审校。"
+        },
+        {
+          "id": "feline-skeleton-rib_l_01",
+          "node": "rib_l_01",
+          "label": "左第1肋骨",
+          "description": "左第1肋骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-rib_l_02",
+          "node": "rib_l_02",
+          "label": "左第2肋骨",
+          "description": "左第2肋骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-rib_l_03",
+          "node": "rib_l_03",
+          "label": "左第3肋骨",
+          "description": "左第3肋骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-rib_l_04",
+          "node": "rib_l_04",
+          "label": "左第4肋骨",
+          "description": "左第4肋骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-rib_l_05",
+          "node": "rib_l_05",
+          "label": "左第5肋骨",
+          "description": "左第5肋骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-rib_l_06",
+          "node": "rib_l_06",
+          "label": "左第6肋骨",
+          "description": "左第6肋骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-rib_l_07",
+          "node": "rib_l_07",
+          "label": "左第7肋骨",
+          "description": "左第7肋骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-rib_l_08",
+          "node": "rib_l_08",
+          "label": "左第8肋骨",
+          "description": "左第8肋骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-rib_l_09",
+          "node": "rib_l_09",
+          "label": "左第9肋骨",
+          "description": "左第9肋骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-rib_l_10",
+          "node": "rib_l_10",
+          "label": "左第10肋骨",
+          "description": "左第10肋骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-rib_l_11",
+          "node": "rib_l_11",
+          "label": "左第11肋骨",
+          "description": "左第11肋骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-rib_l_12",
+          "node": "rib_l_12",
+          "label": "左第12肋骨",
+          "description": "左第12肋骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-rib_l_13",
+          "node": "rib_l_13",
+          "label": "左第13肋骨",
+          "description": "左第13肋骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-scapula_l",
+          "node": "scapula_l",
+          "label": "左肩胛骨",
+          "description": "近似显示肩胛骨板、冈上窝、冈下窝、肩峰与向尾侧延伸的肩峰上突近似轮廓。肩胛盂与肱骨头相邻，具体个体比例、关节面和骨性标志仍待兽医审校。"
+        },
+        {
+          "id": "feline-skeleton-pelvis_l",
+          "node": "pelvis_l",
+          "label": "左髋骨",
+          "description": "闭孔及髂骨翼为独立可编辑拓扑，髋臼及骨盆比例待兽医审校。"
+        },
+        {
+          "id": "feline-skeleton-clavicle_l",
+          "node": "clavicle_l",
+          "label": "左小锁骨",
+          "description": "左小锁骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-humerus_l",
+          "node": "humerus_l",
+          "label": "左肱骨",
+          "description": "左肱骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-radius_l",
+          "node": "radius_l",
+          "label": "左桡骨",
+          "description": "左桡骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-metacarpus_l",
+          "node": "metacarpus_l",
+          "label": "左掌部主要骨",
+          "description": "左掌部主要骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-ulna_l",
+          "node": "ulna_l",
+          "label": "左尺骨",
+          "description": "左尺骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-fore_joint_l_0_0",
+          "node": "fore_joint_l_0_0",
+          "label": "左腕部第1列骨块 1",
+          "description": "腕部教学分区骨块，排列和亚骨名称待兽医审校。"
+        },
+        {
+          "id": "feline-skeleton-fore_joint_l_0_1",
+          "node": "fore_joint_l_0_1",
+          "label": "左腕部第1列骨块 2",
+          "description": "腕部教学分区骨块，排列和亚骨名称待兽医审校。"
+        },
+        {
+          "id": "feline-skeleton-fore_joint_l_0_2",
+          "node": "fore_joint_l_0_2",
+          "label": "左腕部第1列骨块 3",
+          "description": "腕部教学分区骨块，排列和亚骨名称待兽医审校。"
+        },
+        {
+          "id": "feline-skeleton-fore_joint_l_1_0",
+          "node": "fore_joint_l_1_0",
+          "label": "左腕部第2列骨块 1",
+          "description": "腕部教学分区骨块，排列和亚骨名称待兽医审校。"
+        },
+        {
+          "id": "feline-skeleton-fore_joint_l_1_1",
+          "node": "fore_joint_l_1_1",
+          "label": "左腕部第2列骨块 2",
+          "description": "腕部教学分区骨块，排列和亚骨名称待兽医审校。"
+        },
+        {
+          "id": "feline-skeleton-fore_joint_l_1_2",
+          "node": "fore_joint_l_1_2",
+          "label": "左腕部第2列骨块 3",
+          "description": "腕部教学分区骨块，排列和亚骨名称待兽医审校。"
+        },
+        {
+          "id": "feline-skeleton-carpal_accessory_l",
+          "node": "carpal_accessory_l",
+          "label": "左副腕骨",
+          "description": "左副腕骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-fore_ray_l_1",
+          "node": "fore_ray_l_1",
+          "label": "左前足第一掌骨",
+          "description": "左前足第一掌骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-fore_digit_l_1_1",
+          "node": "fore_digit_l_1_1",
+          "label": "左前足第一趾第1趾骨",
+          "description": "左前足第一趾第1趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-fore_digit_l_1_2",
+          "node": "fore_digit_l_1_2",
+          "label": "左前足第一趾第2趾骨",
+          "description": "左前足第一趾第2趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-fore_ray_l_2",
+          "node": "fore_ray_l_2",
+          "label": "左前足第2掌骨",
+          "description": "左前足第2掌骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-fore_digit_l_2_1",
+          "node": "fore_digit_l_2_1",
+          "label": "左前足第2趾第1趾骨",
+          "description": "左前足第2趾第1趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-fore_digit_l_2_2",
+          "node": "fore_digit_l_2_2",
+          "label": "左前足第2趾第2趾骨",
+          "description": "左前足第2趾第2趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-fore_digit_l_2_3",
+          "node": "fore_digit_l_2_3",
+          "label": "左前足第2趾第3趾骨",
+          "description": "左前足第2趾第3趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-fore_ray_l_3",
+          "node": "fore_ray_l_3",
+          "label": "左前足第3掌骨",
+          "description": "左前足第3掌骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-fore_digit_l_3_1",
+          "node": "fore_digit_l_3_1",
+          "label": "左前足第3趾第1趾骨",
+          "description": "左前足第3趾第1趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-fore_digit_l_3_2",
+          "node": "fore_digit_l_3_2",
+          "label": "左前足第3趾第2趾骨",
+          "description": "左前足第3趾第2趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-fore_digit_l_3_3",
+          "node": "fore_digit_l_3_3",
+          "label": "左前足第3趾第3趾骨",
+          "description": "左前足第3趾第3趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-fore_ray_l_4",
+          "node": "fore_ray_l_4",
+          "label": "左前足第4掌骨",
+          "description": "左前足第4掌骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-fore_digit_l_4_1",
+          "node": "fore_digit_l_4_1",
+          "label": "左前足第4趾第1趾骨",
+          "description": "左前足第4趾第1趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-fore_digit_l_4_2",
+          "node": "fore_digit_l_4_2",
+          "label": "左前足第4趾第2趾骨",
+          "description": "左前足第4趾第2趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-fore_digit_l_4_3",
+          "node": "fore_digit_l_4_3",
+          "label": "左前足第4趾第3趾骨",
+          "description": "左前足第4趾第3趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-fore_ray_l_5",
+          "node": "fore_ray_l_5",
+          "label": "左前足第5掌骨",
+          "description": "左前足第5掌骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-fore_digit_l_5_1",
+          "node": "fore_digit_l_5_1",
+          "label": "左前足第5趾第1趾骨",
+          "description": "左前足第5趾第1趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-fore_digit_l_5_2",
+          "node": "fore_digit_l_5_2",
+          "label": "左前足第5趾第2趾骨",
+          "description": "左前足第5趾第2趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-fore_digit_l_5_3",
+          "node": "fore_digit_l_5_3",
+          "label": "左前足第5趾第3趾骨",
+          "description": "左前足第5趾第3趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-femur_l",
+          "node": "femur_l",
+          "label": "左股骨",
+          "description": "左股骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-tibia_l",
+          "node": "tibia_l",
+          "label": "左胫骨",
+          "description": "左胫骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-metatarsus_l",
+          "node": "metatarsus_l",
+          "label": "左跖部主要骨",
+          "description": "左跖部主要骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-fibula_l",
+          "node": "fibula_l",
+          "label": "左腓骨",
+          "description": "左腓骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-hind_joint_l_0_0",
+          "node": "hind_joint_l_0_0",
+          "label": "左跗部第1列骨块 1",
+          "description": "跗部教学分区骨块，排列和亚骨名称待兽医审校。"
+        },
+        {
+          "id": "feline-skeleton-hind_joint_l_0_1",
+          "node": "hind_joint_l_0_1",
+          "label": "左跗部第1列骨块 2",
+          "description": "跗部教学分区骨块，排列和亚骨名称待兽医审校。"
+        },
+        {
+          "id": "feline-skeleton-hind_joint_l_0_2",
+          "node": "hind_joint_l_0_2",
+          "label": "左跗部第1列骨块 3",
+          "description": "跗部教学分区骨块，排列和亚骨名称待兽医审校。"
+        },
+        {
+          "id": "feline-skeleton-hind_joint_l_1_0",
+          "node": "hind_joint_l_1_0",
+          "label": "左跗部第2列骨块 1",
+          "description": "跗部教学分区骨块，排列和亚骨名称待兽医审校。"
+        },
+        {
+          "id": "feline-skeleton-hind_joint_l_1_1",
+          "node": "hind_joint_l_1_1",
+          "label": "左跗部第2列骨块 2",
+          "description": "跗部教学分区骨块，排列和亚骨名称待兽医审校。"
+        },
+        {
+          "id": "feline-skeleton-hind_joint_l_1_2",
+          "node": "hind_joint_l_1_2",
+          "label": "左跗部第2列骨块 3",
+          "description": "跗部教学分区骨块，排列和亚骨名称待兽医审校。"
+        },
+        {
+          "id": "feline-skeleton-calcaneus_l",
+          "node": "calcaneus_l",
+          "label": "左跟骨",
+          "description": "左跟骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-patella_l",
+          "node": "patella_l",
+          "label": "左髌骨",
+          "description": "左髌骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-hind_ray_l_2",
+          "node": "hind_ray_l_2",
+          "label": "左后足第2跖骨",
+          "description": "左后足第2跖骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-hind_digit_l_2_1",
+          "node": "hind_digit_l_2_1",
+          "label": "左后足第2趾第1趾骨",
+          "description": "左后足第2趾第1趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-hind_digit_l_2_2",
+          "node": "hind_digit_l_2_2",
+          "label": "左后足第2趾第2趾骨",
+          "description": "左后足第2趾第2趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-hind_digit_l_2_3",
+          "node": "hind_digit_l_2_3",
+          "label": "左后足第2趾第3趾骨",
+          "description": "左后足第2趾第3趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-hind_ray_l_3",
+          "node": "hind_ray_l_3",
+          "label": "左后足第3跖骨",
+          "description": "左后足第3跖骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-hind_digit_l_3_1",
+          "node": "hind_digit_l_3_1",
+          "label": "左后足第3趾第1趾骨",
+          "description": "左后足第3趾第1趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-hind_digit_l_3_2",
+          "node": "hind_digit_l_3_2",
+          "label": "左后足第3趾第2趾骨",
+          "description": "左后足第3趾第2趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-hind_digit_l_3_3",
+          "node": "hind_digit_l_3_3",
+          "label": "左后足第3趾第3趾骨",
+          "description": "左后足第3趾第3趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-hind_ray_l_4",
+          "node": "hind_ray_l_4",
+          "label": "左后足第4跖骨",
+          "description": "左后足第4跖骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-hind_digit_l_4_1",
+          "node": "hind_digit_l_4_1",
+          "label": "左后足第4趾第1趾骨",
+          "description": "左后足第4趾第1趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-hind_digit_l_4_2",
+          "node": "hind_digit_l_4_2",
+          "label": "左后足第4趾第2趾骨",
+          "description": "左后足第4趾第2趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-hind_digit_l_4_3",
+          "node": "hind_digit_l_4_3",
+          "label": "左后足第4趾第3趾骨",
+          "description": "左后足第4趾第3趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-hind_ray_l_5",
+          "node": "hind_ray_l_5",
+          "label": "左后足第5跖骨",
+          "description": "左后足第5跖骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-hind_digit_l_5_1",
+          "node": "hind_digit_l_5_1",
+          "label": "左后足第5趾第1趾骨",
+          "description": "左后足第5趾第1趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-hind_digit_l_5_2",
+          "node": "hind_digit_l_5_2",
+          "label": "左后足第5趾第2趾骨",
+          "description": "左后足第5趾第2趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-hind_digit_l_5_3",
+          "node": "hind_digit_l_5_3",
+          "label": "左后足第5趾第3趾骨",
+          "description": "左后足第5趾第3趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-mandible_r",
+          "node": "mandible_r",
+          "label": "右下颌骨",
+          "description": "下颌支、下颌角、下颌体及与颞下颌关节衔接的髁突示意，待兽医审校。"
+        },
+        {
+          "id": "feline-skeleton-tooth_upper_incisor_r_1",
+          "node": "tooth_upper_incisor_r_1",
+          "label": "右上颌第1切齿",
+          "description": "改良 Triadan 恒牙编号 101。比例和咬合形态待兽医审校。"
+        },
+        {
+          "id": "feline-skeleton-tooth_upper_incisor_r_2",
+          "node": "tooth_upper_incisor_r_2",
+          "label": "右上颌第2切齿",
+          "description": "改良 Triadan 恒牙编号 102。比例和咬合形态待兽医审校。"
+        },
+        {
+          "id": "feline-skeleton-tooth_upper_incisor_r_3",
+          "node": "tooth_upper_incisor_r_3",
+          "label": "右上颌第3切齿",
+          "description": "改良 Triadan 恒牙编号 103。比例和咬合形态待兽医审校。"
+        },
+        {
+          "id": "feline-skeleton-tooth_upper_canine_r_1",
+          "node": "tooth_upper_canine_r_1",
+          "label": "右上颌第1犬齿",
+          "description": "改良 Triadan 恒牙编号 104。比例和咬合形态待兽医审校。"
+        },
+        {
+          "id": "feline-skeleton-tooth_upper_premolar_r_1",
+          "node": "tooth_upper_premolar_r_1",
+          "label": "右上颌第1前臼齿",
+          "description": "改良 Triadan 恒牙编号 106。解剖命名为 P2，列表名称沿用从前向后计数。比例和咬合形态待兽医审校。"
+        },
+        {
+          "id": "feline-skeleton-tooth_upper_premolar_r_2",
+          "node": "tooth_upper_premolar_r_2",
+          "label": "右上颌第2前臼齿",
+          "description": "改良 Triadan 恒牙编号 107。解剖命名为 P3，列表名称沿用从前向后计数。比例和咬合形态待兽医审校。"
+        },
+        {
+          "id": "feline-skeleton-tooth_upper_premolar_r_3",
+          "node": "tooth_upper_premolar_r_3",
+          "label": "右上颌第3前臼齿",
+          "description": "改良 Triadan 恒牙编号 108。解剖命名为 P4，列表名称沿用从前向后计数。裂齿，显示剪切齿冠及典型多根布局。比例和咬合形态待兽医审校。"
+        },
+        {
+          "id": "feline-skeleton-tooth_upper_molar_r_1",
+          "node": "tooth_upper_molar_r_1",
+          "label": "右上颌第1臼齿",
+          "description": "改良 Triadan 恒牙编号 109。比例和咬合形态待兽医审校。"
+        },
+        {
+          "id": "feline-skeleton-tooth_lower_incisor_r_1",
+          "node": "tooth_lower_incisor_r_1",
+          "label": "右下颌第1切齿",
+          "description": "改良 Triadan 恒牙编号 401。比例和咬合形态待兽医审校。"
+        },
+        {
+          "id": "feline-skeleton-tooth_lower_incisor_r_2",
+          "node": "tooth_lower_incisor_r_2",
+          "label": "右下颌第2切齿",
+          "description": "改良 Triadan 恒牙编号 402。比例和咬合形态待兽医审校。"
+        },
+        {
+          "id": "feline-skeleton-tooth_lower_incisor_r_3",
+          "node": "tooth_lower_incisor_r_3",
+          "label": "右下颌第3切齿",
+          "description": "改良 Triadan 恒牙编号 403。比例和咬合形态待兽医审校。"
+        },
+        {
+          "id": "feline-skeleton-tooth_lower_canine_r_1",
+          "node": "tooth_lower_canine_r_1",
+          "label": "右下颌第1犬齿",
+          "description": "改良 Triadan 恒牙编号 404。比例和咬合形态待兽医审校。"
+        },
+        {
+          "id": "feline-skeleton-tooth_lower_premolar_r_1",
+          "node": "tooth_lower_premolar_r_1",
+          "label": "右下颌第1前臼齿",
+          "description": "改良 Triadan 恒牙编号 407。解剖命名为 P3，列表名称沿用从前向后计数。比例和咬合形态待兽医审校。"
+        },
+        {
+          "id": "feline-skeleton-tooth_lower_premolar_r_2",
+          "node": "tooth_lower_premolar_r_2",
+          "label": "右下颌第2前臼齿",
+          "description": "改良 Triadan 恒牙编号 408。解剖命名为 P4，列表名称沿用从前向后计数。比例和咬合形态待兽医审校。"
+        },
+        {
+          "id": "feline-skeleton-tooth_lower_molar_r_1",
+          "node": "tooth_lower_molar_r_1",
+          "label": "右下颌第1臼齿",
+          "description": "改良 Triadan 恒牙编号 409。裂齿，显示剪切齿冠及典型多根布局。比例和咬合形态待兽医审校。"
+        },
+        {
+          "id": "feline-skeleton-rib_r_01",
+          "node": "rib_r_01",
+          "label": "右第1肋骨",
+          "description": "右第1肋骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-rib_r_02",
+          "node": "rib_r_02",
+          "label": "右第2肋骨",
+          "description": "右第2肋骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-rib_r_03",
+          "node": "rib_r_03",
+          "label": "右第3肋骨",
+          "description": "右第3肋骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-rib_r_04",
+          "node": "rib_r_04",
+          "label": "右第4肋骨",
+          "description": "右第4肋骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-rib_r_05",
+          "node": "rib_r_05",
+          "label": "右第5肋骨",
+          "description": "右第5肋骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-rib_r_06",
+          "node": "rib_r_06",
+          "label": "右第6肋骨",
+          "description": "右第6肋骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-rib_r_07",
+          "node": "rib_r_07",
+          "label": "右第7肋骨",
+          "description": "右第7肋骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-rib_r_08",
+          "node": "rib_r_08",
+          "label": "右第8肋骨",
+          "description": "右第8肋骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-rib_r_09",
+          "node": "rib_r_09",
+          "label": "右第9肋骨",
+          "description": "右第9肋骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-rib_r_10",
+          "node": "rib_r_10",
+          "label": "右第10肋骨",
+          "description": "右第10肋骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-rib_r_11",
+          "node": "rib_r_11",
+          "label": "右第11肋骨",
+          "description": "右第11肋骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-rib_r_12",
+          "node": "rib_r_12",
+          "label": "右第12肋骨",
+          "description": "右第12肋骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-rib_r_13",
+          "node": "rib_r_13",
+          "label": "右第13肋骨",
+          "description": "右第13肋骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-scapula_r",
+          "node": "scapula_r",
+          "label": "右肩胛骨",
+          "description": "近似显示肩胛骨板、冈上窝、冈下窝、肩峰与向尾侧延伸的肩峰上突近似轮廓。肩胛盂与肱骨头相邻，具体个体比例、关节面和骨性标志仍待兽医审校。"
+        },
+        {
+          "id": "feline-skeleton-pelvis_r",
+          "node": "pelvis_r",
+          "label": "右髋骨",
+          "description": "闭孔及髂骨翼为独立可编辑拓扑，髋臼及骨盆比例待兽医审校。"
+        },
+        {
+          "id": "feline-skeleton-clavicle_r",
+          "node": "clavicle_r",
+          "label": "右小锁骨",
+          "description": "右小锁骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-humerus_r",
+          "node": "humerus_r",
+          "label": "右肱骨",
+          "description": "右肱骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-radius_r",
+          "node": "radius_r",
+          "label": "右桡骨",
+          "description": "右桡骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-metacarpus_r",
+          "node": "metacarpus_r",
+          "label": "右掌部主要骨",
+          "description": "右掌部主要骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-ulna_r",
+          "node": "ulna_r",
+          "label": "右尺骨",
+          "description": "右尺骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-fore_joint_r_0_0",
+          "node": "fore_joint_r_0_0",
+          "label": "右腕部第1列骨块 1",
+          "description": "腕部教学分区骨块，排列和亚骨名称待兽医审校。"
+        },
+        {
+          "id": "feline-skeleton-fore_joint_r_0_1",
+          "node": "fore_joint_r_0_1",
+          "label": "右腕部第1列骨块 2",
+          "description": "腕部教学分区骨块，排列和亚骨名称待兽医审校。"
+        },
+        {
+          "id": "feline-skeleton-fore_joint_r_0_2",
+          "node": "fore_joint_r_0_2",
+          "label": "右腕部第1列骨块 3",
+          "description": "腕部教学分区骨块，排列和亚骨名称待兽医审校。"
+        },
+        {
+          "id": "feline-skeleton-fore_joint_r_1_0",
+          "node": "fore_joint_r_1_0",
+          "label": "右腕部第2列骨块 1",
+          "description": "腕部教学分区骨块，排列和亚骨名称待兽医审校。"
+        },
+        {
+          "id": "feline-skeleton-fore_joint_r_1_1",
+          "node": "fore_joint_r_1_1",
+          "label": "右腕部第2列骨块 2",
+          "description": "腕部教学分区骨块，排列和亚骨名称待兽医审校。"
+        },
+        {
+          "id": "feline-skeleton-fore_joint_r_1_2",
+          "node": "fore_joint_r_1_2",
+          "label": "右腕部第2列骨块 3",
+          "description": "腕部教学分区骨块，排列和亚骨名称待兽医审校。"
+        },
+        {
+          "id": "feline-skeleton-carpal_accessory_r",
+          "node": "carpal_accessory_r",
+          "label": "右副腕骨",
+          "description": "右副腕骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-fore_ray_r_1",
+          "node": "fore_ray_r_1",
+          "label": "右前足第一掌骨",
+          "description": "右前足第一掌骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-fore_digit_r_1_1",
+          "node": "fore_digit_r_1_1",
+          "label": "右前足第一趾第1趾骨",
+          "description": "右前足第一趾第1趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-fore_digit_r_1_2",
+          "node": "fore_digit_r_1_2",
+          "label": "右前足第一趾第2趾骨",
+          "description": "右前足第一趾第2趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-fore_ray_r_2",
+          "node": "fore_ray_r_2",
+          "label": "右前足第2掌骨",
+          "description": "右前足第2掌骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-fore_digit_r_2_1",
+          "node": "fore_digit_r_2_1",
+          "label": "右前足第2趾第1趾骨",
+          "description": "右前足第2趾第1趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-fore_digit_r_2_2",
+          "node": "fore_digit_r_2_2",
+          "label": "右前足第2趾第2趾骨",
+          "description": "右前足第2趾第2趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-fore_digit_r_2_3",
+          "node": "fore_digit_r_2_3",
+          "label": "右前足第2趾第3趾骨",
+          "description": "右前足第2趾第3趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-fore_ray_r_3",
+          "node": "fore_ray_r_3",
+          "label": "右前足第3掌骨",
+          "description": "右前足第3掌骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-fore_digit_r_3_1",
+          "node": "fore_digit_r_3_1",
+          "label": "右前足第3趾第1趾骨",
+          "description": "右前足第3趾第1趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-fore_digit_r_3_2",
+          "node": "fore_digit_r_3_2",
+          "label": "右前足第3趾第2趾骨",
+          "description": "右前足第3趾第2趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-fore_digit_r_3_3",
+          "node": "fore_digit_r_3_3",
+          "label": "右前足第3趾第3趾骨",
+          "description": "右前足第3趾第3趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-fore_ray_r_4",
+          "node": "fore_ray_r_4",
+          "label": "右前足第4掌骨",
+          "description": "右前足第4掌骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-fore_digit_r_4_1",
+          "node": "fore_digit_r_4_1",
+          "label": "右前足第4趾第1趾骨",
+          "description": "右前足第4趾第1趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-fore_digit_r_4_2",
+          "node": "fore_digit_r_4_2",
+          "label": "右前足第4趾第2趾骨",
+          "description": "右前足第4趾第2趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-fore_digit_r_4_3",
+          "node": "fore_digit_r_4_3",
+          "label": "右前足第4趾第3趾骨",
+          "description": "右前足第4趾第3趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-fore_ray_r_5",
+          "node": "fore_ray_r_5",
+          "label": "右前足第5掌骨",
+          "description": "右前足第5掌骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-fore_digit_r_5_1",
+          "node": "fore_digit_r_5_1",
+          "label": "右前足第5趾第1趾骨",
+          "description": "右前足第5趾第1趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-fore_digit_r_5_2",
+          "node": "fore_digit_r_5_2",
+          "label": "右前足第5趾第2趾骨",
+          "description": "右前足第5趾第2趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-fore_digit_r_5_3",
+          "node": "fore_digit_r_5_3",
+          "label": "右前足第5趾第3趾骨",
+          "description": "右前足第5趾第3趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-femur_r",
+          "node": "femur_r",
+          "label": "右股骨",
+          "description": "右股骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-tibia_r",
+          "node": "tibia_r",
+          "label": "右胫骨",
+          "description": "右胫骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-metatarsus_r",
+          "node": "metatarsus_r",
+          "label": "右跖部主要骨",
+          "description": "右跖部主要骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-fibula_r",
+          "node": "fibula_r",
+          "label": "右腓骨",
+          "description": "右腓骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-hind_joint_r_0_0",
+          "node": "hind_joint_r_0_0",
+          "label": "右跗部第1列骨块 1",
+          "description": "跗部教学分区骨块，排列和亚骨名称待兽医审校。"
+        },
+        {
+          "id": "feline-skeleton-hind_joint_r_0_1",
+          "node": "hind_joint_r_0_1",
+          "label": "右跗部第1列骨块 2",
+          "description": "跗部教学分区骨块，排列和亚骨名称待兽医审校。"
+        },
+        {
+          "id": "feline-skeleton-hind_joint_r_0_2",
+          "node": "hind_joint_r_0_2",
+          "label": "右跗部第1列骨块 3",
+          "description": "跗部教学分区骨块，排列和亚骨名称待兽医审校。"
+        },
+        {
+          "id": "feline-skeleton-hind_joint_r_1_0",
+          "node": "hind_joint_r_1_0",
+          "label": "右跗部第2列骨块 1",
+          "description": "跗部教学分区骨块，排列和亚骨名称待兽医审校。"
+        },
+        {
+          "id": "feline-skeleton-hind_joint_r_1_1",
+          "node": "hind_joint_r_1_1",
+          "label": "右跗部第2列骨块 2",
+          "description": "跗部教学分区骨块，排列和亚骨名称待兽医审校。"
+        },
+        {
+          "id": "feline-skeleton-hind_joint_r_1_2",
+          "node": "hind_joint_r_1_2",
+          "label": "右跗部第2列骨块 3",
+          "description": "跗部教学分区骨块，排列和亚骨名称待兽医审校。"
+        },
+        {
+          "id": "feline-skeleton-calcaneus_r",
+          "node": "calcaneus_r",
+          "label": "右跟骨",
+          "description": "右跟骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-patella_r",
+          "node": "patella_r",
+          "label": "右髌骨",
+          "description": "右髌骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-hind_ray_r_2",
+          "node": "hind_ray_r_2",
+          "label": "右后足第2跖骨",
+          "description": "右后足第2跖骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-hind_digit_r_2_1",
+          "node": "hind_digit_r_2_1",
+          "label": "右后足第2趾第1趾骨",
+          "description": "右后足第2趾第1趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-hind_digit_r_2_2",
+          "node": "hind_digit_r_2_2",
+          "label": "右后足第2趾第2趾骨",
+          "description": "右后足第2趾第2趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-hind_digit_r_2_3",
+          "node": "hind_digit_r_2_3",
+          "label": "右后足第2趾第3趾骨",
+          "description": "右后足第2趾第3趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-hind_ray_r_3",
+          "node": "hind_ray_r_3",
+          "label": "右后足第3跖骨",
+          "description": "右后足第3跖骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-hind_digit_r_3_1",
+          "node": "hind_digit_r_3_1",
+          "label": "右后足第3趾第1趾骨",
+          "description": "右后足第3趾第1趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-hind_digit_r_3_2",
+          "node": "hind_digit_r_3_2",
+          "label": "右后足第3趾第2趾骨",
+          "description": "右后足第3趾第2趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-hind_digit_r_3_3",
+          "node": "hind_digit_r_3_3",
+          "label": "右后足第3趾第3趾骨",
+          "description": "右后足第3趾第3趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-hind_ray_r_4",
+          "node": "hind_ray_r_4",
+          "label": "右后足第4跖骨",
+          "description": "右后足第4跖骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-hind_digit_r_4_1",
+          "node": "hind_digit_r_4_1",
+          "label": "右后足第4趾第1趾骨",
+          "description": "右后足第4趾第1趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-hind_digit_r_4_2",
+          "node": "hind_digit_r_4_2",
+          "label": "右后足第4趾第2趾骨",
+          "description": "右后足第4趾第2趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-hind_digit_r_4_3",
+          "node": "hind_digit_r_4_3",
+          "label": "右后足第4趾第3趾骨",
+          "description": "右后足第4趾第3趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-hind_ray_r_5",
+          "node": "hind_ray_r_5",
+          "label": "右后足第5跖骨",
+          "description": "右后足第5跖骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-hind_digit_r_5_1",
+          "node": "hind_digit_r_5_1",
+          "label": "右后足第5趾第1趾骨",
+          "description": "右后足第5趾第1趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-hind_digit_r_5_2",
+          "node": "hind_digit_r_5_2",
+          "label": "右后足第5趾第2趾骨",
+          "description": "右后足第5趾第2趾骨的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-skeleton-hind_digit_r_5_3",
+          "node": "hind_digit_r_5_3",
+          "label": "右后足第5趾第3趾骨",
+          "description": "右后足第5趾第3趾骨的定位示意。形态及边界待兽医专业审校。"
+        }
+      ],
+      "author": "项目自主建模",
+      "reviewed": false,
+      "source": "University of Minnesota College of Veterinary Medicine, Carnivore Dissection Labs",
+      "references": [
+        {
+          "title": "Geometric Morphometric Analysis of Scapula at Cats and Dogs",
+          "url": "https://doi.org/10.9775/kvfd.2024.31683"
+        },
+        {
+          "title": "University of Minnesota: Carnivore Anatomy Lab 4, Antebrachium and Manus",
+          "url": "https://vanat.ahc.umn.edu/carnLabs/Lab04/Lab04.html"
+        },
+        {
+          "title": "University of Minnesota: Carnivore Anatomy Lab 24, Orbit and Eyeball",
+          "url": "https://vanat.ahc.umn.edu/carnLabs/Lab24/Lab24.html"
+        },
+        {
+          "title": "World Small Animal Veterinary Association: Global Dental Guidelines",
+          "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/jsap.13132"
+        },
+        {
+          "title": "American Veterinary Dental College: Modified Triadan Tooth Numbering",
+          "url": "https://avdc.org/PDF/Triadan_Tooth_Numbering_System.pdf"
+        },
+        {
+          "title": "Comparative Anatomy of the Quadruped Skeleton: pelvis",
+          "url": "https://carta.anthropogeny.org/sites/default/files/file_fields/pubexchange/pubexchange/Quadruped_Skeleton_Manual.pdf"
+        },
+        {
+          "title": "British Small Animal Veterinary Association: Distal limbs – carpus/tarsus and distally",
+          "url": "https://www.bsavalibrary.com/content/chapter/10.22233/9781910443293.chap16"
+        }
+      ],
+      "scope": "待兽医专业审校 · 主要结构位置与形态示意",
+      "framing": [
+        [
+          -0.5184000000000001,
+          0,
+          -0.10880000000000001
+        ],
+        [
+          0.4416,
+          0.5504,
+          0.10880000000000001
+        ]
+      ]
+    },
+    "muscles": {
+      "file": "/assets/anatomy/feline-muscles.glb",
+      "parts": [
+        {
+          "id": "feline-muscles-masseter_l",
+          "node": "masseter_l",
+          "label": "左咬肌",
+          "description": "左咬肌的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-muscles-brachiocephalicus_l",
+          "node": "brachiocephalicus_l",
+          "label": "左臂头肌",
+          "description": "左臂头肌的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-muscles-trapezius_l",
+          "node": "trapezius_l",
+          "label": "左斜方肌",
+          "description": "左斜方肌的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-muscles-latissimus_l",
+          "node": "latissimus_l",
+          "label": "左背阔肌",
+          "description": "左背阔肌的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-muscles-triceps_l",
+          "node": "triceps_l",
+          "label": "左肱三头肌",
+          "description": "左肱三头肌的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-muscles-pectoral_l",
+          "node": "pectoral_l",
+          "label": "左胸肌",
+          "description": "左胸肌的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-muscles-oblique_l",
+          "node": "oblique_l",
+          "label": "左腹外斜肌",
+          "description": "左腹外斜肌的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-muscles-gluteal_l",
+          "node": "gluteal_l",
+          "label": "左臀肌",
+          "description": "左臀肌的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-muscles-biceps_femoris_l",
+          "node": "biceps_femoris_l",
+          "label": "左股二头肌",
+          "description": "左股二头肌的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-muscles-quadriceps_l",
+          "node": "quadriceps_l",
+          "label": "左股四头肌",
+          "description": "左股四头肌的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-muscles-gastrocnemius_l",
+          "node": "gastrocnemius_l",
+          "label": "左腓肠肌",
+          "description": "左腓肠肌的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-muscles-infraspinatus_l",
+          "node": "infraspinatus_l",
+          "label": "左冈下肌",
+          "description": "左冈下肌的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-muscles-supraspinatus_l",
+          "node": "supraspinatus_l",
+          "label": "左冈上肌",
+          "description": "左冈上肌的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-muscles-biceps_brachii_l",
+          "node": "biceps_brachii_l",
+          "label": "左肱二头肌",
+          "description": "左肱二头肌的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-muscles-extensor_digitorum_l",
+          "node": "extensor_digitorum_l",
+          "label": "左趾总伸肌",
+          "description": "左趾总伸肌的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-muscles-tibialis_cranialis_l",
+          "node": "tibialis_cranialis_l",
+          "label": "左胫骨前肌",
+          "description": "左胫骨前肌的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-muscles-semitendinosus_l",
+          "node": "semitendinosus_l",
+          "label": "左半腱肌",
+          "description": "左半腱肌的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-muscles-semimembranosus_l",
+          "node": "semimembranosus_l",
+          "label": "左半膜肌",
+          "description": "左半膜肌的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-muscles-teres_major_l",
+          "node": "teres_major_l",
+          "label": "左大圆肌",
+          "description": "左大圆肌的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-muscles-soleus_l",
+          "node": "soleus_l",
+          "label": "左比目鱼肌",
+          "description": "左比目鱼肌的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-muscles-calcaneal_tendon_l",
+          "node": "calcaneal_tendon_l",
+          "label": "左跟总腱",
+          "description": "左跟总腱的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-muscles-digital_extensor_tendon_l",
+          "node": "digital_extensor_tendon_l",
+          "label": "左趾伸肌腱",
+          "description": "左趾伸肌腱的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-muscles-masseter_r",
+          "node": "masseter_r",
+          "label": "右咬肌",
+          "description": "右咬肌的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-muscles-brachiocephalicus_r",
+          "node": "brachiocephalicus_r",
+          "label": "右臂头肌",
+          "description": "右臂头肌的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-muscles-trapezius_r",
+          "node": "trapezius_r",
+          "label": "右斜方肌",
+          "description": "右斜方肌的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-muscles-latissimus_r",
+          "node": "latissimus_r",
+          "label": "右背阔肌",
+          "description": "右背阔肌的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-muscles-triceps_r",
+          "node": "triceps_r",
+          "label": "右肱三头肌",
+          "description": "右肱三头肌的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-muscles-pectoral_r",
+          "node": "pectoral_r",
+          "label": "右胸肌",
+          "description": "右胸肌的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-muscles-oblique_r",
+          "node": "oblique_r",
+          "label": "右腹外斜肌",
+          "description": "右腹外斜肌的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-muscles-gluteal_r",
+          "node": "gluteal_r",
+          "label": "右臀肌",
+          "description": "右臀肌的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-muscles-biceps_femoris_r",
+          "node": "biceps_femoris_r",
+          "label": "右股二头肌",
+          "description": "右股二头肌的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-muscles-quadriceps_r",
+          "node": "quadriceps_r",
+          "label": "右股四头肌",
+          "description": "右股四头肌的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-muscles-gastrocnemius_r",
+          "node": "gastrocnemius_r",
+          "label": "右腓肠肌",
+          "description": "右腓肠肌的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-muscles-infraspinatus_r",
+          "node": "infraspinatus_r",
+          "label": "右冈下肌",
+          "description": "右冈下肌的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-muscles-supraspinatus_r",
+          "node": "supraspinatus_r",
+          "label": "右冈上肌",
+          "description": "右冈上肌的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-muscles-biceps_brachii_r",
+          "node": "biceps_brachii_r",
+          "label": "右肱二头肌",
+          "description": "右肱二头肌的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-muscles-extensor_digitorum_r",
+          "node": "extensor_digitorum_r",
+          "label": "右趾总伸肌",
+          "description": "右趾总伸肌的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-muscles-tibialis_cranialis_r",
+          "node": "tibialis_cranialis_r",
+          "label": "右胫骨前肌",
+          "description": "右胫骨前肌的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-muscles-semitendinosus_r",
+          "node": "semitendinosus_r",
+          "label": "右半腱肌",
+          "description": "右半腱肌的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-muscles-semimembranosus_r",
+          "node": "semimembranosus_r",
+          "label": "右半膜肌",
+          "description": "右半膜肌的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-muscles-teres_major_r",
+          "node": "teres_major_r",
+          "label": "右大圆肌",
+          "description": "右大圆肌的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-muscles-soleus_r",
+          "node": "soleus_r",
+          "label": "右比目鱼肌",
+          "description": "右比目鱼肌的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-muscles-calcaneal_tendon_r",
+          "node": "calcaneal_tendon_r",
+          "label": "右跟总腱",
+          "description": "右跟总腱的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-muscles-digital_extensor_tendon_r",
+          "node": "digital_extensor_tendon_r",
+          "label": "右趾伸肌腱",
+          "description": "右趾伸肌腱的定位示意。形态及边界待兽医专业审校。"
+        }
+      ],
+      "author": "项目自主建模",
+      "reviewed": false,
+      "source": "University of Minnesota College of Veterinary Medicine, Carnivore Dissection Labs",
+      "scope": "待兽医专业审校 · 主要结构位置与形态示意",
+      "framing": [
+        [
+          -0.5184000000000001,
+          0,
+          -0.10880000000000001
+        ],
+        [
+          0.4416,
+          0.5504,
+          0.10880000000000001
+        ]
+      ]
+    },
+    "visceral": {
+      "file": "/assets/anatomy/feline-visceral.glb",
+      "parts": [
+        {
+          "id": "feline-visceral-trachea",
+          "node": "trachea",
+          "label": "气管",
+          "description": "气管的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-visceral-lung_l",
+          "node": "lung_l",
+          "label": "左肺",
+          "description": "左肺的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-visceral-lung_r",
+          "node": "lung_r",
+          "label": "右肺",
+          "description": "右肺的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-visceral-heart",
+          "node": "heart",
+          "label": "心脏",
+          "description": "心脏的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-visceral-liver_l",
+          "node": "liver_l",
+          "label": "肝左侧叶群",
+          "description": "肝左侧叶群的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-visceral-liver_r",
+          "node": "liver_r",
+          "label": "肝右侧叶群",
+          "description": "肝右侧叶群的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-visceral-stomach",
+          "node": "stomach",
+          "label": "胃",
+          "description": "胃的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-visceral-spleen",
+          "node": "spleen",
+          "label": "脾",
+          "description": "脾的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-visceral-small_intestine",
+          "node": "small_intestine",
+          "label": "小肠袢",
+          "description": "小肠袢的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-visceral-large_intestine",
+          "node": "large_intestine",
+          "label": "结肠与直肠",
+          "description": "结肠与直肠的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-visceral-kidney_l",
+          "node": "kidney_l",
+          "label": "左肾",
+          "description": "左肾的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-visceral-kidney_r",
+          "node": "kidney_r",
+          "label": "右肾",
+          "description": "右肾的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-visceral-diaphragm",
+          "node": "diaphragm",
+          "label": "膈肌",
+          "description": "膈肌的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-visceral-esophagus",
+          "node": "esophagus",
+          "label": "食管",
+          "description": "食管的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-visceral-aortic_arch",
+          "node": "aortic_arch",
+          "label": "主动脉弓",
+          "description": "主动脉弓的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-visceral-ureter_l",
+          "node": "ureter_l",
+          "label": "左输尿管",
+          "description": "左输尿管的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-visceral-ureter_r",
+          "node": "ureter_r",
+          "label": "右输尿管",
+          "description": "右输尿管的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-visceral-bladder",
+          "node": "bladder",
+          "label": "膀胱",
+          "description": "膀胱的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-visceral-main_bronchus_l",
+          "node": "main_bronchus_l",
+          "label": "左主支气管",
+          "description": "左主支气管的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-visceral-main_bronchus_r",
+          "node": "main_bronchus_r",
+          "label": "右主支气管",
+          "description": "右主支气管的定位示意。形态及边界待兽医专业审校。"
+        },
+        {
+          "id": "feline-visceral-pulmonary_trunk",
+          "node": "pulmonary_trunk",
+          "label": "肺动脉干",
+          "description": "肺动脉干的定位示意。形态及边界待兽医专业审校。"
+        }
+      ],
+      "author": "项目自主建模",
+      "reviewed": false,
+      "source": "University of Minnesota College of Veterinary Medicine, Carnivore Dissection Labs",
+      "scope": "待兽医专业审校 · 主要结构位置与形态示意",
+      "framing": [
+        [
+          -0.5184000000000001,
+          0,
+          -0.10880000000000001
+        ],
+        [
+          0.4416,
+          0.5504,
+          0.10880000000000001
+        ]
+      ]
+    }
+  }
+}

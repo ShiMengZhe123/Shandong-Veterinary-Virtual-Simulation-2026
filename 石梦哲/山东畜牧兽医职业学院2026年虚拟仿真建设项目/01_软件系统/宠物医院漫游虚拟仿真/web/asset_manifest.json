@@ -1,0 +1,2092 @@
+{
+  "coordinate_system": "Y-up, meter",
+  "asset_id": "vet-scale",
+  "variants": [
+    {
+      "id": "cc0",
+      "file": "/assets/clinic-scale-v1.glb",
+      "node_name": "vet-scale-platform",
+      "license_ref": "3dassets.dev CC0 1.0",
+      "parts": [
+        {
+          "node_name": "scale_body",
+          "hotspot_id": "scale.select",
+          "action_id": "select"
+        },
+        {
+          "node_name": "scale_display",
+          "hotspot_id": "scale.display",
+          "action_id": "inspect"
+        },
+        {
+          "node_name": "scale_zero",
+          "hotspot_id": "scale.zero",
+          "action_id": "zero"
+        },
+        {
+          "node_name": "scale_platform",
+          "hotspot_id": "scale.platform",
+          "action_id": "weigh"
+        }
+      ]
+    },
+    {
+      "id": "local",
+      "file": "/assets/scale-local.glb",
+      "node_name": "scale",
+      "license_ref": "项目自制临时资产",
+      "parts": [
+        {
+          "node_name": "scale_body",
+          "hotspot_id": "scale.select",
+          "action_id": "select"
+        },
+        {
+          "node_name": "scale_display",
+          "hotspot_id": "scale.display",
+          "action_id": "inspect"
+        },
+        {
+          "node_name": "scale_zero",
+          "hotspot_id": "scale.zero",
+          "action_id": "zero"
+        },
+        {
+          "node_name": "scale_platform",
+          "hotspot_id": "scale.platform",
+          "action_id": "weigh"
+        }
+      ]
+    }
+  ],
+  "room_asset": {
+    "file": "/assets/clinic-pack.glb",
+    "license_ref": "3dassets.dev CC0; 诊室参考候选，待正式核实"
+  },
+  "rooms": [
+    {
+      "id": "reception",
+      "label": "候诊前台",
+      "navigation_position": [
+        0,
+        1.64,
+        2.7
+      ],
+      "accent": "#387666",
+      "devices": [
+        {
+          "asset": "A01",
+          "id": "2-22.Z01.01",
+          "position": [
+            -1.82,
+            0,
+            0.75
+          ]
+        },
+        {
+          "asset": "A02",
+          "id": "2-22.Z01.02",
+          "position": [
+            -1.83,
+            0.95,
+            0.61
+          ]
+        },
+        {
+          "asset": "A03",
+          "id": "2-22.Z01.03",
+          "position": [
+            -1.4,
+            0.95,
+            0.77
+          ]
+        },
+        {
+          "asset": "A04",
+          "id": "2-22.Z01.04",
+          "position": [
+            -1.2,
+            1.85,
+            -1.88
+          ]
+        },
+        {
+          "asset": "A05",
+          "id": "2-22.Z01.05",
+          "position": [
+            1.58,
+            2,
+            -1.88
+          ]
+        },
+        {
+          "asset": "A06",
+          "id": "2-22.Z01.06",
+          "position": [
+            -1.08,
+            0,
+            2.38
+          ]
+        },
+        {
+          "asset": "A07",
+          "id": "2-22.Z01.07",
+          "position": [
+            -2.72,
+            1.22,
+            -0.35
+          ]
+        },
+        {
+          "asset": "A08",
+          "id": "2-22.Z01.08",
+          "position": [
+            -2.6,
+            0,
+            2.7
+          ]
+        },
+        {
+          "asset": "A09",
+          "id": "2-22.Z01.09",
+          "position": [
+            -2.24,
+            0.82,
+            4.61
+          ]
+        },
+        {
+          "asset": "A10",
+          "id": "2-22.Z01.10",
+          "position": [
+            -1.92,
+            0.82,
+            4.61
+          ]
+        },
+        {
+          "asset": "A11",
+          "id": "2-22.Z01.11",
+          "position": [
+            -2.49,
+            0,
+            -0.65
+          ]
+        },
+        {
+          "asset": "A12",
+          "id": "2-22.Z01.12",
+          "position": [
+            -2.67,
+            0,
+            3.68
+          ]
+        }
+      ],
+      "scale_instance": {
+        "id": "reception-scale-01",
+        "position": [
+          -1.08,
+          0,
+          2.38
+        ]
+      },
+      "scale_context": "在候诊前台使用候诊称重区的体重秤，先确认秤台为空。",
+      "view_position": [
+        0.65,
+        1.66,
+        2.85
+      ],
+      "view_target": [
+        -0.75,
+        1.32,
+        -1.27
+      ],
+      "view_fov": 75
+    },
+    {
+      "id": "canine",
+      "label": "犬科诊室",
+      "bounds": [
+        -3,
+        3,
+        -8,
+        -2.25
+      ],
+      "navigation_position": [
+        0,
+        1.64,
+        -5.1
+      ],
+      "scale_instance": {
+        "id": "canine-scale-01",
+        "position": [
+          1.85,
+          0,
+          -3.63
+        ]
+      },
+      "accent": "#347b6c",
+      "yaw": 0,
+      "door_z": -2,
+      "devices": [
+        {
+          "asset": "A13",
+          "id": "2-22.Z02.01",
+          "position": [
+            2.03,
+            0,
+            -6.5
+          ],
+          "yaw": 1.5707963267948966
+        },
+        {
+          "asset": "A14",
+          "id": "2-22.Z02.02",
+          "position": [
+            -1.95,
+            0.87,
+            -6.35
+          ]
+        },
+        {
+          "asset": "A15",
+          "id": "2-22.Z02.03",
+          "position": [
+            -1.8,
+            0.86,
+            -6.56
+          ]
+        },
+        {
+          "asset": "A06",
+          "id": "2-22.Z02.04",
+          "position": [
+            1.85,
+            0,
+            -3.63
+          ]
+        },
+        {
+          "asset": "A16",
+          "id": "2-22.Z02.05",
+          "position": [
+            -1.85,
+            0.86,
+            -6.64
+          ]
+        }
+      ],
+      "scale_context": "在犬科入口右侧找到体重秤，先确认秤台为空。",
+      "view_position": [
+        0.3,
+        1.69,
+        -5.1
+      ],
+      "view_target": [
+        -0.69,
+        1.17,
+        -5.7
+      ],
+      "view_fov": 77
+    },
+    {
+      "id": "feline",
+      "label": "猫科诊室",
+      "bounds": [
+        3,
+        9,
+        -8,
+        -2.25
+      ],
+      "navigation_position": [
+        6,
+        1.64,
+        -4.85
+      ],
+      "scale_instance": {
+        "id": "feline-scale-01",
+        "position": [
+          4.55,
+          0,
+          -4.23
+        ]
+      },
+      "accent": "#7473a0",
+      "yaw": 0,
+      "door_z": -2,
+      "devices": [
+        {
+          "asset": "A13",
+          "id": "2-22.Z03.01",
+          "position": [
+            6.43,
+            0,
+            -6.11
+          ],
+          "yaw": 1.5707963267948966
+        },
+        {
+          "asset": "A14",
+          "id": "2-22.Z03.02",
+          "position": [
+            4.05,
+            0.87,
+            -6.35
+          ]
+        },
+        {
+          "asset": "A15",
+          "id": "2-22.Z03.03",
+          "position": [
+            4.2,
+            0.86,
+            -6.56
+          ]
+        },
+        {
+          "asset": "A06",
+          "id": "2-22.Z03.04",
+          "position": [
+            4.55,
+            0,
+            -4.23
+          ]
+        },
+        {
+          "asset": "A16",
+          "id": "2-22.Z03.05",
+          "position": [
+            4.15,
+            0.86,
+            -6.64
+          ]
+        }
+      ],
+      "scale_context": "在猫科入口左侧使用本科室体重秤。右侧检查台的小型秤为观察样件。",
+      "view_position": [
+        5.75,
+        1.65,
+        -4.85
+      ],
+      "view_target": [
+        6.8,
+        1.15,
+        -6
+      ],
+      "view_fov": 77
+    },
+    {
+      "id": "exotic",
+      "label": "异宠物诊室",
+      "accent": "#4f837f",
+      "bounds": [
+        9,
+        15,
+        -8,
+        -2.25
+      ],
+      "navigation_position": [
+        12,
+        1.64,
+        -4.85
+      ],
+      "yaw": 0,
+      "door_z": -2,
+      "devices": [
+        {
+          "asset": "A13",
+          "id": "2-22.Z04.01",
+          "position": [
+            12.62,
+            0,
+            -5.64
+          ],
+          "yaw": 1.5707963267948966
+        },
+        {
+          "asset": "A14",
+          "id": "2-22.Z04.02",
+          "position": [
+            10.05,
+            0.87,
+            -6.35
+          ]
+        },
+        {
+          "asset": "A15",
+          "id": "2-22.Z04.03",
+          "position": [
+            10.2,
+            0.86,
+            -6.56
+          ]
+        },
+        {
+          "asset": "A06",
+          "id": "2-22.Z04.04",
+          "position": [
+            10.23,
+            0,
+            -4.46
+          ]
+        },
+        {
+          "asset": "A16",
+          "id": "2-22.Z04.05",
+          "position": [
+            10.15,
+            0.86,
+            -6.64
+          ]
+        }
+      ],
+      "scale_instance": {
+        "id": "exotic-scale-01",
+        "position": [
+          10.23,
+          0,
+          -4.46
+        ]
+      },
+      "scale_context": "在异宠物诊室左侧的体重秤完成练习，环境展示箱只供观察。",
+      "view_position": [
+        11.83,
+        1.72,
+        -6.88
+      ],
+      "view_target": [
+        13.45,
+        1.2,
+        -4.17
+      ],
+      "view_fov": 82
+    },
+    {
+      "id": "tcm",
+      "label": "中兽医诊室",
+      "accent": "#957449",
+      "bounds": [
+        15,
+        21,
+        -8,
+        -2.25
+      ],
+      "navigation_position": [
+        18,
+        1.64,
+        -4.6
+      ],
+      "yaw": 0,
+      "door_z": -2,
+      "devices": [
+        {
+          "asset": "A17",
+          "id": "2-22.Z05.01",
+          "position": [
+            19.9,
+            0.87,
+            -6.4
+          ]
+        },
+        {
+          "asset": "A18",
+          "id": "2-22.Z05.02",
+          "position": [
+            17.4,
+            0,
+            -5.8
+          ]
+        }
+      ],
+      "view_position": [
+        18.65,
+        1.64,
+        -4.7
+      ],
+      "view_target": [
+        17.2,
+        1.35,
+        -6.6
+      ],
+      "view_fov": 70
+    },
+    {
+      "id": "surgery",
+      "label": "手术室",
+      "accent": "#517c95",
+      "bounds": [
+        21,
+        27,
+        -8,
+        -2.25
+      ],
+      "navigation_position": [
+        24,
+        1.64,
+        -3.6
+      ],
+      "yaw": 0,
+      "view_position": [
+        24,
+        1.64,
+        -3.24
+      ],
+      "view_target": [
+        23.45,
+        1.53,
+        -5.85
+      ],
+      "view_fov": 70,
+      "door_z": -2,
+      "devices": [
+        {
+          "asset": "A19",
+          "id": "2-22.Z06.01",
+          "position": [
+            24.25,
+            0,
+            -5.35
+          ]
+        },
+        {
+          "asset": "A20",
+          "id": "2-22.Z06.02",
+          "position": [
+            24.25,
+            2.56,
+            -5.35
+          ]
+        },
+        {
+          "asset": "A21",
+          "id": "2-22.Z06.03",
+          "position": [
+            25.9,
+            0,
+            -6.55
+          ]
+        },
+        {
+          "asset": "A22",
+          "id": "2-22.Z06.04",
+          "position": [
+            22.05,
+            0,
+            -6.55
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pharmacy",
+      "label": "药房",
+      "accent": "#63784d",
+      "bounds": [
+        -3,
+        3,
+        5,
+        12
+      ],
+      "navigation_position": [
+        0,
+        1.64,
+        7.4
+      ],
+      "yaw": 3.141592653589793,
+      "door_z": 5,
+      "devices": [
+        {
+          "asset": "A23",
+          "id": "2-22.Z07.01",
+          "position": [
+            -2.05,
+            0,
+            9.5
+          ]
+        },
+        {
+          "asset": "A24",
+          "id": "2-22.Z07.02",
+          "position": [
+            1.95,
+            0,
+            9.55
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lab",
+      "label": "化验室",
+      "accent": "#3a7d93",
+      "bounds": [
+        3,
+        9,
+        5,
+        12
+      ],
+      "navigation_position": [
+        6,
+        1.64,
+        7.4
+      ],
+      "yaw": 3.141592653589793,
+      "door_z": 5,
+      "devices": [
+        {
+          "asset": "A25",
+          "id": "2-22.Z08.01",
+          "position": [
+            7.92,
+            0.91,
+            9.53
+          ]
+        },
+        {
+          "asset": "A26",
+          "id": "2-22.Z08.02",
+          "position": [
+            4.45,
+            0.91,
+            9.4
+          ],
+          "yaw": 3.141592653589793
+        },
+        {
+          "asset": "A27",
+          "id": "2-22.Z08.03",
+          "position": [
+            7.92,
+            0.91,
+            10.26
+          ],
+          "yaw": 3.141592653589793
+        },
+        {
+          "asset": "A28",
+          "id": "2-22.Z08.04",
+          "position": [
+            7.92,
+            0.91,
+            8.73
+          ]
+        },
+        {
+          "asset": "A29",
+          "id": "2-22.Z08.05",
+          "position": [
+            4.45,
+            0.91,
+            10.14
+          ],
+          "yaw": 3.141592653589793
+        }
+      ]
+    },
+    {
+      "id": "imaging",
+      "label": "影像科",
+      "accent": "#585d9b",
+      "bounds": [
+        9,
+        15,
+        5,
+        12
+      ],
+      "navigation_position": [
+        12,
+        1.64,
+        7.4
+      ],
+      "view_position": [
+        12,
+        1.64,
+        7.4
+      ],
+      "view_target": [
+        11.85,
+        1.25,
+        10.6
+      ],
+      "view_fov": 69,
+      "yaw": 3.141592653589793,
+      "door_z": 5,
+      "devices": [
+        {
+          "asset": "A30",
+          "id": "2-22.Z09.01",
+          "position": [
+            10.2,
+            0,
+            7.85
+          ],
+          "yaw": 3.141592653589793
+        },
+        {
+          "asset": "A31",
+          "id": "2-22.Z09.02",
+          "position": [
+            12.8,
+            0,
+            10.64
+          ],
+          "yaw": 3.141592653589793
+        },
+        {
+          "asset": "A32",
+          "id": "2-22.Z09.03",
+          "position": [
+            10.35,
+            0,
+            10.62
+          ],
+          "yaw": 3.141592653589793
+        },
+        {
+          "asset": "A33",
+          "id": "2-22.Z09.04",
+          "position": [
+            14.1,
+            0,
+            9.2
+          ],
+          "yaw": 3.141592653589793
+        }
+      ]
+    },
+    {
+      "id": "ward",
+      "label": "住院部",
+      "accent": "#437d68",
+      "bounds": [
+        15,
+        21,
+        5,
+        12
+      ],
+      "navigation_position": [
+        18,
+        1.64,
+        7.4
+      ],
+      "yaw": 3.141592653589793,
+      "door_z": 5,
+      "devices": [
+        {
+          "asset": "A34",
+          "id": "2-22.Z10.01",
+          "position": [
+            16.5,
+            0,
+            8.35
+          ],
+          "yaw": 3.141592653589793
+        },
+        {
+          "asset": "A35",
+          "id": "2-22.Z10.02",
+          "position": [
+            19.74,
+            0,
+            9.55
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grooming",
+      "label": "美容区",
+      "accent": "#94657e",
+      "bounds": [
+        21,
+        27,
+        5,
+        12
+      ],
+      "navigation_position": [
+        24,
+        1.64,
+        7.75
+      ],
+      "yaw": 3.141592653589793,
+      "door_z": 5,
+      "devices": [
+        {
+          "asset": "A36",
+          "id": "2-22.Z11.01",
+          "position": [
+            24.25,
+            0,
+            9
+          ]
+        },
+        {
+          "asset": "A37",
+          "id": "2-22.Z11.02",
+          "position": [
+            22,
+            0.91,
+            8.75
+          ]
+        },
+        {
+          "asset": "A38",
+          "id": "2-22.Z11.03",
+          "position": [
+            22.2,
+            0.91,
+            8.97
+          ]
+        },
+        {
+          "asset": "A39",
+          "id": "2-22.Z11.04",
+          "position": [
+            25.9,
+            0,
+            10.9
+          ],
+          "yaw": 3.141592653589793
+        },
+        {
+          "asset": "A40",
+          "id": "2-22.Z11.05",
+          "position": [
+            22.3,
+            0,
+            11.02
+          ],
+          "yaw": 3.141592653589793
+        },
+        {
+          "asset": "A41",
+          "id": "2-22.Z11.06",
+          "position": [
+            25.9,
+            0,
+            8.45
+          ],
+          "yaw": 3.141592653589793
+        }
+      ]
+    }
+  ],
+  "device_names": {
+    "A01": "接待台",
+    "A02": "电脑",
+    "A03": "打印机",
+    "A04": "叫号器",
+    "A05": "导视指示牌",
+    "A06": "体重称",
+    "A07": "急救箱",
+    "A08": "宠物饮水盆",
+    "A09": "宠物拾便袋",
+    "A10": "消毒喷雾/湿巾",
+    "A11": "医疗废物专用垃圾桶（黄色）",
+    "A12": "生活垃圾桶",
+    "A13": "诊断台",
+    "A14": "开口器",
+    "A15": "听诊器",
+    "A16": "体温计",
+    "A17": "针灸工具",
+    "A18": "推拿床或治疗台",
+    "A19": "手术台",
+    "A20": "无影灯",
+    "A21": "呼吸麻醉机",
+    "A22": "心电监护仪",
+    "A23": "药架",
+    "A24": "配药台",
+    "A25": "离心机",
+    "A26": "血常规仪器",
+    "A27": "尿液分析仪",
+    "A28": "显微镜",
+    "A29": "血液计数器",
+    "A30": "DR",
+    "A31": "CT",
+    "A32": "MRI",
+    "A33": "内窥镜",
+    "A34": "护理站",
+    "A35": "监测设备",
+    "A36": "美容台",
+    "A37": "电推剪",
+    "A38": "剪刀和梳子",
+    "A39": "洗护设备",
+    "A40": "烘干箱",
+    "A41": "消毒设备"
+  },
+  "entry_points": [
+    {
+      "id": "main-entry",
+      "label": "主入口",
+      "navigation_position": [
+        31,
+        1.64,
+        1.35
+      ],
+      "yaw": 1.5707963267948966
+    },
+    {
+      "id": "side-entry",
+      "label": "次入口",
+      "navigation_position": [
+        -6,
+        1.64,
+        3.2
+      ],
+      "yaw": -1.5707963267948966
+    }
+  ],
+  "training_modules": [
+    {
+      "id": "clinics",
+      "title": "犬猫普通诊室漫游实训",
+      "rooms": [
+        "canine",
+        "feline"
+      ],
+      "assets": [
+        "A13",
+        "A06"
+      ]
+    },
+    {
+      "id": "surgery",
+      "title": "手术室漫游实训",
+      "rooms": [
+        "surgery"
+      ],
+      "assets": [
+        "A19",
+        "A20",
+        "A21",
+        "A22"
+      ]
+    },
+    {
+      "id": "imaging",
+      "title": "影像室漫游实训",
+      "rooms": [
+        "imaging"
+      ],
+      "assets": [
+        "A30",
+        "A31",
+        "A32",
+        "A33"
+      ]
+    },
+    {
+      "id": "ward",
+      "title": "住院部漫游实训",
+      "rooms": [
+        "ward"
+      ],
+      "assets": [
+        "A34",
+        "A35"
+      ]
+    }
+  ],
+  "scene_characters": [
+    {
+      "id": "front-receptionist",
+      "role": "前台接待员",
+      "asset": "receptionist",
+      "room": "reception",
+      "position": [
+        -1.86,
+        0,
+        0.02
+      ],
+      "yaw": 0,
+      "height": 1.7,
+      "action": "reception",
+      "file": "/assets/maya/receptionist.glb"
+    },
+    {
+      "id": "ward-care-worker",
+      "role": "护理工作人员",
+      "asset": "care-worker",
+      "room": "ward",
+      "position": [
+        15.67,
+        0,
+        9.12
+      ],
+      "yaw": 1.4,
+      "height": 1.67,
+      "file": "/assets/maya/care-worker.glb"
+    },
+    {
+      "id": "lab-care-worker",
+      "role": "检验工作人员方案角色",
+      "asset": "care-worker",
+      "room": "lab",
+      "position": [
+        8.24,
+        0,
+        7.86
+      ],
+      "yaw": -0.30,
+      "height": 1.72,
+      "color": "#4f757c",
+      "file": "/assets/maya/care-worker.glb"
+    },
+    {
+      "id": "pharmacy-worker",
+      "role": "药房工作人员方案角色",
+      "asset": "care-worker",
+      "room": "pharmacy",
+      "position": [
+        2.22,
+        0,
+        8.65
+      ],
+      "yaw": -0.7,
+      "height": 1.64,
+      "color": "#526c58",
+      "file": "/assets/maya/care-worker.glb"
+    },
+    {
+      "id": "waiting-dog",
+      "role": "犬外观观察样件",
+      "asset": "canine-companion",
+      "room": "reception",
+      "position": [
+        3.02,
+        0,
+        -0.55
+      ],
+      "yaw": 0.6,
+      "height": 0.48,
+      "file": "/assets/maya/canine-companion.glb"
+    },
+    {
+      "id": "canine-observation-dog",
+      "role": "犬外观观察样件",
+      "asset": "canine-companion",
+      "room": "canine",
+      "position": [
+        1.56,
+        0,
+        -5.65
+      ],
+      "yaw": 0.6,
+      "height": 0.48,
+      "file": "/assets/maya/canine-companion.glb"
+    },
+    {
+      "id": "waiting-cat",
+      "role": "候诊猫外观样件",
+      "asset": "animal_cat",
+      "room": "reception",
+      "position": [
+        4.15,
+        0,
+        -0.72
+      ],
+      "yaw": -0.25,
+      "height": 0.31,
+      "file": "/assets/maya/animal_cat.glb"
+    },
+    {
+      "id": "feline-observation",
+      "role": "猫外观观察样件",
+      "asset": "animal_cat",
+      "room": "feline",
+      "position": [
+        7.58,
+        0,
+        -6.65
+      ],
+      "yaw": 1.9,
+      "height": 0.37,
+      "file": "/assets/maya/animal_cat.glb"
+    },
+    {
+      "id": "exotic-bird-observation",
+      "role": "鸟类外观观察样件",
+      "asset": "animal_owl",
+      "room": "exotic",
+      "position": [
+        10.43,
+        0,
+        -5.80
+      ],
+      "yaw": 1.35,
+      "height": 0.46,
+      "file": "/assets/maya/animal_owl.glb"
+    },
+    {
+      "id": "ward-cat-observation",
+      "support_surface": "ward_care_bay_02/care_02_mattress",
+      "role": "住院观察位猫外观样件",
+      "asset": "animal_cat",
+      "room": "ward",
+      "position": [
+        17.6,
+        0.54,
+        10.88
+      ],
+      "yaw": -0.2,
+      "height": 0.31,
+      "file": "/assets/maya/animal_cat.glb"
+    },
+    {
+      "id": "grooming-dog-observation",
+      "role": "美容犬外观样件",
+      "asset": "canine-companion",
+      "room": "grooming",
+      "position": [
+        25.03,
+        0,
+        10.81
+      ],
+      "yaw": -0.3,
+      "height": 0.48,
+      "file": "/assets/maya/canine-companion.glb"
+    },
+    {
+      "id": "canine-clinician",
+      "role": "犬科人员方案角色",
+      "asset": "care-worker",
+      "room": "canine",
+      "position": [
+        -2.48,
+        0,
+        -5.55
+      ],
+      "yaw": 1.4,
+      "height": 1.7,
+      "color": "#526c73",
+      "file": "/assets/maya/care-worker.glb"
+    },
+    {
+      "id": "feline-clinician",
+      "role": "猫科人员方案角色",
+      "asset": "care-worker",
+      "room": "feline",
+      "position": [
+        3.61,
+        0,
+        -5.77
+      ],
+      "yaw": 1.65,
+      "height": 1.65,
+      "color": "#477363",
+      "file": "/assets/maya/care-worker.glb"
+    },
+    {
+      "id": "exotic-clinician",
+      "role": "异宠科人员方案角色",
+      "asset": "care-worker",
+      "room": "exotic",
+      "position": [
+        9.55,
+        0,
+        -5.70
+      ],
+      "yaw": 1.65,
+      "height": 1.74,
+      "color": "#477077",
+      "file": "/assets/maya/care-worker.glb"
+    },
+    {
+      "id": "tcm-clinician",
+      "role": "中兽医人员方案角色",
+      "asset": "care-worker",
+      "room": "tcm",
+      "position": [
+        15.56,
+        0,
+        -5.92
+      ],
+      "yaw": 1.65,
+      "height": 1.67,
+      "color": "#687658",
+      "file": "/assets/maya/care-worker.glb"
+    },
+    {
+      "id": "surgery-clinician",
+      "role": "手术室人员方案角色",
+      "asset": "care-worker",
+      "room": "surgery",
+      "position": [
+        26.38,
+        0,
+        -4.46
+      ],
+      "yaw": -1.45,
+      "height": 1.72,
+      "color": "#47766b",
+      "file": "/assets/maya/care-worker.glb"
+    },
+    {
+      "id": "imaging-operator",
+      "role": "影像操作人员方案角色",
+      "asset": "care-worker",
+      "room": "imaging",
+      "position": [
+        14.27,
+        0,
+        7.71
+      ],
+      "yaw": -1.2,
+      "height": 1.71,
+      "color": "#596879",
+      "file": "/assets/maya/care-worker.glb"
+    },
+    {
+      "id": "grooming-staff",
+      "role": "美容人员方案角色",
+      "asset": "care-worker",
+      "room": "grooming",
+      "position": [
+        26.45,
+        0,
+        7.73
+      ],
+      "yaw": -1.5,
+      "height": 1.63,
+      "color": "#525d6e",
+      "file": "/assets/maya/care-worker.glb"
+    }
+  ],
+  "anatomy": {
+    "canine": [
+      {
+        "id": "skin",
+        "label": "外皮"
+      },
+      {
+        "id": "muscles",
+        "label": "肌肉"
+      },
+      {
+        "id": "skeleton",
+        "label": "骨骼"
+      },
+      {
+        "id": "visceral",
+        "label": "内脏"
+      },
+      {
+        "id": "organs",
+        "label": "犬脑 · 局部神经图谱",
+        "regional": true,
+        "file": "/assets/canine-cortical-atlas.glb",
+        "video": "/assets/teaching/canine-brain-observation.webm",
+        "source": "https://doi.org/10.7298/4t8z-aw34.2",
+        "author": "Philippa J. Johnson、Erica F. Barry；Cornell University Library eCommons",
+        "license": "CC0 1.0",
+        "scope": "仅为原 MRI 分区掩膜生成的局部解剖表面，非完整内脏层，待专业审校",
+        "reviewed": false,
+        "source_sha256": "798519889488c98dc70e54688e9ca6bba7676ca5ece8d6964d6811f6186ab41b",
+        "maya_source": "sources/canine-cortical-atlas.ma",
+        "parts": [
+          {
+            "node": "frontal",
+            "label": "额叶区域"
+          },
+          {
+            "node": "parietal",
+            "label": "顶叶区域"
+          },
+          {
+            "node": "occipital",
+            "label": "枕叶区域"
+          }
+        ]
+      }
+    ],
+    "feline": [
+      {
+        "id": "skin",
+        "label": "外皮"
+      },
+      {
+        "id": "muscles",
+        "label": "肌肉"
+      },
+      {
+        "id": "skeleton",
+        "label": "骨骼"
+      },
+      {
+        "id": "visceral",
+        "label": "内脏"
+      },
+      {
+        "id": "organs",
+        "label": "猫脑白质 · 局部神经图谱",
+        "regional": true,
+        "file": "/assets/feline-white-matter-atlas.glb",
+        "source": "https://doi.org/10.7298/X48W3BHQ.2",
+        "author": "Philippa J. Johnson、Erica F. Barry、Wenming Luh、Ashish Raj、Sofia Cerda-Gonzalez；Cornell University Library eCommons",
+        "license": "CC0 1.0",
+        "scope": "仅为原 MRI 分区掩膜生成的局部解剖表面，非完整内脏层，待专业审校",
+        "reviewed": false,
+        "source_sha256": "9f4665ce03258d4ce80af18229eb5b968a1a70e102790030251b2ba2460defe5",
+        "maya_source": "sources/feline-white-matter-atlas.ma",
+        "parts": [
+          {
+            "node": "corpus_callosum",
+            "label": "胼胝体"
+          },
+          {
+            "node": "cingulum_left",
+            "label": "左扣带束"
+          },
+          {
+            "node": "cingulum_right",
+            "label": "右扣带束"
+          }
+        ]
+      }
+    ]
+  },
+  "device_operations": {
+    "A13": {
+      "label": "诊断台 · 台面升降",
+      "axis": "y",
+      "travel": 0.075,
+      "speed": 0.65,
+      "focusPart": "台面与底座",
+      "nodes": ["deck", "deck_frame", "handle_0", "handle_1", "detail_upper_column_collar"],
+      "extension": "column",
+      "extensionCap": {"part": "detail_upper_column_collar", "carrier": "deck_frame"},
+      "auxiliaryPrefixes": ["detail_underdeck_reinforcement", "deck_end_cap_"],
+      "note": "教学模拟行程。底盘与轮组固定，立柱伸缩及台面升降供认知练习，尺寸待实物复核。",
+      "controls": [["forward", "升高"], ["reverse", "下降"], ["stop", "停止"], ["reset", "复位"]],
+      "steps": [
+        {"action": "forward-limit", "instruction": "观察台面、台架和座柱同步上升至教学上限。"},
+        {"action": "reverse-limit", "instruction": "观察台面返回原位。"}
+      ]
+    },
+    "A31": {
+      "label": "CT · 检查床行程",
+      "auxiliaryPrefixes": ["detail_deck_grip_", "detail_deck_endcap"],
+      "axis": "z",
+      "travel": -0.28,
+      "speed": 0.53,
+      "nodes": [
+        "bed"
+      ],
+      "note": "教学仿真行程。床板沿现有滑轨移动，实机参数与操作流程待兽医及设备方审校。",
+      "controls": [
+        [
+          "forward",
+          "前进"
+        ],
+        [
+          "reverse",
+          "后退"
+        ],
+        [
+          "stop",
+          "停止"
+        ],
+        [
+          "reset",
+          "复位"
+        ]
+      ],
+      "steps": [
+        {
+          "action": "forward",
+          "instruction": "启动前进，观察床板进入机架。"
+        },
+        {
+          "action": "stop",
+          "instruction": "在到达前端前停止，观察床板停在当前位置。"
+        },
+        {
+          "action": "forward-limit",
+          "instruction": "再次前进，等待床板自动停在仿真前限位。"
+        },
+        {
+          "action": "reverse-limit",
+          "instruction": "后退，等待床板返回起点并自动停止。"
+        }
+      ]
+    },
+    "A19": {
+      "label": "手术台 · 台面升降",
+      "axis": "y",
+      "travel": 0.1,
+      "speed": 0.7,
+      "nodes": [
+        "lift_upper",
+        "top_frame",
+        "top",
+        "rail_left",
+        "rail_right",
+        "left_rail_mount_0",
+        "left_rail_mount_1",
+        "right_rail_mount_0",
+        "right_rail_mount_1"
+      ],
+      "auxiliaryPrefixes": ["detail_column_cap", "detail_end_crossmember_", "detail_rail_fastener_", "topframe_end_guard_"],
+      "tilt": {
+        "degrees": 3,
+        "pivot": [0, 0.679, 0],
+        "nodePrefixes": ["top", "rail_", "left_rail_mount_", "right_rail_mount_", "detail_end_crossmember_", "detail_rail_fastener_"]
+      },
+      "note": "教学模拟。升至上限后可观察独立倾斜，调平后才能下降。倾角不计入既有升降考核，枢轴与限位待实物复核。",
+      "controls": [
+        [
+          "forward",
+          "升高"
+        ],
+        ["tilt", "倾斜观察"],
+        ["level", "调平"],
+        [
+          "reverse",
+          "下降"
+        ],
+        [
+          "stop",
+          "停止"
+        ],
+        [
+          "reset",
+          "复位"
+        ]
+      ],
+      "steps": [
+        {
+          "action": "forward-limit",
+          "instruction": "升高台面，观察台架、内柱和附件轨同步，等待自动停止。"
+        },
+        {
+          "action": "reverse-limit",
+          "instruction": "降低台面，观察结构回到起点。"
+        }
+      ]
+    },
+    "A35": {
+      "label": "住院监测 · 显示演练",
+      "type": "monitor",
+      "screen": "fascia",
+      "note": "教学模拟信号，仅用于观察显示与暂停状态。无真实动物测量、数值或临床结论，待兽医审校。",
+      "controls": [
+        [
+          "start",
+          "运行演示"
+        ],
+        [
+          "stop",
+          "暂停显示"
+        ],
+        [
+          "reset",
+          "复位"
+        ]
+      ],
+      "steps": [
+        {
+          "action": "start",
+          "instruction": "启动演示，检查屏幕是否显示带教学标签的示例波形。"
+        },
+        {
+          "action": "stop",
+          "instruction": "暂停演示，确认波形固定并保留在显示区域。"
+        }
+      ]
+    }
+  },
+  "device_practice": {
+    "A13": [
+      {
+        "part": "台面与底座",
+        "instruction": "选择用于观察设备工作区域的台面与底座。"
+      },
+      {
+        "part": "台架",
+        "instruction": "选择承托台面的台架。"
+      }
+    ],
+    "A19": [
+      {
+        "part": "落地底盘",
+        "instruction": "沿设备下方定位与地面接触的底盘。"
+      },
+      {
+        "part": "承托台面",
+        "instruction": "定位设备上方的承托台面。"
+      },
+      {
+        "part": "附件轨",
+        "instruction": "定位沿台面侧边布置的附件轨。"
+      }
+    ],
+    "A31": [
+      {
+        "part": "扫描孔机架",
+        "instruction": "定位环形扫描孔机架。"
+      },
+      {
+        "part": "床体滑轨",
+        "instruction": "定位检查床下方的床体滑轨。"
+      },
+      {
+        "part": "检查床板",
+        "instruction": "定位滑轨上方的检查床板。"
+      }
+    ],
+    "A35": [
+      {
+        "part": "显示区域",
+        "instruction": "选择监测设备正面的显示区域。"
+      },
+      {
+        "part": "连接线",
+        "instruction": "定位连接到机身的线缆。"
+      },
+      {
+        "part": "撑杆",
+        "instruction": "定位屏幕下方连接底架的撑杆。"
+      }
+    ]
+  },
+  "assessment_parts": {
+    "A06": [
+      "秤台",
+      "显示屏",
+      "归零键",
+      "秤身"
+    ],
+    "A13": [
+      "台架",
+      "台面与底座"
+    ],
+    "A19": [
+      "承托台面",
+      "落地底盘",
+      "附件轨"
+    ],
+    "A20": [
+      "灯罩",
+      "灯珠",
+      "悬臂",
+      "调节手柄"
+    ],
+    "A21": [
+      "显示区域",
+      "控制旋钮",
+      "气瓶接口",
+      "管线"
+    ],
+    "A22": [
+      "显示区域",
+      "移动立柱",
+      "脚轮",
+      "连接线"
+    ],
+    "A30": [
+      "立柱",
+      "球管外壳",
+      "探测器托板",
+      "承托台面"
+    ],
+    "A31": [
+      "扫描孔机架",
+      "孔口内缘",
+      "床体滑轨",
+      "检查床板"
+    ],
+    "A32": [
+      "扫描孔机架",
+      "孔口内缘",
+      "床体滑轨",
+      "检查床板"
+    ],
+    "A33": [
+      "显示区域",
+      "镜体软管",
+      "镜体手柄"
+    ],
+    "A34": [
+      "护理台面",
+      "显示区域",
+      "记录板"
+    ],
+    "A35": [
+      "显示区域",
+      "撑杆",
+      "连接线"
+    ]
+  },
+  "device_models": {
+    "A25": {
+      "file": "/assets/lab-centrifuge.glb",
+      "maya_source": "sources/lab-centrifuge.ma",
+      "license": "项目自制",
+      "dimensions": "待实物确认",
+      "maya_glb": "/assets/maya/A25.glb"
+    },
+    "A28": {
+      "file": "/assets/lab-microscope.glb",
+      "maya_source": "sources/lab-microscope.ma",
+      "license": "项目自制",
+      "dimensions": "待实物确认",
+      "maya_glb": "/assets/maya/A28.glb"
+    },
+    "A19": {
+      "file": "/assets/surgery-table.glb",
+      "maya_source": "sources/surgery-table.ma",
+      "license": "项目自制",
+      "dimensions": "待实物确认",
+      "maya_glb": "/assets/maya/A19.glb"
+    },
+    "A20": {
+      "file": "/assets/surgery-light.glb",
+      "maya_source": "sources/surgery-light.ma",
+      "license": "项目自制",
+      "dimensions": "待实物确认",
+      "maya_glb": "/assets/maya/A20.glb"
+    },
+    "A22": {
+      "file": "/assets/surgery-monitor.glb",
+      "maya_source": "sources/surgery-monitor.ma",
+      "license": "项目自制",
+      "dimensions": "待实物确认",
+      "maya_glb": "/assets/maya/A22.glb"
+    },
+    "A35": {
+      "file": "/assets/ward-monitor.glb",
+      "maya_source": "sources/ward-monitor.ma",
+      "license": "项目自制",
+      "dimensions": "待实物确认",
+      "maya_glb": "/assets/maya/A35.glb"
+    },
+    "A01": {
+      "file": "/assets/front-reception.glb",
+      "maya_source": "sources/front-reception.ma",
+      "license": "项目自制",
+      "dimensions": "待实物确认",
+      "maya_glb": "/assets/maya/A01.glb"
+    },
+    "A02": {
+      "file": "/assets/front-computer.glb",
+      "maya_source": "sources/front-computer.ma",
+      "license": "项目自制",
+      "dimensions": "待实物确认",
+      "maya_glb": "/assets/maya/A02.glb"
+    },
+    "A03": {
+      "file": "/assets/front-printer.glb",
+      "maya_source": "sources/front-printer.ma",
+      "license": "项目自制",
+      "dimensions": "待实物确认",
+      "maya_glb": "/assets/maya/A03.glb"
+    },
+    "A04": {
+      "file": "/assets/front-queue-display.glb",
+      "maya_source": "sources/front-queue-display.ma",
+      "license": "项目自制",
+      "dimensions": "待实物确认",
+      "maya_glb": "/assets/maya/A04.glb"
+    },
+    "A05": {
+      "file": "/assets/front-wayfinding.glb",
+      "maya_source": "sources/front-wayfinding.ma",
+      "license": "项目自制",
+      "dimensions": "待实物确认",
+      "maya_glb": "/assets/maya/A05.glb"
+    },
+    "A07": {
+      "file": "/assets/front-first-aid.glb",
+      "maya_source": "sources/front-first-aid.ma",
+      "license": "项目自制",
+      "dimensions": "待实物确认",
+      "maya_glb": "/assets/maya/A07.glb"
+    },
+    "A08": {
+      "file": "/assets/front-water-bowl.glb",
+      "maya_source": "sources/front-water-bowl.ma",
+      "license": "项目自制",
+      "dimensions": "待实物确认",
+      "maya_glb": "/assets/maya/A08.glb"
+    },
+    "A09": {
+      "file": "/assets/front-bag-roll.glb",
+      "maya_source": "sources/front-bag-roll.ma",
+      "license": "项目自制",
+      "dimensions": "待实物确认",
+      "maya_glb": "/assets/maya/A09.glb"
+    },
+    "A10": {
+      "file": "/assets/front-cleaning-kit.glb",
+      "maya_source": "sources/front-cleaning-kit.ma",
+      "license": "项目自制",
+      "dimensions": "待实物确认",
+      "maya_glb": "/assets/maya/A10.glb"
+    },
+    "A11": {
+      "file": "/assets/front-medical-bin.glb",
+      "maya_source": "sources/front-medical-bin.ma",
+      "license": "项目自制",
+      "dimensions": "待实物确认",
+      "maya_glb": "/assets/maya/A11.glb"
+    },
+    "A12": {
+      "file": "/assets/front-general-bin.glb",
+      "maya_source": "sources/front-general-bin.ma",
+      "license": "项目自制",
+      "dimensions": "待实物确认",
+      "maya_glb": "/assets/maya/A12.glb"
+    },
+    "A13": {
+      "file": "/assets/clinic-exam-table.glb",
+      "maya_source": "sources/clinic-exam-table.ma",
+      "license": "项目自制",
+      "dimensions": "待实物确认",
+      "maya_glb": "/assets/maya/A13.glb"
+    },
+    "A14": {
+      "file": "/assets/clinic-mouth-opener.glb",
+      "maya_source": "sources/clinic-mouth-opener.ma",
+      "license": "项目自制",
+      "dimensions": "待实物确认",
+      "maya_glb": "/assets/maya/A14.glb"
+    },
+    "A15": {
+      "file": "/assets/clinic-stethoscope.glb",
+      "maya_source": "sources/clinic-stethoscope.ma",
+      "license": "项目自制",
+      "dimensions": "待实物确认",
+      "maya_glb": "/assets/maya/A15.glb"
+    },
+    "A16": {
+      "file": "/assets/clinic-thermometer.glb",
+      "maya_source": "sources/clinic-thermometer.ma",
+      "license": "项目自制",
+      "dimensions": "待实物确认",
+      "maya_glb": "/assets/maya/A16.glb"
+    },
+    "A17": {
+      "file": "/assets/tcm-acupuncture-set.glb",
+      "maya_source": "sources/tcm-acupuncture-set.ma",
+      "license": "项目自制",
+      "dimensions": "待实物确认",
+      "maya_glb": "/assets/maya/A17.glb"
+    },
+    "A18": {
+      "file": "/assets/tcm-treatment-table.glb",
+      "maya_source": "sources/tcm-treatment-table.ma",
+      "license": "项目自制",
+      "dimensions": "待实物确认",
+      "maya_glb": "/assets/maya/A18.glb"
+    },
+    "A21": {
+      "file": "/assets/surgery-anesthesia.glb",
+      "maya_source": "sources/surgery-anesthesia.ma",
+      "license": "项目自制",
+      "dimensions": "待实物确认",
+      "maya_glb": "/assets/maya/A21.glb"
+    },
+    "A23": {
+      "file": "/assets/pharmacy-shelf.glb",
+      "maya_source": "sources/pharmacy-shelf.ma",
+      "license": "项目自制",
+      "dimensions": "待实物确认",
+      "maya_glb": "/assets/maya/A23.glb"
+    },
+    "A24": {
+      "file": "/assets/pharmacy-workbench.glb",
+      "maya_source": "sources/pharmacy-workbench.ma",
+      "license": "项目自制",
+      "dimensions": "待实物确认",
+      "maya_glb": "/assets/maya/A24.glb"
+    },
+    "A26": {
+      "file": "/assets/lab-blood-analyzer.glb",
+      "maya_source": "sources/lab-blood-analyzer.ma",
+      "license": "项目自制",
+      "dimensions": "待实物确认",
+      "maya_glb": "/assets/maya/A26.glb"
+    },
+    "A27": {
+      "file": "/assets/lab-urine-analyzer.glb",
+      "maya_source": "sources/lab-urine-analyzer.ma",
+      "license": "项目自制",
+      "dimensions": "待实物确认",
+      "maya_glb": "/assets/maya/A27.glb"
+    },
+    "A29": {
+      "file": "/assets/lab-cell-counter.glb",
+      "maya_source": "sources/lab-cell-counter.ma",
+      "license": "项目自制",
+      "dimensions": "待实物确认",
+      "maya_glb": "/assets/maya/A29.glb"
+    },
+    "A30": {
+      "file": "/assets/imaging-dr.glb",
+      "maya_source": "sources/imaging-dr.ma",
+      "license": "项目自制",
+      "dimensions": "待实物确认",
+      "maya_glb": "/assets/maya/A30.glb"
+    },
+    "A31": {
+      "file": "/assets/imaging-ct.glb",
+      "maya_source": "sources/imaging-ct.ma",
+      "license": "项目自制",
+      "dimensions": "待实物确认",
+      "maya_glb": "/assets/maya/A31.glb"
+    },
+    "A32": {
+      "file": "/assets/imaging-mri.glb",
+      "maya_source": "sources/imaging-mri.ma",
+      "license": "项目自制",
+      "dimensions": "待实物确认",
+      "maya_glb": "/assets/maya/A32.glb"
+    },
+    "A33": {
+      "file": "/assets/imaging-endoscope.glb",
+      "maya_source": "sources/imaging-endoscope.ma",
+      "license": "项目自制",
+      "dimensions": "待实物确认",
+      "maya_glb": "/assets/maya/A33.glb"
+    },
+    "A34": {
+      "file": "/assets/ward-nursing-station.glb",
+      "maya_source": "sources/ward-nursing-station.ma",
+      "license": "项目自制",
+      "dimensions": "待实物确认",
+      "maya_glb": "/assets/maya/A34.glb"
+    },
+    "A36": {
+      "file": "/assets/groom-adjustable-table.glb",
+      "maya_source": "sources/groom-adjustable-table.ma",
+      "license": "项目自制",
+      "dimensions": "待实物确认",
+      "maya_glb": "/assets/maya/A36.glb"
+    },
+    "A37": {
+      "file": "/assets/groom-clipper.glb",
+      "maya_source": "sources/groom-clipper.ma",
+      "license": "项目自制",
+      "dimensions": "待实物确认",
+      "maya_glb": "/assets/maya/A37.glb"
+    },
+    "A38": {
+      "file": "/assets/groom-scissors-comb.glb",
+      "maya_source": "sources/groom-scissors-comb.ma",
+      "license": "项目自制",
+      "dimensions": "待实物确认",
+      "maya_glb": "/assets/maya/A38.glb"
+    },
+    "A39": {
+      "file": "/assets/groom-wash-basin.glb",
+      "maya_source": "sources/groom-wash-basin.ma",
+      "license": "项目自制",
+      "dimensions": "待实物确认",
+      "maya_glb": "/assets/maya/A39.glb"
+    },
+    "A40": {
+      "file": "/assets/groom-drying-cabinet.glb",
+      "maya_source": "sources/groom-drying-cabinet.ma",
+      "license": "项目自制",
+      "dimensions": "待实物确认",
+      "maya_glb": "/assets/maya/A40.glb"
+    },
+    "A41": {
+      "file": "/assets/groom-disinfection-cabinet.glb",
+      "maya_source": "sources/groom-disinfection-cabinet.ma",
+      "license": "项目自制",
+      "dimensions": "待实物确认",
+      "maya_glb": "/assets/maya/A41.glb"
+    }
+  },
+  "architecture_model": {
+    "file": "/assets/hospital-interior-kit.glb",
+    "maya_source": "sources/hospital-interior-kit.ma",
+    "license": "项目自制",
+    "dimensions": "待实物确认"
+  },
+  "motion_sequences": {
+    "A19": [
+      {
+        "label": "台面升降",
+        "tracks": [
+          {
+            "prefixes": [
+              "top",
+              "rail_",
+              "left_rail",
+              "right_rail"
+            ],
+            "kind": "translation",
+            "axis": "y",
+            "distance": 0.1
+          }
+        ]
+      }
+    ],
+    "A20": [
+      {
+        "label": "悬臂转向",
+        "tracks": [
+          {
+            "prefixes": [
+              "swing_arm",
+              "joint",
+              "head",
+              "diffuser",
+              "lamp_",
+              "handle"
+            ],
+            "kind": "rotation",
+            "axis": "y",
+            "distance": 0.51,
+            "pivot": [
+              0,
+              0.43,
+              0
+            ]
+          }
+        ]
+      }
+    ],
+    "A21": [
+      {
+        "label": "控制旋钮认知",
+        "tracks": [
+          {
+            "prefixes": [
+              "control_2"
+            ],
+            "kind": "rotation",
+            "axis": "z",
+            "distance": 0.95,
+            "pivot": [
+              0,
+              0.88,
+              0.2
+            ]
+          }
+        ]
+      }
+    ],
+    "A22": [
+      {
+        "label": "按键行程",
+        "tracks": [
+          {
+            "prefixes": [
+              "key_1"
+            ],
+            "kind": "translation",
+            "axis": "z",
+            "distance": -0.003
+          }
+        ]
+      }
+    ],
+    "A25": [
+      {
+        "label": "上盖开合",
+        "tracks": [
+          {
+            "prefixes": [
+              "visor"
+            ],
+            "kind": "rotation",
+            "axis": "x",
+            "distance": -0.72,
+            "pivot": [
+              0,
+              0.177,
+              -0.123
+            ]
+          }
+        ]
+      },
+      {
+        "label": "转子运动示意",
+        "tracks": [
+          {
+            "prefixes": [
+              "rotor",
+              "slot_"
+            ],
+            "kind": "rotation",
+            "axis": "y",
+            "distance": 3.14,
+            "pivot": [
+              0,
+              0.185,
+              0
+            ]
+          }
+        ]
+      }
+    ],
+    "A28": [
+      {
+        "label": "载物台升降与调焦",
+        "tracks": [
+          {
+            "prefixes": [
+              "stage",
+              "clip_"
+            ],
+            "kind": "translation",
+            "axis": "y",
+            "distance": 0.024
+          },
+          {
+            "prefixes": [
+              "focus_left"
+            ],
+            "kind": "rotation",
+            "axis": "x",
+            "distance": 0.84,
+            "pivot": [
+              -0.0405,
+              0.13,
+              -0.077
+            ]
+          },
+          {
+            "prefixes": [
+              "focus_right"
+            ],
+            "kind": "rotation",
+            "axis": "x",
+            "distance": 0.84,
+            "pivot": [
+              0.0405,
+              0.13,
+              -0.077
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "maya_hospital": {
+    "file": "/assets/maya/hospital.glb",
+    "dimensions": "方案版，校方尺寸待核",
+    "source": "02_三维模型/01_医院建筑与公共空间/Maya整改/Hospital-Maya.ma",
+    "scale": "/assets/maya/A06.glb"
+  },
+  "device_videos": {
+    "A31": "/assets/teaching/ct-simulation.webm",
+    "A19": "/assets/teaching/table-lift.webm",
+    "A30": "/assets/teaching/dr-observation.webm",
+    "A32": "/assets/teaching/mri-observation.webm",
+    "A06": "/assets/teaching/scale-simulation.webm",
+    "A35": "/assets/teaching/monitor-simulation.webm"
+  },
+  "device_video_labels": {
+    "A31": "工程仿真实录 · 实机操作待专业审校",
+    "A19": "工程仿真实录 · 教学内容待专业审校",
+    "A30": "工程仿真实录 · 教学内容待专业审校",
+    "A32": "工程仿真实录 · 教学内容待专业审校",
+    "A06": "工程仿真实录 · 教学内容待专业审校",
+    "A35": "工程仿真实录 · 教学内容待专业审校"
+  }
+}

@@ -1,0 +1,38 @@
+[
+  [
+    "three",
+    "0.183.2",
+    "https://registry.npmjs.org/three/-/three-0.183.2.tgz",
+    "sha512-di3BsL2FEQ1PA7Hcvn4fyJOlxRRgFYBpMTcyOgkwJIaDOdJMebEFPA+t98EvjuljDx4hNulAGwF6KIjtwI5jgQ==",
+    "MIT",
+    "1939c35f2d92a4c870568da011aab54dabdfdd30",
+    {
+      "url": "git+https://github.com/mrdoob/three.js.git",
+      "type": "git"
+    }
+  ],
+  [
+    "babylonjs",
+    "8.55.0",
+    "https://registry.npmjs.org/babylonjs/-/babylonjs-8.55.0.tgz",
+    "sha512-oSjZzaaciG3cOsRpmsMtr64Mg7ifkqC34JNiIrhwJdjnrFIakeSC/ZuVyIPmsSdtTDyMfvuBJkvypkG7p6LHRw==",
+    "Apache-2.0",
+    "193d26d0a079979d3197d9e0a5c287323e199916",
+    {
+      "url": "git+https://github.com/BabylonJS/Babylon.js.git",
+      "type": "git"
+    }
+  ],
+  [
+    "playcanvas",
+    "2.16.1",
+    "https://registry.npmjs.org/playcanvas/-/playcanvas-2.16.1.tgz",
+    "sha512-3Ve1sTJ7drmc5OUNCIITigk/mranENJynN5pd0DXF+AIKg2WNYp5mJyP/FoWG5rLJl7XoxR3ngcIwtyBd4L//A==",
+    "MIT",
+    "44862087a79e6b6fff01111505548713d43458b9",
+    {
+      "url": "git+https://github.com/playcanvas/engine.git",
+      "type": "git"
+    }
+  ]
+]

@@ -1,0 +1,213 @@
+{
+  "date": "2026-12-06T13:25:01.850Z",
+  "checks": [
+    {
+      "name": "partition blocks movement",
+      "status": "PASS",
+      "data": [
+        1.1339,
+        1.64,
+        -1.6598799999999996
+      ]
+    },
+    {
+      "name": "walk through door cc0",
+      "status": "PASS",
+      "data": [
+        0,
+        1.64,
+        -3.6406399999999985
+      ]
+    },
+    {
+      "name": "raycast cc0 scale_platform",
+      "status": "PASS",
+      "data": {
+        "name": "scale_platform",
+        "x": 496.40009351673626,
+        "y": 630.8477859343083
+      }
+    },
+    {
+      "name": "raycast cc0 scale_platform",
+      "status": "PASS",
+      "data": {
+        "name": "scale_platform",
+        "x": 496.40009351673626,
+        "y": 630.8477859343083
+      }
+    },
+    {
+      "name": "out-of-order rejected cc0",
+      "status": "PASS",
+      "data": 409
+    },
+    {
+      "name": "raycast cc0 scale_display",
+      "status": "PASS",
+      "data": {
+        "name": "scale_display",
+        "x": 429.0304313600622,
+        "y": 468.12954393192956
+      }
+    },
+    {
+      "name": "raycast cc0 scale_zero",
+      "status": "PASS",
+      "data": {
+        "name": "scale_zero",
+        "x": 455.9576877383126,
+        "y": 480.16741365859866
+      }
+    },
+    {
+      "name": "tare cc0",
+      "status": "PASS",
+      "data": 0
+    },
+    {
+      "name": "raycast cc0 scale_platform",
+      "status": "PASS",
+      "data": {
+        "name": "scale_platform",
+        "x": 496.40009351673626,
+        "y": 630.8477859343083
+      }
+    },
+    {
+      "name": "save and retry cc0",
+      "status": "PASS",
+      "data": {
+        "id": "44d73579-111c-4e8c-b3e9-bf752f2c7b0f",
+        "weight_grams": 12600,
+        "duplicateRows": 0
+      }
+    },
+    {
+      "name": "walk through door local",
+      "status": "PASS",
+      "data": [
+        0,
+        1.64,
+        -3.6279899999999996
+      ]
+    },
+    {
+      "name": "raycast local scale_platform",
+      "status": "PASS",
+      "data": {
+        "name": "scale_platform",
+        "x": 487.73954518018917,
+        "y": 633.9341373155737
+      }
+    },
+    {
+      "name": "raycast local scale_platform",
+      "status": "PASS",
+      "data": {
+        "name": "scale_platform",
+        "x": 487.73954518018917,
+        "y": 633.9341373155737
+      }
+    },
+    {
+      "name": "out-of-order rejected local",
+      "status": "PASS",
+      "data": 409
+    },
+    {
+      "name": "raycast local scale_display",
+      "status": "PASS",
+      "data": {
+        "name": "scale_display",
+        "x": 428.29469024711074,
+        "y": 460.3936902493647
+      }
+    },
+    {
+      "name": "raycast local scale_zero",
+      "status": "PASS",
+      "data": {
+        "name": "scale_zero",
+        "x": 449.83716426495954,
+        "y": 470.36444897990674
+      }
+    },
+    {
+      "name": "tare local",
+      "status": "PASS",
+      "data": 0
+    },
+    {
+      "name": "raycast local scale_platform",
+      "status": "PASS",
+      "data": {
+        "name": "scale_platform",
+        "x": 487.73954518018917,
+        "y": 633.9341373155737
+      }
+    },
+    {
+      "name": "save and retry local",
+      "status": "PASS",
+      "data": {
+        "id": "82b61914-b4ca-4732-b4fe-347b6e733295",
+        "weight_grams": 12600,
+        "duplicateRows": 0
+      }
+    },
+    {
+      "name": "new Python process returned identical SQLite results",
+      "status": "PASS",
+      "data": {
+        "before": 17128,
+        "after": 15284,
+        "rows": [
+          {
+            "id": "82b61914-b4ca-4732-b4fe-347b6e733295",
+            "room": "canine",
+            "asset": "vet-scale",
+            "state": "saved",
+            "weight_grams": 12600,
+            "saved_at": "2026-12-06T13:25:14.009519+00:00"
+          },
+          {
+            "id": "44d73579-111c-4e8c-b3e9-bf752f2c7b0f",
+            "room": "canine",
+            "asset": "vet-scale",
+            "state": "saved",
+            "weight_grams": 12600,
+            "saved_at": "2026-12-06T13:25:09.939020+00:00"
+          },
+          {
+            "id": "87075a72-067b-4812-8949-dd45800fd6c3",
+            "room": "canine",
+            "asset": "vet-scale",
+            "state": "saved",
+            "weight_grams": 12600,
+            "saved_at": "2026-12-06T13:17:54.287120+00:00"
+          },
+          {
+            "id": "b6eb40a1-e8ee-4db8-99f7-9d72d3c13ec2",
+            "room": "canine",
+            "asset": "vet-scale",
+            "state": "saved",
+            "weight_grams": 12600,
+            "saved_at": "2026-12-06T13:17:50.199600+00:00"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Edge displayed restart records",
+      "status": "PASS",
+      "data": 4
+    }
+  ],
+  "observations": [],
+  "errors": [],
+  "chrome": "158.0.8127.37",
+  "pidBefore": 17128,
+  "pidAfter": 15284,
+  "edge": "158.0.4370.61"
+}

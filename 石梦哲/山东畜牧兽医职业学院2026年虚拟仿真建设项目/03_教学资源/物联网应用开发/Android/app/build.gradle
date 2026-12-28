@@ -1,0 +1,59 @@
+import groovy.json.JsonOutput
+import groovy.json.JsonSlurper
+
+plugins {
+    id "com.android.application" version "8.7.3"
+}
+
+def displayNamesSource = rootProject.file("../../../01_软件系统/宠物医院漫游虚拟仿真/web/display-names.zh-CN.json")
+def displayNamesAsset = file("src/main/assets/display-names.json")
+
+tasks.register("syncDisplayNames") {
+    inputs.file(displayNamesSource)
+    outputs.file(displayNamesAsset)
+    doLast {
+        def source = new JsonSlurper().parse(displayNamesSource)
+        ["iotPort", "iotInterface", "iotOperation", "iotField", "iotValue"].each { domain ->
+            if (!(source.terms?.get(domain) instanceof Map) || source.terms.get(domain).isEmpty())
+                throw new GradleException("公共中文名称配置缺少 " + domain)
+        }
+        if (!(source.iot?.parts instanceof Map) || source.iot.parts.isEmpty())
+            throw new GradleException("公共中文名称配置缺少物联网模型部件")
+        def selected = [
+            schemaVersion: source.schemaVersion,
+            iot: [parts: source.iot?.parts ?: [:]],
+            terms: [
+                iot: source.terms?.iot ?: [:],
+                iotPort: source.terms?.iotPort ?: [:],
+                iotInterface: source.terms?.iotInterface ?: [:],
+                iotOperation: source.terms?.iotOperation ?: [:],
+                iotField: source.terms?.iotField ?: [:],
+                iotValue: source.terms?.iotValue ?: [:],
+                errors: source.terms?.errors ?: [:]
+            ]
+        ]
+        displayNamesAsset.parentFile.mkdirs()
+        displayNamesAsset.setText(JsonOutput.prettyPrint(JsonOutput.toJson(selected)), "UTF-8")
+    }
+}
+
+tasks.named("preBuild").configure { dependsOn("syncDisplayNames") }
+
+android {
+    namespace "cn.smartedu.gatewaylab"
+    compileSdk 35
+    buildToolsVersion "35.0.0"
+
+    defaultConfig {
+        applicationId "cn.smartedu.gatewaylab"
+        minSdk 24
+        targetSdk 34
+        versionCode 7
+        versionName "1.6"
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}

@@ -1,0 +1,25 @@
+{
+  "title": "WSN 采集和执行器联动",
+  "boards": [
+    {
+      "id": "wsn",
+      "name": "农业教学桌面",
+      "width": 960,
+      "height": 600,
+      "color": "#f1f5fa",
+      "nodes": [
+        {"id": "pc", "device": "d01-02", "name": "上位机", "x": 60, "y": 140},
+        {"id": "gateway", "device": "d07-34", "name": "教学网关", "x": 265, "y": 140},
+        {"id": "sensor", "device": "d07-04", "name": "传感器", "x": 475, "y": 60},
+        {"id": "relay", "device": "d07-25", "name": "继电器", "x": 475, "y": 240},
+        {"id": "actuator", "device": "d13-08", "name": "执行器", "x": 705, "y": 240}
+      ],
+      "links": [
+        {"a": ["pc", "network"], "b": ["gateway", "network"]},
+        {"a": ["gateway", "radio"], "b": ["sensor", "radio"]},
+        {"a": ["gateway", "radio"], "b": ["relay", "radio"]},
+        {"a": ["relay", "output"], "b": ["actuator", "input"]}
+      ]
+    }
+  ]
+}

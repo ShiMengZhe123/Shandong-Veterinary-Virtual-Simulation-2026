@@ -1,0 +1,84 @@
+[
+  [
+    "开源候选\\三维资产\\vet-atlas-sources.json",
+    "https://raw.githubusercontent.com/Ketbome/vet-atlas/424cfcc9a559da87847575bbfb5c0e780847d25f/content/sources.json",
+    "<urlopen error [WinError 10054] 远程主机强迫关闭了一个现有的连接。>"
+  ],
+  [
+    "开源候选\\三维资产\\vet-atlas-LICENSE",
+    "https://raw.githubusercontent.com/Ketbome/vet-atlas/424cfcc9a559da87847575bbfb5c0e780847d25f/LICENSE",
+    "<urlopen error [WinError 10054] 远程主机强迫关闭了一个现有的连接。>"
+  ],
+  [
+    "开源候选\\三维资产\\clinic-pack-license.html",
+    "https://3dassets.dev/packs/clinic-and-veterinary-practice",
+    1242500,
+    "8cac8d5223af0f4854b72d299017d2e5cdf7c3d888206fd6b9f82188f1ea02ce"
+  ],
+  [
+    "开源候选\\三维资产\\kenney-official.html",
+    "https://kenney.nl/assets/furniture-kit",
+    14598,
+    "5e0297f3e0d9ff2dab9cf69749b687d3121ab246ecee8f60026e7eb64fd146a8"
+  ],
+  [
+    "开源候选\\三维资产\\nih-download.html",
+    "https://3d.nih.gov/entries/download/23221/1",
+    "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self signed certificate in certificate chain (_ssl.c:997)>"
+  ],
+  [
+    "开源候选\\三维资产\\nih-rights.html",
+    "https://3d.nih.gov/entries/3DPX-023221",
+    "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self signed certificate in certificate chain (_ssl.c:997)>"
+  ],
+  [
+    "开源候选\\网站与运行系统\\three-fps-upstream.html",
+    "https://raw.githubusercontent.com/mrdoob/three.js/r183/examples/games_fps.html",
+    "<urlopen error [WinError 10054] 远程主机强迫关闭了一个现有的连接。>"
+  ],
+  [
+    "开源候选\\网站与运行系统\\three-collision-world.glb",
+    "https://raw.githubusercontent.com/mrdoob/three.js/r183/examples/models/gltf/collision-world.glb",
+    "<urlopen error [WinError 10054] 远程主机强迫关闭了一个现有的连接。>"
+  ],
+  [
+    "开源候选\\网站与运行系统\\three-r183-info.json",
+    "https://api.github.com/repos/mrdoob/three.js/releases/tags/r183",
+    24928,
+    "8f56b1f3e171eadedb8d248b6ba08ef542b96375c25cf1d16b50819db938cd40"
+  ],
+  [
+    "开源候选\\网站与运行系统\\babylon-version-info.json",
+    "https://api.github.com/repos/BabylonJS/Babylon.js/releases/tags/8.55.0",
+    4966,
+    "8ccaee0f54416a1d57439340b9df676d49d9e7638457e092047930ea430576f3"
+  ],
+  [
+    "开源候选\\网站与运行系统\\playcanvas-version-info.json",
+    "https://api.github.com/repos/playcanvas/engine/releases/tags/v2.16.1",
+    2179,
+    "823b1fdc3b57910c6b024a00efe0b6c976bfea61809ba7f209b22f9f510b0f1c"
+  ],
+  [
+    "开源候选\\网站与运行系统\\babylonjs-loaders.tgz",
+    "https://registry.npmjs.org/babylonjs-loaders/-/babylonjs-loaders-8.55.0.tgz",
+    1360095,
+    "fe7f0b8d09b1ed1a79b61f3ebbdb9879f1bfbfd960e7c62098d3e798cb2300ca"
+  ],
+  [
+    "开源候选\\网站与运行系统\\babylonjs-loaders-info.json",
+    "https://registry.npmjs.org/babylonjs-loaders/8.55.0",
+    1999,
+    "18574518ea01b2702834abd29195db9c981e25aecfddf86870af154f36380d6f"
+  ],
+  [
+    "开源候选\\网站与运行系统\\dify-license.txt",
+    "https://raw.githubusercontent.com/langgenius/dify/main/LICENSE",
+    "<urlopen error _ssl.c:980: The handshake operation timed out>"
+  ],
+  [
+    "开源候选\\网站与运行系统\\pixel-streaming-MIT.txt",
+    "https://raw.githubusercontent.com/EpicGames/PixelStreamingInfrastructure/master/LICENSE",
+    "<urlopen error _ssl.c:980: The handshake operation timed out>"
+  ]
+]

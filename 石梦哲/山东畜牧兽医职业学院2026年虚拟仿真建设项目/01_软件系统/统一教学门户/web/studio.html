@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>智能体工作室</title><link rel="icon" href="data:,"><link rel="stylesheet" href="/portal/teach-media.css">
+<script type="module" src="/portal/studio.js"></script></head>
+<body><header><h1>智能体工作室</h1><a href="/portal/#home">返回统一门户</a></header>
+<main>
+<div class="toolbar">
+ <label>工作流名称 <input id="title" maxlength="80"></label>
+ <label>知识库 <select id="scope"></select></label>
+ <button id="sample">载入示例</button><button id="save">保存工作流</button>
+ <label>我的工作流 <select id="saved"><option value="">选择工作流</option></select></label>
+</div>
+<p id="status" role="status"></p>
+<div class="studio-grid">
+ <section class="sources"><h2>节点与连接</h2>
+  <label>节点类型 <select id="kind"></select></label><button id="add">添加节点</button>
+  <label>起点 <select id="from"></select></label><label>终点 <select id="to"></select></label>
+  <label>条件输出 <select id="branch"><option value="">下一步</option><option value="yes">有召回</option><option value="no">无召回</option></select></label>
+  <button id="connect">连接</button>
+  <label>选中节点 <select id="node"></select></label><label id="parameter-label">参数 <select id="parameter"></select></label>
+  <label id="prompt-label" hidden>模型提示模板 <textarea id="node-prompt" maxlength="600" rows="3"></textarea><small>使用 {{query}} 或 {{节点ID}}</small></label>
+  <button id="remove">删除选中节点</button>
+ </section>
+ <section class="archive" aria-label="可视化工作流"><div class="workflow-board"><div id="graph"></div><svg id="flow-links" aria-hidden="true"></svg></div><ul id="edges"></ul></section>
+ <section class="annotations"><h2>本机模型</h2>
+  <p id="models"></p><button id="probe">重新检测模型</button>
+  <p id="embedding-status"></p>
+  <form id="run"><label>教学问题 <textarea id="query" maxlength="400" rows="4" required></textarea></label>
+  <fieldset><legend>检索设置</legend>
+   <label>方式 <select id="retrieval-method"><option value="hybrid">混合检索</option><option value="fulltext">全文检索</option><option value="vector">向量检索</option></select></label>
+   <label>最多召回条数 <input id="retrieval-top" type="number" min="1" max="12" value="4" required></label>
+   <label>分数阈值 <input id="retrieval-threshold" type="number" min="0" max="1" step="0.01" value="0.18" required></label>
+   <label>语义权重 <input id="retrieval-weight" type="number" min="0" max="1" step="0.01" value="0.55" required></label>
+   <label>重排模型 <select id="retrieval-rerank"><option value="">关闭</option></select></label>
+  </fieldset>
+  <button class="primary">执行工作流</button><button type="button" id="recall">召回测试</button><button type="button" id="restart-chat">重新开始</button></form>
+ </section>
+</div>
+<section class="archive result"><h2>执行结果</h2><p id="result"></p><p id="retrieval-status"></p><ol id="trace"></ol><ol id="citations"></ol>
+<details><summary>本次会话历史</summary><ol id="chat-history"></ol></details></section>
+<section class="archive" id="knowledge-manager" hidden><h2>知识库文档</h2>
+ <form id="document-form">
+  <label>标题 <input id="document-title" maxlength="120" required></label>
+  <label>出处 <input id="document-source" maxlength="240" required></label>
+  <label>审校状态 <select id="document-review"><option>待专业复核</option><option>教学已审</option></select></label>
+  <label>父块粒度 <select id="document-segment"><option value="paragraph">段落</option><option value="whole">全文</option></select></label>
+  <label>文档（2 MiB 以内） <input id="document-file" type="file" accept=".txt,.md,.mdx,.markdown,.csv,.htm,.html,.pdf,.docx,.xlsx"></label>
+  <button class="primary" id="document-submit">导入文档</button><button type="button" id="document-cancel" hidden>取消编辑</button>
+ </form>
+ <p id="document-status" role="status"></p><ul id="document-list"></ul>
+</section>
+</main></body></html>

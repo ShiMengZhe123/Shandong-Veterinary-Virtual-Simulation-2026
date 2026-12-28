@@ -1,0 +1,13 @@
+{
+  "errors": [],
+  "rendered": true,
+  "url": "/examples/games_fps.html",
+  "glb": "collision-world.glb",
+  "mobileEmulation": {
+    "entered": "犬科诊室",
+    "viewport": [
+      390,
+      844
+    ]
+  }
+}
