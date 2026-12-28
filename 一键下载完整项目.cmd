@@ -77,7 +77,16 @@ function Test-Asset([string]$Path,$Item) {
     if (!(Test-Path -LiteralPath $Path -PathType Leaf)) { return $false }
     $file = Get-Item -LiteralPath $Path
     if ($file.Attributes -band [IO.FileAttributes]::ReparsePoint) { throw "请移除路径链接 $Path" }
-    return ($file.Length -eq $Item.size -and (Get-FileHash -LiteralPath $Path -Algorithm SHA256).Hash -eq $Item.sha256)
+    if ($file.Length -ne $Item.size) { return $false }
+    $algorithm = [Security.Cryptography.SHA256]::Create()
+    $reader = [IO.File]::OpenRead($Path)
+    try {
+        $actual = [BitConverter]::ToString($algorithm.ComputeHash($reader)).Replace('-','')
+        return ($actual -eq $Item.sha256)
+    } finally {
+        $reader.Dispose()
+        $algorithm.Dispose()
+    }
 }
 function Receive-Asset($Item) {
     $target = Join-Path $downloads $Item.name
