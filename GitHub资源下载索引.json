@@ -1,0 +1,36 @@
+{
+  "repository": "https://github.com/ShiMengZhe123/Shandong-Veterinary-Virtual-Simulation-2026",
+  "release": "https://github.com/ShiMengZhe123/Shandong-Veterinary-Virtual-Simulation-2026/releases/tag/v2026.12.28",
+  "prefix": "石梦哲/山东畜牧兽医职业学院2026年虚拟仿真建设项目/",
+  "count": 4739,
+  "fullZip": "石梦哲-山东畜牧兽医职业学院2026年虚拟仿真建设项目.zip",
+  "originalZipSha256": "fb0410507e9d37eb812bc42bc20452d9a9fae2a16a62f50ccac657cc024502a7",
+  "manifestSha256": "e7dd479346cea7cf80c434c2ccbc6d194f381608e9ebd3a0b5adc6335de727f6",
+  "directories": [
+    "01_软件系统",
+    "02_三维模型",
+    "03_教学资源",
+    "04_AI与数字人",
+    "05_项目文档",
+    "06_成果展示",
+    "07_测试验收"
+  ],
+  "assets": [
+    {
+      "name": "石梦哲-虚拟仿真建设项目主体资源.zip",
+      "size": 1092399751,
+      "sha256": "3a3d78b3bd1d4fa4fe8700fb19490165ec8ebe1ba73bdfdb9660ab0426bedc9a",
+      "count": 4719,
+      "url": "https://github.com/ShiMengZhe123/Shandong-Veterinary-Virtual-Simulation-2026/releases/download/v2026.12.28/Shandong-main.zip",
+      "api": "https://api.github.com/repos/ShiMengZhe123/Shandong-Veterinary-Virtual-Simulation-2026/releases/assets/957964804"
+    },
+    {
+      "name": "石梦哲-人工智能与数字人完整资源.zip",
+      "size": 1575284459,
+      "sha256": "156dde82e3b309f698d4e5e0e4f852210771e7d6e7e5947184c5e09216a96a6b",
+      "count": 20,
+      "url": "https://github.com/ShiMengZhe123/Shandong-Veterinary-Virtual-Simulation-2026/releases/download/v2026.12.28/Shandong-AI.zip",
+      "api": "https://api.github.com/repos/ShiMengZhe123/Shandong-Veterinary-Virtual-Simulation-2026/releases/assets/957926065"
+    }
+  ]
+}
