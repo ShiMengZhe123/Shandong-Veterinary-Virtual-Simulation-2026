@@ -2,6 +2,19 @@
 
 提交人　石梦哲
 
+## 教师首次使用（Windows x64）
+
+[下载教师一键恢复程序](https://github.com/ShiMengZhe123/Shandong-Veterinary-Virtual-Simulation-2026/releases/download/v2026.12.28/Teacher-Setup.cmd)。浏览器若限制直接保存 CMD，可由交付人发送同一份「教师一键下载完整项目.cmd」。
+
+1. 在可访问 GitHub 的电脑上预留 12 GB，双击程序。程序自动下载约 2.70 GB，校验后生成项目目录和完整 ZIP。中断时在原位置再次运行即可续传。默认位置为 E 盘 Codex 下的「山东虚拟仿真项目恢复」，没有 E 盘时在用户文档下。已有同名结果时，请在命令提示符中为程序指定一个新的空目录。
+2. 在「石梦哲」下打开「山东畜牧兽医职业学院2026年虚拟仿真建设项目」，双击「打开虚拟仿真实训平台.cmd」。浏览器会打开统一登录页，选择教师体验身份。首次启动时可能需要等待数分钟，请保留启动窗口。
+3. 使用 PyCharm 时打开上述项目根目录，在底部终端执行 **.\打开虚拟仿真实训平台.cmd**。如使用绿色运行按钮，选择已有解释器「01_软件系统\Python运行时\python.exe」，运行「虚拟仿真实训平台（本机演示）」，然后点击控制台中的 /portal/ 地址。该配置为 launch.py 传入 --demo --port 0。需直接右键运行 Python 文件时，请运行「01_软件系统\统一教学门户\start_platform.py」。
+4. 学校网络无法访问 GitHub 时，可由交付人在可联网的电脑上先恢复，发送生成的完整 ZIP。老师将它解压至短路径后，从第 2 步开始。无需另装 Python、pip 包、Ollama 或再次下载两款模型。实物设备接入、Android 构建和其他开发工具按课程环境准备。
+
+教师程序自动取回原有两个资源包与本地推理组件，校验原始附件散列，补充 40 个运行文件及许可，更新启动环境检测和清单，最终逐项核验 4,779 个文件。CPU 组件使用 Ollama 0.40.25，路径仅在本项目进程内生效。已配置的本机 Ollama 优先。
+
+## 原始双包下载（已有 Ollama）
+
 [下载一键恢复程序](https://github.com/ShiMengZhe123/Shandong-Veterinary-Virtual-Simulation-2026/releases/download/v2026.12.28/Restore-Shandong.cmd) · [查看发行版](https://github.com/ShiMengZhe123/Shandong-Veterinary-Virtual-Simulation-2026/releases/tag/v2026.12.28) · [恢复说明](完整项目恢复说明.md) · [逐文件清单](交付文件清单.csv)
 
 在 Windows 64 位系统保存并双击一键恢复程序。程序会从本仓库下载两份独立 ZIP，校验并解压 4,739 个文件，生成可直接运行的项目目录和完整 ZIP。预留 12 GB 可用空间。仓库的 Code 下载用于浏览源码，完整教学环境由发行版恢复。
