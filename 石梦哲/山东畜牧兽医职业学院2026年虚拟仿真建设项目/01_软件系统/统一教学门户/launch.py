@@ -871,6 +871,8 @@ class Portal(hospital.Handler):
             return self.pharma(path.removeprefix("/pharma/"),asset=True)
         if path.startswith("/api/pharma/"):
             return self.pharma(path.removeprefix("/api/pharma/"))
+        if path == "/api/model-progress" and self.same_origin():
+            return self.reply(200, self.server.models.status)
         if path == "/api/platform-health" and self.same_origin():
             return self.reply(200, {"service": "smartedu-portal", "instance": self.server.instance,
                                     "demo": self.teaching.demo})
@@ -1043,79 +1045,6 @@ def initialize_admin(db, teaching, parser):
     print("管理员已创建，请通过正式模式登录。")
 
 
-def prepare_local_ai(stack, runtime):
-    """借用本机模型。缺少随包向量模型时，只为当前服务启动独立回环进程。"""
-    import shutil
-    import socket
-    from start_platform import prepare_env
-
-    if "STUDIO_EMBEDDING_PORT" in os.environ or "HOSPITAL_OLLAMA_PORT" in os.environ:
-        return
-
-    def available(port):
-        try:
-            with OPENER.open(f"http://127.0.0.1:{port}/api/tags", timeout=1) as response:
-                return {row["name"] for row in json.load(response)["models"]}
-        except (OSError, ValueError, KeyError, TypeError):
-            return set()
-
-    vector = "qwen3-embedding:0.6b"
-    chat = "qwen2.5:1.5b"
-    existing = available(11434)
-    if vector in existing:
-        return
-    executable = shutil.which("ollama.exe")
-    models = project_path(PROJECT / "04_AI与数字人" / "本地AI配置" / "models")
-    if not executable or not (models / "manifests").is_dir():
-        print("未检测到 Ollama 或项目权重，保留全文检索。请参阅完整项目恢复说明。", flush=True)
-        return
-
-    worker = None
-
-    def stop_worker():
-        if worker is not None and worker.poll() is None:
-            worker.terminate()
-            try:
-                worker.wait(timeout=6)
-            except subprocess.TimeoutExpired:
-                worker.kill()
-                worker.wait()
-
-    try:
-        with socket.socket() as probe:
-            probe.bind(("127.0.0.1", 0))
-            port = probe.getsockname()[1]
-        home = project_path(runtime / "随包模型")
-        home.mkdir(exist_ok=True)
-        env = prepare_env(home)
-        env.update(OLLAMA_HOST=f"127.0.0.1:{port}", OLLAMA_MODELS=str(models),
-                   OLLAMA_NO_CLOUD="1", USERPROFILE=str(home), HOME=str(home),
-                   HOMEDRIVE=home.drive, HOMEPATH=str(home)[len(home.drive):])
-        with project_path(home / "ollama.log").open("ab") as log:
-            worker = subprocess.Popen([executable, "serve"], cwd=home, env=env,
-                                      stdout=log, stderr=subprocess.STDOUT,
-                                      creationflags=subprocess.CREATE_NO_WINDOW)
-        stack.callback(stop_worker)
-        for attempt in range(24):
-            if worker.poll() is not None:
-                break
-            found = available(port)
-            if vector in found and worker.poll() is None:
-                os.environ["STUDIO_EMBEDDING_PORT"] = str(port)
-                stack.callback(os.environ.pop, "STUDIO_EMBEDDING_PORT", None)
-                if not existing and chat in found:
-                    os.environ["HOSPITAL_OLLAMA_PORT"] = str(port)
-                    stack.callback(os.environ.pop, "HOSPITAL_OLLAMA_PORT", None)
-                print(f"已检测到随包向量模型 {vector}，使用本地端口 {port}。", flush=True)
-                return
-            time.sleep(.2)
-        stop_worker()
-        print("随包向量模型未就绪，保留全文检索。请检查项目内随包模型日志。", flush=True)
-    except (OSError, ValueError) as error:
-        print(f"本机模型检查失败，保留全文检索。{error}", flush=True)
-
-
-
 def main(*, data_dir=None):
     parser=argparse.ArgumentParser()
     mode = parser.add_mutually_exclusive_group()
@@ -1191,7 +1120,6 @@ def main(*, data_dir=None):
         if args.init_admin:
             initialize_admin(db, teaching, parser)
             return
-        prepare_local_ai(stack, runtime)
         callback=partial(Portal,db=db,lock=Lock(),writable=True,teaching=teaching)
         port = args.port if args.port is not None else 8790
         try:
@@ -1202,6 +1130,10 @@ def main(*, data_dir=None):
             service = hospital.SimulationServer(("127.0.0.1", 0), callback)
         with service:
             service.instance = args.managed
+            from 模型准备 import ModelSetup
+            service.models = ModelSetup(runtime)
+            service.models.thread.start()
+            stack.callback(service.models.close)
             media_folder=path.parent/"media" if args.demo or data_dir is not None else PROJECT/"03_教学资源/移动示教归档"
             service.media_archive=MediaArchive(media_folder)
             service.studio=Studio(path.parent/"workflows")

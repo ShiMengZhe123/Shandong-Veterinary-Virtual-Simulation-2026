@@ -8,8 +8,6 @@ import msvcrt
 import os
 from pathlib import Path
 import secrets
-import shutil
-import socket
 import stat
 import subprocess
 import sys
@@ -159,40 +157,6 @@ def prepare_env(runtime):
     return env
 
 
-def start_local_model(log):
-    """Reuse the local endpoint or start an installed Ollama with project data."""
-    models = ROOT / "04_AI与数字人" / "本地AI配置" / "models"
-    executable = shutil.which("ollama.exe")
-    if not executable or not (models / "manifests").is_dir():
-        return
-    try:
-        runtime = project_path(WORK / "ollama")
-        runtime.mkdir(parents=True, exist_ok=True)
-        with startup_lock(runtime / "startup.lock"):
-            try:
-                with socket.create_connection(("127.0.0.1", 11434), timeout=.35):
-                    return
-            except (ConnectionRefusedError, TimeoutError):
-                pass
-            old = read_state(runtime / "service.json")
-            if 0 <= time.time() - old.get("started", 0) < 5:
-                return
-            env = prepare_env(runtime)
-            profile = project_path(runtime / "profile")
-            profile.mkdir(exist_ok=True)
-            env.update(USERPROFILE=str(profile), HOME=str(profile), HOMEDRIVE=profile.drive,
-                       HOMEPATH=str(profile)[len(profile.drive):],
-                       OLLAMA_MODELS=str(project_path(models)), OLLAMA_HOST="127.0.0.1:11434",
-                       OLLAMA_NO_CLOUD="1")
-            with project_path(runtime / "ollama.log").open("ab") as output:
-                worker = subprocess.Popen([executable, "serve"], cwd=runtime, env=env,
-                                          stdout=output, stderr=subprocess.STDOUT,
-                                          creationflags=subprocess.CREATE_NO_WINDOW)
-            write_state(runtime / "service.json", {"pid":worker.pid,"started":time.time()})
-    except (OSError, RuntimeError, ValueError, TypeError) as error:
-        print(f"本地模型启动检查：{error}", file=log, flush=True)
-
-
 def focus_browser(pid):
     user32 = ctypes.windll.user32
     callback_type = ctypes.WINFUNCTYPE(wintypes.BOOL, wintypes.HWND, wintypes.LPARAM)
@@ -303,7 +267,6 @@ def main():
         else:
             print("复用运行中的门户。", file=log, flush=True)
         address = f"http://127.0.0.1:{state['port']}/portal/"
-        start_local_model(log)
         print(address)
         if not args.no_browser:
             view_revision = f"{state['instance']}:{display}" if args.demo else None

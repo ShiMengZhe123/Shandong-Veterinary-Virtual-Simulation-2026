@@ -2238,3 +2238,23 @@ async function startPortal(){
 }
 startPortal();
 
+
+async function showModelProgress() {
+  const notice = document.getElementById('model-progress');
+  try {
+    const response = await fetch('/api/model-progress', {cache:'no-store'});
+    if (!response.ok) return;
+    const {stage, text} = await response.json();
+    notice.textContent = text;
+    notice.hidden = false;
+    if (stage === 'ready' || stage === 'error') {
+      notice.append(button('关闭', () => { notice.hidden = true; }));
+      if (stage === 'ready') setTimeout(() => { notice.hidden = true; }, 7000);
+      return;
+    }
+  } catch {
+    // 服务短暂重启后重新获取进度。
+  }
+  setTimeout(showModelProgress, 2500);
+}
+showModelProgress();
