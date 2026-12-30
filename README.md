@@ -19,3 +19,13 @@
 1. 在 PyCharm 中打开包含上述 CMD 文件的项目文件夹。
 2. 将项目解释器设为包内的 `01_软件系统\Python运行时\python.exe`。
 3. 选择运行配置 **虚拟仿真实训平台（本机演示）**，点击绿色运行按钮，再点击控制台中以 `/portal/` 结尾的地址。
+
+运行配置未出现时，打开 `01_软件系统/统一教学门户/launch.py`，将运行参数设为 `--demo --port 0`，工作目录设为包含 CMD 文件的项目根目录。
+
+### 文件校验
+
+完整包共 1,150,855,077 字节。下载后在文件所在目录用 PowerShell 运行 `Get-FileHash .\Shandong-Teacher-Complete.zip -Algorithm SHA256`，核对以下校验值。
+
+`8019d3c897a9df00ce4a2f933517daa5aeb0856301aa7d4d2400fcf2e64ccc93`
+
+完整包内的 `交付文件清单.csv` 可用于逐文件核验。[项目源码和文档](石梦哲/山东畜牧兽医职业学院2026年虚拟仿真建设项目/) · [历史发行版及资源备份](https://github.com/ShiMengZhe123/Shandong-Veterinary-Virtual-Simulation-2026/releases)
